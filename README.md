@@ -68,15 +68,18 @@ available for an explicit override.
 
 ## Weekly auto-refresh
 
-`.github/workflows/refresh.yml` starts every Tuesday at 7:11am Eastern during
-the season (September through January), with catch-up runs at 8:11am and
-12:11pm. GitHub schedules can be delayed or dropped, so these are multiple
-opportunities to publish the final week's matchups rather than a timing guarantee:
+`.github/workflows/refresh.yml` runs every Tuesday at **9:00am Eastern**,
+year-round, with catch-up runs at 10:15am and 12:15pm. The explicit
+`America/New_York` timezone follows daylight saving time automatically.
+GitHub schedules can be delayed or dropped, so 9am is the requested start time,
+not a guaranteed publication deadline.
 
 1. Reads ESPN cookies from repo secrets `ESPN_S2` and `SWID`.
-2. Runs the pipeline.
-3. Commits any data diff back to `main`.
-4. Vercel sees the new commit and rebuilds.
+2. Pulls season scores, standings, and player lineups from ESPN.
+3. Rebuilds all team/game/season/owner records, player records and MVPs, keepers,
+   and power rankings; attempts the ADP refresh (retaining the last file if unavailable).
+4. Commits and pushes **all changed files under `data/`** back to `main`.
+5. Vercel sees the new commit and rebuilds.
 
 Overlapping league refreshes are serialized and each run has a 15-minute limit.
 Active-season pull failures or missing completed-week player lineups fail the

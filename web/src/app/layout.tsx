@@ -27,6 +27,7 @@ const NAV = [
   { href: "/playoffs", label: "Playoffs" },
   { href: "/what-if", label: "What If" },
   { href: "/seasons", label: "Seasons" },
+  { href: "/trades", label: "Trade History" },
   { href: "/teams", label: "Owners" },
   { href: "/keepers", label: "Keepers" },
 ];

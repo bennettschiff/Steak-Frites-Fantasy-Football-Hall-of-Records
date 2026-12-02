@@ -407,6 +407,41 @@
           "ppg_started": 26.38
         },
         {
+          "year": 2026,
+          "player_id": 4429795,
+          "player_name": "Jahmyr Gibbs",
+          "position": "RB",
+          "total_points": 304.4,
+          "starting_points": 304.4,
+          "bench_points": 0.0,
+          "games_rostered": 12,
+          "games_started": 11,
+          "games_benched": 1,
+          "fantasy_teams": [
+            {
+              "team_id": 1,
+              "team_name": "We Did It, Joe!",
+              "owner_ids": [
+                "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
+              ],
+              "owner_names": [
+                "Bennett Schiff"
+              ]
+            },
+            {
+              "team_id": 6,
+              "team_name": "Nude Egg",
+              "owner_ids": [
+                "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
+              ],
+              "owner_names": [
+                "Ben Wolbransky"
+              ]
+            }
+          ],
+          "ppg_started": 27.67
+        },
+        {
           "year": 2025,
           "player_id": 4242335,
           "player_name": "Jonathan Taylor",
@@ -557,31 +592,6 @@
             }
           ],
           "ppg_started": 19.07
-        },
-        {
-          "year": 2026,
-          "player_id": 4429795,
-          "player_name": "Jahmyr Gibbs",
-          "position": "RB",
-          "total_points": 258.7,
-          "starting_points": 258.7,
-          "bench_points": 0.0,
-          "games_rostered": 11,
-          "games_started": 10,
-          "games_benched": 1,
-          "fantasy_teams": [
-            {
-              "team_id": 1,
-              "team_name": "We Did It, Joe!",
-              "owner_ids": [
-                "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-              ],
-              "owner_names": [
-                "Bennett Schiff"
-              ]
-            }
-          ],
-          "ppg_started": 25.87
         },
         {
           "year": 2020,
@@ -836,6 +846,31 @@
           "ppg_started": 19.02
         },
         {
+          "year": 2026,
+          "player_id": 4430878,
+          "player_name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "total_points": 246.96,
+          "starting_points": 246.96,
+          "bench_points": 0.0,
+          "games_rostered": 12,
+          "games_started": 11,
+          "games_benched": 1,
+          "fantasy_teams": [
+            {
+              "team_id": 11,
+              "team_name": "Monanguys",
+              "owner_ids": [
+                "{93FE02E3-D523-4B1D-AC57-E31C8D235433}"
+              ],
+              "owner_names": [
+                "Jules Salkind"
+              ]
+            }
+          ],
+          "ppg_started": 22.45
+        },
+        {
           "year": 2025,
           "player_id": 4430878,
           "player_name": "Jaxon Smith-Njigba",
@@ -986,6 +1021,33 @@
           "ppg_started": 17.76
         },
         {
+          "year": 2026,
+          "player_id": 4241389,
+          "player_name": "CeeDee Lamb",
+          "position": "WR",
+          "total_points": 225.1,
+          "starting_points": 225.1,
+          "bench_points": 0.0,
+          "games_rostered": 12,
+          "games_started": 12,
+          "games_benched": 0,
+          "fantasy_teams": [
+            {
+              "team_id": 2,
+              "team_name": "Jake and Seth",
+              "owner_ids": [
+                "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}",
+                "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}"
+              ],
+              "owner_names": [
+                "Jake Fischer",
+                "Seth Taratoot"
+              ]
+            }
+          ],
+          "ppg_started": 18.76
+        },
+        {
           "year": 2023,
           "player_id": 15818,
           "player_name": "Keenan Allen",
@@ -1009,31 +1071,6 @@
             }
           ],
           "ppg_started": 17.3
-        },
-        {
-          "year": 2026,
-          "player_id": 4430878,
-          "player_name": "Jaxon Smith-Njigba",
-          "position": "WR",
-          "total_points": 223.66,
-          "starting_points": 223.66,
-          "bench_points": 0.0,
-          "games_rostered": 11,
-          "games_started": 10,
-          "games_benched": 1,
-          "fantasy_teams": [
-            {
-              "team_id": 11,
-              "team_name": "Monanguys",
-              "owner_ids": [
-                "{93FE02E3-D523-4B1D-AC57-E31C8D235433}"
-              ],
-              "owner_names": [
-                "Jules Salkind"
-              ]
-            }
-          ],
-          "ppg_started": 22.37
         },
         {
           "year": 2020,
@@ -1119,31 +1156,6 @@
             }
           ],
           "ppg_started": 17.7
-        },
-        {
-          "year": 2023,
-          "player_id": 4047646,
-          "player_name": "A.J. Brown",
-          "position": "WR",
-          "total_points": 210.8,
-          "starting_points": 210.8,
-          "bench_points": 0.0,
-          "games_rostered": 14,
-          "games_started": 13,
-          "games_benched": 1,
-          "fantasy_teams": [
-            {
-              "team_id": 5,
-              "team_name": "Bijan Mustard",
-              "owner_ids": [
-                "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
-              ],
-              "owner_names": [
-                "Jonathan Coopersmith"
-              ]
-            }
-          ],
-          "ppg_started": 16.22
         }
       ],
       "TE": [
@@ -1246,6 +1258,31 @@
             }
           ],
           "ppg_started": 12.48
+        },
+        {
+          "year": 2026,
+          "player_id": 4361307,
+          "player_name": "Trey McBride",
+          "position": "TE",
+          "total_points": 158.5,
+          "starting_points": 158.5,
+          "bench_points": 0.0,
+          "games_rostered": 12,
+          "games_started": 12,
+          "games_benched": 0,
+          "fantasy_teams": [
+            {
+              "team_id": 12,
+              "team_name": "Run CMC ft. Omarion",
+              "owner_ids": [
+                "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+              ],
+              "owner_names": [
+                "Ryan Vader"
+              ]
+            }
+          ],
+          "ppg_started": 13.21
         },
         {
           "year": 2023,
@@ -1373,31 +1410,6 @@
           "ppg_started": 11.06
         },
         {
-          "year": 2026,
-          "player_id": 4361307,
-          "player_name": "Trey McBride",
-          "position": "TE",
-          "total_points": 142.8,
-          "starting_points": 142.8,
-          "bench_points": 0.0,
-          "games_rostered": 11,
-          "games_started": 11,
-          "games_benched": 0,
-          "fantasy_teams": [
-            {
-              "team_id": 12,
-              "team_name": "Run CMC ft. Omarion",
-              "owner_ids": [
-                "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
-              ],
-              "owner_names": [
-                "Ryan Vader"
-              ]
-            }
-          ],
-          "ppg_started": 12.98
-        },
-        {
           "year": 2024,
           "player_id": 3040151,
           "player_name": "George Kittle",
@@ -1473,42 +1485,15 @@
           "ppg_started": 11.43
         },
         {
-          "year": 2025,
-          "player_id": 15847,
-          "player_name": "Travis Kelce",
-          "position": "TE",
-          "total_points": 134.8,
-          "starting_points": 134.8,
-          "bench_points": 0.0,
-          "games_rostered": 14,
-          "games_started": 13,
-          "games_benched": 1,
-          "fantasy_teams": [
-            {
-              "team_id": 10,
-              "team_name": "Team Goldstein",
-              "owner_ids": [
-                "{CBF6473A-C5A3-46D7-8EF8-BFAF0D868891}",
-                "{CBF6473A-C5A3-46D7-8EF8-BFAF0D868891}"
-              ],
-              "owner_names": [
-                "Jordan Klein",
-                "Ben Goldstein"
-              ]
-            }
-          ],
-          "ppg_started": 10.37
-        },
-        {
           "year": 2026,
           "player_id": 4361050,
           "player_name": "Isaiah Likely",
           "position": "TE",
-          "total_points": 133.0,
-          "starting_points": 109.2,
+          "total_points": 136.5,
+          "starting_points": 112.7,
           "bench_points": 23.8,
-          "games_rostered": 11,
-          "games_started": 9,
+          "games_rostered": 12,
+          "games_started": 10,
           "games_benched": 2,
           "fantasy_teams": [
             {
@@ -1522,7 +1507,32 @@
               ]
             }
           ],
-          "ppg_started": 12.13
+          "ppg_started": 11.27
+        },
+        {
+          "year": 2026,
+          "player_id": 3040151,
+          "player_name": "George Kittle",
+          "position": "TE",
+          "total_points": 135.1,
+          "starting_points": 135.1,
+          "bench_points": 0.0,
+          "games_rostered": 12,
+          "games_started": 11,
+          "games_benched": 1,
+          "fantasy_teams": [
+            {
+              "team_id": 11,
+              "team_name": "Monanguys",
+              "owner_ids": [
+                "{93FE02E3-D523-4B1D-AC57-E31C8D235433}"
+              ],
+              "owner_names": [
+                "Jules Salkind"
+              ]
+            }
+          ],
+          "ppg_started": 12.28
         }
       ],
       "K": [
@@ -2298,6 +2308,31 @@
           "ppg_started": 11.38
         },
         {
+          "year": 2026,
+          "player_id": -16016,
+          "player_name": "Vikings D/ST",
+          "position": "D/ST",
+          "total_points": 102.0,
+          "starting_points": 91.0,
+          "bench_points": 11.0,
+          "games_rostered": 10,
+          "games_started": 7,
+          "games_benched": 3,
+          "fantasy_teams": [
+            {
+              "team_id": 3,
+              "team_name": "Amon-Ra Dog It",
+              "owner_ids": [
+                "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
+              ],
+              "owner_names": [
+                "Stefan Lachkar"
+              ]
+            }
+          ],
+          "ppg_started": 13.0
+        },
+        {
           "year": 2023,
           "player_id": -16002,
           "player_name": "Bills D/ST",
@@ -2366,51 +2401,6 @@
             }
           ],
           "ppg_started": 8.82
-        },
-        {
-          "year": 2019,
-          "player_id": -16002,
-          "player_name": "Bills D/ST",
-          "position": "D/ST",
-          "total_points": 96.0,
-          "starting_points": 88.0,
-          "bench_points": 8.0,
-          "games_rostered": 11,
-          "games_started": 10,
-          "games_benched": 1,
-          "fantasy_teams": [
-            {
-              "team_id": 2,
-              "team_name": "Process Trusters",
-              "owner_ids": [
-                "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}"
-              ],
-              "owner_names": [
-                "Jake Fischer"
-              ]
-            },
-            {
-              "team_id": 6,
-              "team_name": "The Turbo Team",
-              "owner_ids": [
-                "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
-              ],
-              "owner_names": [
-                "Ben Wolbransky"
-              ]
-            },
-            {
-              "team_id": 12,
-              "team_name": "Where is Tyreeks Neck",
-              "owner_ids": [
-                "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
-              ],
-              "owner_names": [
-                "Ryan Vader"
-              ]
-            }
-          ],
-          "ppg_started": 8.8
         }
       ]
     },
@@ -2647,11 +2637,11 @@
         "player_id": 4360310,
         "player_name": "Trevor Lawrence",
         "position": "QB",
-        "total_points": 193.7,
-        "starting_points": 47.22,
+        "total_points": 210.12,
+        "starting_points": 63.64,
         "bench_points": 146.48,
-        "games_rostered": 11,
-        "games_started": 3,
+        "games_rostered": 12,
+        "games_started": 4,
         "games_benched": 8,
         "fantasy_teams": [
           {
@@ -2687,7 +2677,7 @@
             ]
           }
         ],
-        "ppg_started": 15.74
+        "ppg_started": 15.91
       },
       {
         "year": 2019,
@@ -2739,12 +2729,12 @@
         "player_id": 12483,
         "player_name": "Matthew Stafford",
         "position": "QB",
-        "total_points": 172.62,
+        "total_points": 177.22,
         "starting_points": 35.38,
-        "bench_points": 137.24,
-        "games_rostered": 11,
+        "bench_points": 141.84,
+        "games_rostered": 12,
         "games_started": 2,
-        "games_benched": 9,
+        "games_benched": 10,
         "fantasy_teams": [
           {
             "team_id": 9,
@@ -2851,11 +2841,11 @@
         "player_id": -16004,
         "player_name": "Bengals D/ST",
         "position": "D/ST",
-        "total_points": 19.0,
-        "starting_points": 19.0,
+        "total_points": 26.0,
+        "starting_points": 26.0,
         "bench_points": 0.0,
-        "games_rostered": 6,
-        "games_started": 6,
+        "games_rostered": 7,
+        "games_started": 7,
         "games_benched": 0,
         "fantasy_teams": [
           {
@@ -2889,7 +2879,7 @@
             ]
           }
         ],
-        "ppg_started": 3.17
+        "ppg_started": 3.71
       },
       {
         "year": 2019,
@@ -3229,6 +3219,33 @@
         "ppg_started": 5.14
       },
       {
+        "year": 2026,
+        "player_id": 4685512,
+        "player_name": "Jadarian Price",
+        "position": "RB",
+        "total_points": 36.6,
+        "starting_points": 36.6,
+        "bench_points": 0.0,
+        "games_rostered": 7,
+        "games_started": 6,
+        "games_benched": 1,
+        "fantasy_teams": [
+          {
+            "team_id": 2,
+            "team_name": "Jake and Seth",
+            "owner_ids": [
+              "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}",
+              "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}"
+            ],
+            "owner_names": [
+              "Jake Fischer",
+              "Seth Taratoot"
+            ]
+          }
+        ],
+        "ppg_started": 6.1
+      },
+      {
         "year": 2024,
         "player_id": -16027,
         "player_name": "Buccaneers D/ST",
@@ -3377,31 +3394,6 @@
           }
         ],
         "ppg_started": 4.33
-      },
-      {
-        "year": 2023,
-        "player_id": -16023,
-        "player_name": "Steelers D/ST",
-        "position": "D/ST",
-        "total_points": 40.0,
-        "starting_points": 40.0,
-        "bench_points": 0.0,
-        "games_rostered": 6,
-        "games_started": 6,
-        "games_benched": 0,
-        "fantasy_teams": [
-          {
-            "team_id": 6,
-            "team_name": "Shirt Brothers",
-            "owner_ids": [
-              "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
-            ],
-            "owner_names": [
-              "Ben Wolbransky"
-            ]
-          }
-        ],
-        "ppg_started": 6.67
       }
     ],
     "best_starter_ppg": [
@@ -3431,6 +3423,41 @@
         "ppg_started": 27.83
       },
       {
+        "year": 2026,
+        "player_id": 4429795,
+        "player_name": "Jahmyr Gibbs",
+        "position": "RB",
+        "total_points": 304.4,
+        "starting_points": 304.4,
+        "bench_points": 0.0,
+        "games_rostered": 12,
+        "games_started": 11,
+        "games_benched": 1,
+        "fantasy_teams": [
+          {
+            "team_id": 1,
+            "team_name": "We Did It, Joe!",
+            "owner_ids": [
+              "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
+            ],
+            "owner_names": [
+              "Bennett Schiff"
+            ]
+          },
+          {
+            "team_id": 6,
+            "team_name": "Nude Egg",
+            "owner_ids": [
+              "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
+            ],
+            "owner_names": [
+              "Ben Wolbransky"
+            ]
+          }
+        ],
+        "ppg_started": 27.67
+      },
+      {
         "year": 2020,
         "player_id": 3917315,
         "player_name": "Kyler Murray",
@@ -3454,31 +3481,6 @@
           }
         ],
         "ppg_started": 27.32
-      },
-      {
-        "year": 2026,
-        "player_id": 3915511,
-        "player_name": "Joe Burrow",
-        "position": "QB",
-        "total_points": 258.2,
-        "starting_points": 242.02,
-        "bench_points": 16.18,
-        "games_rostered": 11,
-        "games_started": 9,
-        "games_benched": 2,
-        "fantasy_teams": [
-          {
-            "team_id": 1,
-            "team_name": "We Did It, Joe!",
-            "owner_ids": [
-              "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-            ],
-            "owner_names": [
-              "Bennett Schiff"
-            ]
-          }
-        ],
-        "ppg_started": 26.89
       },
       {
         "year": 2020,
@@ -3531,6 +3533,31 @@
         "ppg_started": 26.38
       },
       {
+        "year": 2026,
+        "player_id": 3915511,
+        "player_name": "Joe Burrow",
+        "position": "QB",
+        "total_points": 277.34,
+        "starting_points": 261.16,
+        "bench_points": 16.18,
+        "games_rostered": 12,
+        "games_started": 10,
+        "games_benched": 2,
+        "fantasy_teams": [
+          {
+            "team_id": 1,
+            "team_name": "We Did It, Joe!",
+            "owner_ids": [
+              "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
+            ],
+            "owner_names": [
+              "Bennett Schiff"
+            ]
+          }
+        ],
+        "ppg_started": 26.12
+      },
+      {
         "year": 2022,
         "player_id": 4040715,
         "player_name": "Jalen Hurts",
@@ -3554,31 +3581,6 @@
           }
         ],
         "ppg_started": 25.99
-      },
-      {
-        "year": 2026,
-        "player_id": 4429795,
-        "player_name": "Jahmyr Gibbs",
-        "position": "RB",
-        "total_points": 258.7,
-        "starting_points": 258.7,
-        "bench_points": 0.0,
-        "games_rostered": 11,
-        "games_started": 10,
-        "games_benched": 1,
-        "fantasy_teams": [
-          {
-            "team_id": 1,
-            "team_name": "We Did It, Joe!",
-            "owner_ids": [
-              "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-            ],
-            "owner_names": [
-              "Bennett Schiff"
-            ]
-          }
-        ],
-        "ppg_started": 25.87
       },
       {
         "year": 2022,
@@ -3793,15 +3795,40 @@
     ],
     "worst_starter_ppg": [
       {
+        "year": 2019,
+        "player_id": 9704,
+        "player_name": "Stephen Gostkowski",
+        "position": "K",
+        "total_points": 32.0,
+        "starting_points": 32.0,
+        "bench_points": 0.0,
+        "games_rostered": 13,
+        "games_started": 10,
+        "games_benched": 3,
+        "fantasy_teams": [
+          {
+            "team_id": 11,
+            "team_name": "Finna Win This  Year Ya Diggs?",
+            "owner_ids": [
+              "{96349FBC-DBBD-4841-B49F-BCDBBD9841B6}"
+            ],
+            "owner_names": [
+              "Jeremy Isaacs"
+            ]
+          }
+        ],
+        "ppg_started": 3.2
+      },
+      {
         "year": 2026,
         "player_id": -16004,
         "player_name": "Bengals D/ST",
         "position": "D/ST",
-        "total_points": 19.0,
-        "starting_points": 19.0,
+        "total_points": 26.0,
+        "starting_points": 26.0,
         "bench_points": 0.0,
-        "games_rostered": 6,
-        "games_started": 6,
+        "games_rostered": 7,
+        "games_started": 7,
         "games_benched": 0,
         "fantasy_teams": [
           {
@@ -3835,32 +3862,7 @@
             ]
           }
         ],
-        "ppg_started": 3.17
-      },
-      {
-        "year": 2019,
-        "player_id": 9704,
-        "player_name": "Stephen Gostkowski",
-        "position": "K",
-        "total_points": 32.0,
-        "starting_points": 32.0,
-        "bench_points": 0.0,
-        "games_rostered": 13,
-        "games_started": 10,
-        "games_benched": 3,
-        "fantasy_teams": [
-          {
-            "team_id": 11,
-            "team_name": "Finna Win This  Year Ya Diggs?",
-            "owner_ids": [
-              "{96349FBC-DBBD-4841-B49F-BCDBBD9841B6}"
-            ],
-            "owner_names": [
-              "Jeremy Isaacs"
-            ]
-          }
-        ],
-        "ppg_started": 3.2
+        "ppg_started": 3.71
       },
       {
         "year": 2020,
@@ -4732,6 +4734,27 @@
         "is_playoff": false
       },
       {
+        "year": 2026,
+        "week": 12,
+        "player_id": 4429795,
+        "player_name": "Jahmyr Gibbs",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "DET",
+        "points": 45.7,
+        "started": true,
+        "team_id": 6,
+        "team_name": "Nude Egg",
+        "owner_ids": [
+          "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
+        ],
+        "owner_names": [
+          "Ben Wolbransky"
+        ],
+        "team_won": true,
+        "is_playoff": false
+      },
+      {
         "year": 2025,
         "week": 17,
         "player_id": 3043078,
@@ -4900,27 +4923,6 @@
         ],
         "team_won": true,
         "is_playoff": false
-      },
-      {
-        "year": 2019,
-        "week": 16,
-        "player_id": 3929630,
-        "player_name": "Saquon Barkley",
-        "position": "RB",
-        "slot_position": "RB",
-        "pro_team": "NYG",
-        "points": 41.9,
-        "started": true,
-        "team_id": 5,
-        "team_name": "Wraith Talk",
-        "owner_ids": [
-          "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
-        ],
-        "owner_names": [
-          "Jonathan Coopersmith"
-        ],
-        "team_won": true,
-        "is_playoff": true
       }
     ],
     "WR": [
@@ -6174,22 +6176,22 @@
         "is_playoff": true
       },
       {
-        "year": 2020,
-        "week": 5,
-        "player_id": -16033,
-        "player_name": "Ravens D/ST",
+        "year": 2026,
+        "week": 12,
+        "player_id": -16023,
+        "player_name": "Steelers D/ST",
         "position": "D/ST",
         "slot_position": "D/ST",
-        "pro_team": "BAL",
-        "points": 25.0,
+        "pro_team": "PIT",
+        "points": 26.0,
         "started": true,
-        "team_id": 3,
-        "team_name": "3CHI Robby Hootz",
+        "team_id": 5,
+        "team_name": "Bijan Mustard",
         "owner_ids": [
-          "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
+          "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
         ],
         "owner_names": [
-          "Stefan Lachkar"
+          "Jonathan Coopersmith"
         ],
         "team_won": true,
         "is_playoff": false
@@ -10190,6 +10192,27 @@
       "RB": [
         {
           "year": 2026,
+          "week": 12,
+          "player_id": 4429795,
+          "player_name": "Jahmyr Gibbs",
+          "position": "RB",
+          "slot_position": "RB",
+          "pro_team": "DET",
+          "points": 45.7,
+          "started": true,
+          "team_id": 6,
+          "team_name": "Nude Egg",
+          "owner_ids": [
+            "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
+          ],
+          "owner_names": [
+            "Ben Wolbransky"
+          ],
+          "team_won": true,
+          "is_playoff": false
+        },
+        {
+          "year": 2026,
           "week": 10,
           "player_id": 3117251,
           "player_name": "Christian McCaffrey",
@@ -10205,6 +10228,27 @@
           ],
           "owner_names": [
             "Ryan Vader"
+          ],
+          "team_won": true,
+          "is_playoff": false
+        },
+        {
+          "year": 2026,
+          "week": 12,
+          "player_id": 4241416,
+          "player_name": "Chuba Hubbard",
+          "position": "RB",
+          "slot_position": "RB",
+          "pro_team": "CAR",
+          "points": 42.0,
+          "started": true,
+          "team_id": 5,
+          "team_name": "Bijan Mustard",
+          "owner_ids": [
+            "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
+          ],
+          "owner_names": [
+            "Jonathan Coopersmith"
           ],
           "team_won": true,
           "is_playoff": false
@@ -10232,65 +10276,25 @@
         },
         {
           "year": 2026,
-          "week": 3,
-          "player_id": 4429795,
-          "player_name": "Jahmyr Gibbs",
+          "week": 12,
+          "player_id": 4569173,
+          "player_name": "Rhamondre Stevenson",
           "position": "RB",
           "slot_position": "RB",
-          "pro_team": "DET",
-          "points": 37.9,
+          "pro_team": "NE",
+          "points": 40.0,
           "started": true,
-          "team_id": 1,
-          "team_name": "We Did It, Joe!",
+          "team_id": 2,
+          "team_name": "Jake and Seth",
           "owner_ids": [
-            "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
+            "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}",
+            "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}"
           ],
           "owner_names": [
-            "Bennett Schiff"
+            "Jake Fischer",
+            "Seth Taratoot"
           ],
           "team_won": false,
-          "is_playoff": false
-        },
-        {
-          "year": 2026,
-          "week": 5,
-          "player_id": 4429795,
-          "player_name": "Jahmyr Gibbs",
-          "position": "RB",
-          "slot_position": "RB",
-          "pro_team": "DET",
-          "points": 35.2,
-          "started": true,
-          "team_id": 1,
-          "team_name": "We Did It, Joe!",
-          "owner_ids": [
-            "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-          ],
-          "owner_names": [
-            "Bennett Schiff"
-          ],
-          "team_won": true,
-          "is_playoff": false
-        },
-        {
-          "year": 2026,
-          "week": 7,
-          "player_id": 3916148,
-          "player_name": "Tony Pollard",
-          "position": "RB",
-          "slot_position": "RB",
-          "pro_team": "TEN",
-          "points": 35.0,
-          "started": true,
-          "team_id": 12,
-          "team_name": "Run CMC ft. Omarion",
-          "owner_ids": [
-            "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
-          ],
-          "owner_names": [
-            "Ryan Vader"
-          ],
-          "team_won": true,
           "is_playoff": false
         }
       ],
@@ -10626,6 +10630,27 @@
       "D/ST": [
         {
           "year": 2026,
+          "week": 12,
+          "player_id": -16023,
+          "player_name": "Steelers D/ST",
+          "position": "D/ST",
+          "slot_position": "D/ST",
+          "pro_team": "PIT",
+          "points": 26.0,
+          "started": true,
+          "team_id": 5,
+          "team_name": "Bijan Mustard",
+          "owner_ids": [
+            "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
+          ],
+          "owner_names": [
+            "Jonathan Coopersmith"
+          ],
+          "team_won": true,
+          "is_playoff": false
+        },
+        {
+          "year": 2026,
           "week": 8,
           "player_id": -16030,
           "player_name": "Jaguars D/ST",
@@ -10691,13 +10716,13 @@
         },
         {
           "year": 2026,
-          "week": 1,
-          "player_id": -16023,
-          "player_name": "Steelers D/ST",
+          "week": 12,
+          "player_id": -16028,
+          "player_name": "Commanders D/ST",
           "position": "D/ST",
           "slot_position": "D/ST",
-          "pro_team": "PIT",
-          "points": 19.0,
+          "pro_team": "WSH",
+          "points": 20.0,
           "started": true,
           "team_id": 1,
           "team_name": "We Did It, Joe!",
@@ -10706,27 +10731,6 @@
           ],
           "owner_names": [
             "Bennett Schiff"
-          ],
-          "team_won": true,
-          "is_playoff": false
-        },
-        {
-          "year": 2026,
-          "week": 3,
-          "player_id": -16016,
-          "player_name": "Vikings D/ST",
-          "position": "D/ST",
-          "slot_position": "D/ST",
-          "pro_team": "MIN",
-          "points": 19.0,
-          "started": true,
-          "team_id": 3,
-          "team_name": "Amon-Ra Dog It",
-          "owner_ids": [
-            "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
-          ],
-          "owner_names": [
-            "Stefan Lachkar"
           ],
           "team_won": true,
           "is_playoff": false
@@ -10739,11 +10743,11 @@
       "player_id": 15847,
       "player_name": "Travis Kelce",
       "position": "TE",
-      "weeks_started": 103,
+      "weeks_started": 104,
       "wins_when_started": 61,
-      "win_rate_when_started": 0.5922,
-      "total_starting_points": 1289.66,
-      "ppg_started": 12.52,
+      "win_rate_when_started": 0.5865,
+      "total_starting_points": 1298.76,
+      "ppg_started": 12.49,
       "seasons_count": 7,
       "last_year": 2026
     },
@@ -10751,11 +10755,11 @@
       "player_id": 3139477,
       "player_name": "Patrick Mahomes",
       "position": "QB",
-      "weeks_started": 87,
+      "weeks_started": 88,
       "wins_when_started": 54,
-      "win_rate_when_started": 0.6207,
-      "total_starting_points": 1883.98,
-      "ppg_started": 21.65,
+      "win_rate_when_started": 0.6136,
+      "total_starting_points": 1891.14,
+      "ppg_started": 21.49,
       "seasons_count": 7,
       "last_year": 2026
     },
@@ -10763,11 +10767,11 @@
       "player_id": 3043078,
       "player_name": "Derrick Henry",
       "position": "RB",
-      "weeks_started": 105,
+      "weeks_started": 106,
       "wins_when_started": 51,
-      "win_rate_when_started": 0.4857,
-      "total_starting_points": 1746.5,
-      "ppg_started": 16.63,
+      "win_rate_when_started": 0.4811,
+      "total_starting_points": 1755.6,
+      "ppg_started": 16.56,
       "seasons_count": 7,
       "last_year": 2026
     },
@@ -10787,11 +10791,11 @@
       "player_id": 3117251,
       "player_name": "Christian McCaffrey",
       "position": "RB",
-      "weeks_started": 81,
-      "wins_when_started": 48,
-      "win_rate_when_started": 0.5926,
-      "total_starting_points": 1735.46,
-      "ppg_started": 21.43,
+      "weeks_started": 82,
+      "wins_when_started": 49,
+      "win_rate_when_started": 0.5976,
+      "total_starting_points": 1752.06,
+      "ppg_started": 21.37,
       "seasons_count": 7,
       "last_year": 2026
     },
@@ -10808,18 +10812,6 @@
       "last_year": 2026
     },
     {
-      "player_id": 4047365,
-      "player_name": "Josh Jacobs",
-      "position": "RB",
-      "weeks_started": 88,
-      "wins_when_started": 45,
-      "win_rate_when_started": 0.5114,
-      "total_starting_points": 1299.3,
-      "ppg_started": 14.76,
-      "seasons_count": 7,
-      "last_year": 2026
-    },
-    {
       "player_id": 16800,
       "player_name": "Davante Adams",
       "position": "WR",
@@ -10828,6 +10820,18 @@
       "win_rate_when_started": 0.5114,
       "total_starting_points": 1362.0,
       "ppg_started": 15.48,
+      "seasons_count": 7,
+      "last_year": 2026
+    },
+    {
+      "player_id": 4047365,
+      "player_name": "Josh Jacobs",
+      "position": "RB",
+      "weeks_started": 89,
+      "wins_when_started": 45,
+      "win_rate_when_started": 0.5056,
+      "total_starting_points": 1299.3,
+      "ppg_started": 14.6,
       "seasons_count": 7,
       "last_year": 2026
     },
@@ -10847,23 +10851,11 @@
       "player_id": 4035538,
       "player_name": "David Montgomery",
       "position": "RB",
-      "weeks_started": 80,
+      "weeks_started": 81,
       "wins_when_started": 44,
-      "win_rate_when_started": 0.55,
-      "total_starting_points": 970.24,
-      "ppg_started": 12.13,
-      "seasons_count": 7,
-      "last_year": 2026
-    },
-    {
-      "player_id": 3040151,
-      "player_name": "George Kittle",
-      "position": "TE",
-      "weeks_started": 82,
-      "wins_when_started": 42,
-      "win_rate_when_started": 0.5122,
-      "total_starting_points": 985.7,
-      "ppg_started": 12.02,
+      "win_rate_when_started": 0.5432,
+      "total_starting_points": 976.14,
+      "ppg_started": 12.05,
       "seasons_count": 7,
       "last_year": 2026
     },
@@ -10880,14 +10872,26 @@
       "last_year": 2026
     },
     {
+      "player_id": 3040151,
+      "player_name": "George Kittle",
+      "position": "TE",
+      "weeks_started": 83,
+      "wins_when_started": 42,
+      "win_rate_when_started": 0.506,
+      "total_starting_points": 998.2,
+      "ppg_started": 12.03,
+      "seasons_count": 7,
+      "last_year": 2026
+    },
+    {
       "player_id": 3918298,
       "player_name": "Josh Allen",
       "position": "QB",
-      "weeks_started": 102,
+      "weeks_started": 103,
       "wins_when_started": 42,
-      "win_rate_when_started": 0.4118,
-      "total_starting_points": 2399.7,
-      "ppg_started": 23.53,
+      "win_rate_when_started": 0.4078,
+      "total_starting_points": 2405.24,
+      "ppg_started": 23.35,
       "seasons_count": 7,
       "last_year": 2026
     },
@@ -10907,11 +10911,11 @@
       "player_id": 3042519,
       "player_name": "Aaron Jones",
       "position": "RB",
-      "weeks_started": 77,
-      "wins_when_started": 40,
-      "win_rate_when_started": 0.5195,
-      "total_starting_points": 1079.1,
-      "ppg_started": 14.01,
+      "weeks_started": 79,
+      "wins_when_started": 41,
+      "win_rate_when_started": 0.519,
+      "total_starting_points": 1091.6,
+      "ppg_started": 13.82,
       "seasons_count": 7,
       "last_year": 2026
     },
@@ -10919,11 +10923,11 @@
       "player_id": 4241389,
       "player_name": "CeeDee Lamb",
       "position": "WR",
-      "weeks_started": 74,
+      "weeks_started": 75,
       "wins_when_started": 39,
-      "win_rate_when_started": 0.527,
-      "total_starting_points": 1141.2,
-      "ppg_started": 15.42,
+      "win_rate_when_started": 0.52,
+      "total_starting_points": 1158.1,
+      "ppg_started": 15.44,
       "seasons_count": 6,
       "last_year": 2026
     },
@@ -10931,11 +10935,11 @@
       "player_id": 4374302,
       "player_name": "Amon-Ra St. Brown",
       "position": "WR",
-      "weeks_started": 71,
+      "weeks_started": 72,
       "wins_when_started": 38,
-      "win_rate_when_started": 0.5352,
-      "total_starting_points": 1082.78,
-      "ppg_started": 15.25,
+      "win_rate_when_started": 0.5278,
+      "total_starting_points": 1100.88,
+      "ppg_started": 15.29,
       "seasons_count": 5,
       "last_year": 2026
     },
@@ -10952,27 +10956,39 @@
       "last_year": 2026
     },
     {
+      "player_id": 4430807,
+      "player_name": "Bijan Robinson",
+      "position": "RB",
+      "weeks_started": 60,
+      "wins_when_started": 37,
+      "win_rate_when_started": 0.6167,
+      "total_starting_points": 1006.6,
+      "ppg_started": 16.78,
+      "seasons_count": 4,
+      "last_year": 2026
+    },
+    {
       "player_id": 2976212,
       "player_name": "Stefon Diggs",
       "position": "WR",
-      "weeks_started": 78,
+      "weeks_started": 79,
       "wins_when_started": 37,
-      "win_rate_when_started": 0.4744,
-      "total_starting_points": 1009.52,
-      "ppg_started": 12.94,
+      "win_rate_when_started": 0.4684,
+      "total_starting_points": 1019.62,
+      "ppg_started": 12.91,
       "seasons_count": 7,
       "last_year": 2026
     },
     {
-      "player_id": 4430807,
-      "player_name": "Bijan Robinson",
-      "position": "RB",
-      "weeks_started": 59,
+      "player_id": 4262921,
+      "player_name": "Justin Jefferson",
+      "position": "WR",
+      "weeks_started": 74,
       "wins_when_started": 36,
-      "win_rate_when_started": 0.6102,
-      "total_starting_points": 981.3,
-      "ppg_started": 16.63,
-      "seasons_count": 4,
+      "win_rate_when_started": 0.4865,
+      "total_starting_points": 1037.94,
+      "ppg_started": 14.03,
+      "seasons_count": 6,
       "last_year": 2026
     },
     {
@@ -10988,38 +11004,50 @@
       "last_year": 2026
     },
     {
-      "player_id": 4262921,
-      "player_name": "Justin Jefferson",
+      "player_id": 16737,
+      "player_name": "Mike Evans",
       "position": "WR",
-      "weeks_started": 73,
+      "weeks_started": 76,
       "wins_when_started": 35,
-      "win_rate_when_started": 0.4795,
-      "total_starting_points": 1026.54,
-      "ppg_started": 14.06,
-      "seasons_count": 6,
+      "win_rate_when_started": 0.4605,
+      "total_starting_points": 1014.3,
+      "ppg_started": 13.35,
+      "seasons_count": 7,
       "last_year": 2026
     },
     {
       "player_id": 3929630,
       "player_name": "Saquon Barkley",
       "position": "RB",
-      "weeks_started": 83,
+      "weeks_started": 84,
       "wins_when_started": 35,
-      "win_rate_when_started": 0.4217,
-      "total_starting_points": 1256.3,
-      "ppg_started": 15.14,
+      "win_rate_when_started": 0.4167,
+      "total_starting_points": 1257.0,
+      "ppg_started": 14.96,
       "seasons_count": 7,
+      "last_year": 2026
+    },
+    {
+      "player_id": 4242335,
+      "player_name": "Jonathan Taylor",
+      "position": "RB",
+      "weeks_started": 68,
+      "wins_when_started": 34,
+      "win_rate_when_started": 0.5,
+      "total_starting_points": 1056.7,
+      "ppg_started": 15.54,
+      "seasons_count": 6,
       "last_year": 2026
     },
     {
       "player_id": 4362628,
       "player_name": "Ja'Marr Chase",
       "position": "WR",
-      "weeks_started": 69,
+      "weeks_started": 70,
       "wins_when_started": 34,
-      "win_rate_when_started": 0.4928,
-      "total_starting_points": 1106.92,
-      "ppg_started": 16.04,
+      "win_rate_when_started": 0.4857,
+      "total_starting_points": 1108.92,
+      "ppg_started": 15.84,
       "seasons_count": 5,
       "last_year": 2026
     },
@@ -11027,11 +11055,11 @@
       "player_id": 4259545,
       "player_name": "D'Andre Swift",
       "position": "RB",
-      "weeks_started": 72,
+      "weeks_started": 73,
       "wins_when_started": 34,
-      "win_rate_when_started": 0.4722,
-      "total_starting_points": 898.0,
-      "ppg_started": 12.47,
+      "win_rate_when_started": 0.4658,
+      "total_starting_points": 923.7,
+      "ppg_started": 12.65,
       "seasons_count": 6,
       "last_year": 2026
     },
@@ -11046,18 +11074,6 @@
       "ppg_started": 9.03,
       "seasons_count": 5,
       "last_year": 2024
-    },
-    {
-      "player_id": 16737,
-      "player_name": "Mike Evans",
-      "position": "WR",
-      "weeks_started": 75,
-      "wins_when_started": 34,
-      "win_rate_when_started": 0.4533,
-      "total_starting_points": 1009.4,
-      "ppg_started": 13.46,
-      "seasons_count": 7,
-      "last_year": 2026
     },
     {
       "player_id": 4047646,
@@ -11075,11 +11091,11 @@
       "player_id": 4379399,
       "player_name": "James Cook",
       "position": "RB",
-      "weeks_started": 53,
+      "weeks_started": 54,
       "wins_when_started": 33,
-      "win_rate_when_started": 0.6226,
-      "total_starting_points": 795.8,
-      "ppg_started": 15.02,
+      "win_rate_when_started": 0.6111,
+      "total_starting_points": 814.8,
+      "ppg_started": 15.09,
       "seasons_count": 5,
       "last_year": 2026
     },
@@ -11087,24 +11103,12 @@
       "player_id": -16002,
       "player_name": "Bills D/ST",
       "position": "D/ST",
-      "weeks_started": 60,
+      "weeks_started": 59,
       "wins_when_started": 33,
-      "win_rate_when_started": 0.55,
+      "win_rate_when_started": 0.5593,
       "total_starting_points": 495.0,
-      "ppg_started": 8.25,
+      "ppg_started": 8.39,
       "seasons_count": 7,
-      "last_year": 2026
-    },
-    {
-      "player_id": 4242335,
-      "player_name": "Jonathan Taylor",
-      "position": "RB",
-      "weeks_started": 68,
-      "wins_when_started": 33,
-      "win_rate_when_started": 0.4853,
-      "total_starting_points": 1025.3,
-      "ppg_started": 15.08,
-      "seasons_count": 6,
       "last_year": 2026
     },
     {
@@ -11132,14 +11136,26 @@
       "last_year": 2026
     },
     {
+      "player_id": 2577417,
+      "player_name": "Dak Prescott",
+      "position": "QB",
+      "weeks_started": 59,
+      "wins_when_started": 32,
+      "win_rate_when_started": 0.5424,
+      "total_starting_points": 1263.12,
+      "ppg_started": 21.41,
+      "seasons_count": 7,
+      "last_year": 2026
+    },
+    {
       "player_id": -16025,
       "player_name": "49ers D/ST",
       "position": "D/ST",
-      "weeks_started": 61,
+      "weeks_started": 63,
       "wins_when_started": 32,
-      "win_rate_when_started": 0.5246,
-      "total_starting_points": 464.0,
-      "ppg_started": 7.61,
+      "win_rate_when_started": 0.5079,
+      "total_starting_points": 480.0,
+      "ppg_started": 7.62,
       "seasons_count": 7,
       "last_year": 2026
     },
@@ -11153,18 +11169,6 @@
       "total_starting_points": 785.8,
       "ppg_started": 13.79,
       "seasons_count": 5,
-      "last_year": 2026
-    },
-    {
-      "player_id": 2577417,
-      "player_name": "Dak Prescott",
-      "position": "QB",
-      "weeks_started": 58,
-      "wins_when_started": 31,
-      "win_rate_when_started": 0.5345,
-      "total_starting_points": 1236.58,
-      "ppg_started": 21.32,
-      "seasons_count": 7,
       "last_year": 2026
     },
     {
@@ -11192,6 +11196,18 @@
       "last_year": 2026
     },
     {
+      "player_id": -16023,
+      "player_name": "Steelers D/ST",
+      "position": "D/ST",
+      "weeks_started": 61,
+      "wins_when_started": 31,
+      "win_rate_when_started": 0.5082,
+      "total_starting_points": 538.0,
+      "ppg_started": 8.82,
+      "seasons_count": 7,
+      "last_year": 2026
+    },
+    {
       "player_id": 4040715,
       "player_name": "Jalen Hurts",
       "position": "QB",
@@ -11207,11 +11223,11 @@
       "player_id": 3915416,
       "player_name": "DJ Moore",
       "position": "WR",
-      "weeks_started": 66,
+      "weeks_started": 67,
       "wins_when_started": 31,
-      "win_rate_when_started": 0.4697,
+      "win_rate_when_started": 0.4627,
       "total_starting_points": 760.8,
-      "ppg_started": 11.53,
+      "ppg_started": 11.36,
       "seasons_count": 7,
       "last_year": 2026
     },
@@ -11243,11 +11259,11 @@
       "player_id": 3121023,
       "player_name": "Dallas Goedert",
       "position": "TE",
-      "weeks_started": 56,
+      "weeks_started": 57,
       "wins_when_started": 30,
-      "win_rate_when_started": 0.5357,
-      "total_starting_points": 477.1,
-      "ppg_started": 8.52,
+      "win_rate_when_started": 0.5263,
+      "total_starting_points": 478.5,
+      "ppg_started": 8.39,
       "seasons_count": 7,
       "last_year": 2026
     },
@@ -11255,24 +11271,12 @@
       "player_id": 4427366,
       "player_name": "Breece Hall",
       "position": "RB",
-      "weeks_started": 58,
+      "weeks_started": 59,
       "wins_when_started": 30,
-      "win_rate_when_started": 0.5172,
-      "total_starting_points": 739.16,
-      "ppg_started": 12.74,
+      "win_rate_when_started": 0.5085,
+      "total_starting_points": 741.46,
+      "ppg_started": 12.57,
       "seasons_count": 5,
-      "last_year": 2026
-    },
-    {
-      "player_id": -16023,
-      "player_name": "Steelers D/ST",
-      "position": "D/ST",
-      "weeks_started": 60,
-      "wins_when_started": 30,
-      "win_rate_when_started": 0.5,
-      "total_starting_points": 512.0,
-      "ppg_started": 8.53,
-      "seasons_count": 7,
       "last_year": 2026
     },
     {
@@ -11315,25 +11319,25 @@
       "player_id": 17372,
       "player_name": "Chris Boswell",
       "position": "K",
-      "weeks_started": 41,
+      "weeks_started": 42,
       "wins_when_started": 29,
-      "win_rate_when_started": 0.7073,
-      "total_starting_points": 359.0,
-      "ppg_started": 8.76,
+      "win_rate_when_started": 0.6905,
+      "total_starting_points": 369.0,
+      "ppg_started": 8.79,
       "seasons_count": 5,
       "last_year": 2026
     },
     {
-      "player_id": 2976499,
-      "player_name": "Amari Cooper",
-      "position": "WR",
-      "weeks_started": 54,
+      "player_id": 4361307,
+      "player_name": "Trey McBride",
+      "position": "TE",
+      "weeks_started": 53,
       "wins_when_started": 29,
-      "win_rate_when_started": 0.537,
-      "total_starting_points": 637.4,
-      "ppg_started": 11.8,
-      "seasons_count": 5,
-      "last_year": 2024
+      "win_rate_when_started": 0.5472,
+      "total_starting_points": 664.8,
+      "ppg_started": 12.54,
+      "seasons_count": 4,
+      "last_year": 2026
     }
   ],
   "opening_week_top": [
@@ -11936,6 +11940,27 @@
       "is_playoff": true
     },
     {
+      "year": 2026,
+      "week": 12,
+      "player_id": 4241478,
+      "player_name": "DeVonta Smith",
+      "position": "WR",
+      "slot_position": "BE",
+      "pro_team": "PHI",
+      "points": 37.5,
+      "started": false,
+      "team_id": 9,
+      "team_name": "Saquads squad  Ship",
+      "owner_ids": [
+        "{8D1E7E24-92F1-49FC-ADF1-C8193EA1C44E}"
+      ],
+      "owner_names": [
+        "Adam Heckelman"
+      ],
+      "team_won": true,
+      "is_playoff": false
+    },
+    {
       "year": 2019,
       "week": 8,
       "player_id": 2979477,
@@ -12168,27 +12193,6 @@
         "Seth Taratoot"
       ],
       "team_won": true,
-      "is_playoff": false
-    },
-    {
-      "year": 2022,
-      "week": 2,
-      "player_id": 4372016,
-      "player_name": "Jaylen Waddle",
-      "position": "WR",
-      "slot_position": "BE",
-      "pro_team": "MIA",
-      "points": 34.6,
-      "started": false,
-      "team_id": 9,
-      "team_name": "Saquads squad  Ship",
-      "owner_ids": [
-        "{8D1E7E24-92F1-49FC-ADF1-C8193EA1C44E}"
-      ],
-      "owner_names": [
-        "Adam Heckelman"
-      ],
-      "team_won": false,
       "is_playoff": false
     }
   ],
@@ -13885,17 +13889,61 @@
           "owner_names": [
             "Bennett Schiff"
           ],
-          "starting_points": 258.7,
-          "games_started": 11,
-          "team_wins_when_started": 4,
-          "team_winning_share_sum": 2.0455,
-          "ppg_started": 23.52,
-          "team_wins": 4,
-          "team_games": 12,
-          "team_win_rate": 0.3333,
-          "mvp_score": 363.18
+          "starting_points": 304.4,
+          "games_started": 12,
+          "team_wins_when_started": 5,
+          "team_winning_share_sum": 2.4008,
+          "ppg_started": 25.37,
+          "team_wins": 5,
+          "team_games": 13,
+          "team_win_rate": 0.3846,
+          "mvp_score": 434.96
         },
         "runners_up": [
+          {
+            "player_id": 3915511,
+            "player_name": "Joe Burrow",
+            "position": "QB",
+            "team_id": 1,
+            "team_name": "We Did It, Joe!",
+            "owner_ids": [
+              "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
+            ],
+            "owner_names": [
+              "Bennett Schiff"
+            ],
+            "starting_points": 261.16,
+            "games_started": 11,
+            "team_wins_when_started": 4,
+            "team_winning_share_sum": 2.0263,
+            "ppg_started": 23.74,
+            "team_wins": 5,
+            "team_games": 13,
+            "team_win_rate": 0.3846,
+            "mvp_score": 372.17
+          },
+          {
+            "player_id": 2577417,
+            "player_name": "Dak Prescott",
+            "position": "QB",
+            "team_id": 9,
+            "team_name": "Saquads squad  Ship",
+            "owner_ids": [
+              "{8D1E7E24-92F1-49FC-ADF1-C8193EA1C44E}"
+            ],
+            "owner_names": [
+              "Adam Heckelman"
+            ],
+            "starting_points": 234.0,
+            "games_started": 11,
+            "team_wins_when_started": 7,
+            "team_winning_share_sum": 1.978,
+            "ppg_started": 21.27,
+            "team_wins": 8,
+            "team_games": 13,
+            "team_win_rate": 0.6154,
+            "mvp_score": 365.34
+          },
           {
             "player_id": 3918298,
             "player_name": "Josh Allen",
@@ -13910,59 +13958,15 @@
               "Jake Fischer",
               "Seth Taratoot"
             ],
-            "starting_points": 243.68,
-            "games_started": 11,
+            "starting_points": 249.22,
+            "games_started": 12,
             "team_wins_when_started": 4,
-            "team_winning_share_sum": 2.1524,
-            "ppg_started": 22.15,
+            "team_winning_share_sum": 2.2005,
+            "ppg_started": 20.77,
             "team_wins": 4,
-            "team_games": 12,
-            "team_win_rate": 0.3333,
-            "mvp_score": 348.87
-          },
-          {
-            "player_id": 3915511,
-            "player_name": "Joe Burrow",
-            "position": "QB",
-            "team_id": 1,
-            "team_name": "We Did It, Joe!",
-            "owner_ids": [
-              "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-            ],
-            "owner_names": [
-              "Bennett Schiff"
-            ],
-            "starting_points": 242.02,
-            "games_started": 10,
-            "team_wins_when_started": 3,
-            "team_winning_share_sum": 1.909,
-            "ppg_started": 24.2,
-            "team_wins": 4,
-            "team_games": 12,
-            "team_win_rate": 0.3333,
-            "mvp_score": 339.63
-          },
-          {
-            "player_id": 2577417,
-            "player_name": "Dak Prescott",
-            "position": "QB",
-            "team_id": 9,
-            "team_name": "Saquads squad  Ship",
-            "owner_ids": [
-              "{8D1E7E24-92F1-49FC-ADF1-C8193EA1C44E}"
-            ],
-            "owner_names": [
-              "Adam Heckelman"
-            ],
-            "starting_points": 207.46,
-            "games_started": 10,
-            "team_wins_when_started": 6,
-            "team_winning_share_sum": 1.7882,
-            "ppg_started": 20.75,
-            "team_wins": 7,
-            "team_games": 12,
-            "team_win_rate": 0.5833,
-            "mvp_score": 321.62
+            "team_games": 13,
+            "team_win_rate": 0.3077,
+            "mvp_score": 353.58
           },
           {
             "player_id": 4430878,
@@ -13976,15 +13980,15 @@
             "owner_names": [
               "Jules Salkind"
             ],
-            "starting_points": 223.66,
-            "games_started": 10,
+            "starting_points": 246.96,
+            "games_started": 12,
             "team_wins_when_started": 4,
-            "team_winning_share_sum": 1.9983,
-            "ppg_started": 22.37,
+            "team_winning_share_sum": 2.2383,
+            "ppg_started": 20.58,
             "team_wins": 4,
-            "team_games": 12,
-            "team_win_rate": 0.3333,
-            "mvp_score": 320.89
+            "team_games": 13,
+            "team_win_rate": 0.3077,
+            "mvp_score": 352.1
           }
         ]
       },

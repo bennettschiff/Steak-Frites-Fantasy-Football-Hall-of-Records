@@ -1272,6 +1272,30 @@
         "use_adp_next_year": false
       },
       {
+        "team_id": 3,
+        "player_id": 4432708,
+        "player_name": "Marvin Harrison Jr.",
+        "position": "WR",
+        "pro_team": "HOU",
+        "base_round_this_year": 5,
+        "origin": "drafted",
+        "drafted_by_team_id": 2,
+        "consecutive_keeper_years_through_current": 0,
+        "use_adp_next_year": false
+      },
+      {
+        "team_id": 3,
+        "player_id": 4568490,
+        "player_name": "RJ Harvey",
+        "position": "RB",
+        "pro_team": "DEN",
+        "base_round_this_year": 9,
+        "origin": "drafted",
+        "drafted_by_team_id": 12,
+        "consecutive_keeper_years_through_current": 0,
+        "use_adp_next_year": false
+      },
+      {
         "team_id": 11,
         "player_id": 4430878,
         "player_name": "Jaxon Smith-Njigba",

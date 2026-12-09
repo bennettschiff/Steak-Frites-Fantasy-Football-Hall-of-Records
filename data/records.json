@@ -24050,23 +24050,23 @@
       "final_standing": 10
     },
     {
-      "year": 2023,
-      "team_id": 1,
-      "team": "Started From The Bottom",
+      "year": 2026,
+      "team_id": 3,
+      "team": "Amon-Ra Dog It",
       "owner_names": [
-        "Bennett Schiff"
+        "Stefan Lachkar"
       ],
       "owner_ids": [
-        "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
+        "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
       ],
-      "wins": 8,
+      "wins": 7,
       "losses": 6,
       "ties": 0,
-      "points_for": 1643.88,
-      "points_against": 1519.56,
-      "games": 14,
-      "ppg": 117.42,
-      "final_standing": 2
+      "points_for": 1652.88,
+      "points_against": 1626.24,
+      "games": 13,
+      "ppg": 127.14,
+      "final_standing": 0
     }
   ],
   "lowest_season_pf": [
@@ -24337,25 +24337,23 @@
       "final_standing": 11
     },
     {
-      "year": 2026,
-      "team_id": 10,
-      "team": "Team Goldstein",
+      "year": 2023,
+      "team_id": 2,
+      "team": "Traded James Harden!",
       "owner_names": [
-        "Jordan Klein",
-        "Ben Goldstein"
+        "Jake Fischer"
       ],
       "owner_ids": [
-        "{CBF6473A-C5A3-46D7-8EF8-BFAF0D868891}",
-        "{CBF6473A-C5A3-46D7-8EF8-BFAF0D868891}"
+        "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}"
       ],
-      "wins": 7,
-      "losses": 5,
+      "wins": 5,
+      "losses": 9,
       "ties": 0,
-      "points_for": 1307.8,
-      "points_against": 1412.56,
-      "games": 12,
-      "ppg": 108.98,
-      "final_standing": 0
+      "points_for": 1318.64,
+      "points_against": 1440.14,
+      "games": 14,
+      "ppg": 94.19,
+      "final_standing": 8
     }
   ],
   "best_season_ppg": [
@@ -24455,44 +24453,6 @@
       "final_standing": 1
     },
     {
-      "year": 2026,
-      "team_id": 3,
-      "team": "Amon-Ra Dog It",
-      "owner_names": [
-        "Stefan Lachkar"
-      ],
-      "owner_ids": [
-        "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
-      ],
-      "wins": 7,
-      "losses": 5,
-      "ties": 0,
-      "points_for": 1543.96,
-      "points_against": 1509.02,
-      "games": 12,
-      "ppg": 128.66,
-      "final_standing": 0
-    },
-    {
-      "year": 2026,
-      "team_id": 5,
-      "team": "Bijan Mustard",
-      "owner_names": [
-        "Jonathan Coopersmith"
-      ],
-      "owner_ids": [
-        "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
-      ],
-      "wins": 6,
-      "losses": 6,
-      "ties": 0,
-      "points_for": 1540.54,
-      "points_against": 1479.42,
-      "games": 12,
-      "ppg": 128.38,
-      "final_standing": 0
-    },
-    {
       "year": 2020,
       "team_id": 1,
       "team": "JewJew Smith-Schiffler",
@@ -24513,40 +24473,40 @@
     },
     {
       "year": 2026,
-      "team_id": 1,
-      "team": "We Did It, Joe!",
+      "team_id": 3,
+      "team": "Amon-Ra Dog It",
       "owner_names": [
-        "Bennett Schiff"
+        "Stefan Lachkar"
       ],
       "owner_ids": [
-        "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
+        "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
       ],
-      "wins": 5,
-      "losses": 7,
+      "wins": 7,
+      "losses": 6,
       "ties": 0,
-      "points_for": 1502.96,
-      "points_against": 1506.82,
-      "games": 12,
-      "ppg": 125.25,
+      "points_for": 1652.88,
+      "points_against": 1626.24,
+      "games": 13,
+      "ppg": 127.14,
       "final_standing": 0
     },
     {
       "year": 2026,
-      "team_id": 12,
-      "team": "Run CMC ft. Omarion",
+      "team_id": 5,
+      "team": "Bijan Mustard",
       "owner_names": [
-        "Ryan Vader"
+        "Jonathan Coopersmith"
       ],
       "owner_ids": [
-        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+        "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
       ],
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "points_for": 1499.4,
-      "points_against": 1394.18,
-      "games": 12,
-      "ppg": 124.95,
+      "points_for": 1642.02,
+      "points_against": 1568.32,
+      "games": 13,
+      "ppg": 126.31,
       "final_standing": 0
     },
     {
@@ -24589,6 +24549,44 @@
     },
     {
       "year": 2026,
+      "team_id": 12,
+      "team": "Run CMC ft. Omarion",
+      "owner_names": [
+        "Ryan Vader"
+      ],
+      "owner_ids": [
+        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+      ],
+      "wins": 7,
+      "losses": 6,
+      "ties": 0,
+      "points_for": 1617.98,
+      "points_against": 1550.94,
+      "games": 13,
+      "ppg": 124.46,
+      "final_standing": 0
+    },
+    {
+      "year": 2026,
+      "team_id": 1,
+      "team": "We Did It, Joe!",
+      "owner_names": [
+        "Bennett Schiff"
+      ],
+      "owner_ids": [
+        "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
+      ],
+      "wins": 6,
+      "losses": 7,
+      "ties": 0,
+      "points_for": 1606.6,
+      "points_against": 1591.22,
+      "games": 13,
+      "ppg": 123.58,
+      "final_standing": 0
+    },
+    {
+      "year": 2026,
       "team_id": 9,
       "team": "Saquads squad  Ship",
       "owner_names": [
@@ -24597,13 +24595,13 @@
       "owner_ids": [
         "{8D1E7E24-92F1-49FC-ADF1-C8193EA1C44E}"
       ],
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "ties": 0,
-      "points_for": 1485.56,
-      "points_against": 1384.34,
-      "games": 12,
-      "ppg": 123.8,
+      "points_for": 1602.78,
+      "points_against": 1493.26,
+      "games": 13,
+      "ppg": 123.29,
       "final_standing": 0
     },
     {
@@ -25200,7 +25198,7 @@
       "final_standing": 1
     },
     {
-      "year": 2020,
+      "year": 2026,
       "team_id": 9,
       "team": "Saquads squad  Ship",
       "owner_names": [
@@ -25212,11 +25210,11 @@
       "wins": 9,
       "losses": 4,
       "ties": 0,
-      "points_for": 1523.88,
-      "points_against": 1412.98,
+      "points_for": 1602.78,
+      "points_against": 1493.26,
       "games": 13,
-      "ppg": 117.22,
-      "final_standing": 2
+      "ppg": 123.29,
+      "final_standing": 0
     }
   ],
   "worst_records": [
@@ -25411,6 +25409,25 @@
       "final_standing": 8
     },
     {
+      "year": 2026,
+      "team_id": 11,
+      "team": "Monanguys",
+      "owner_names": [
+        "Jules Salkind"
+      ],
+      "owner_ids": [
+        "{93FE02E3-D523-4B1D-AC57-E31C8D235433}"
+      ],
+      "wins": 4,
+      "losses": 9,
+      "ties": 0,
+      "points_for": 1402.74,
+      "points_against": 1506.48,
+      "games": 13,
+      "ppg": 107.9,
+      "final_standing": 0
+    },
+    {
       "year": 2019,
       "team_id": 3,
       "team": "Running The Table",
@@ -25487,25 +25504,6 @@
       "games": 14,
       "ppg": 116.82,
       "final_standing": 7
-    },
-    {
-      "year": 2017,
-      "team_id": 5,
-      "team": "Why In Such  A Murray? ",
-      "owner_names": [
-        "Yogev Almog"
-      ],
-      "owner_ids": [
-        "{4F5F2872-3868-445B-A9B7-97762020CC26}"
-      ],
-      "wins": 5,
-      "losses": 8,
-      "ties": 0,
-      "points_for": 1166.38,
-      "points_against": 1371.0,
-      "games": 13,
-      "ppg": 89.72,
-      "final_standing": 9
     }
   ],
   "champions": [
@@ -26459,10 +26457,10 @@
       "display_name": "Ryan Vader",
       "seasons": 10,
       "wins": 80,
-      "losses": 53,
+      "losses": 54,
       "ties": 0,
-      "points_for": 15588.0,
-      "points_against": 14336.8,
+      "points_for": 15706.58,
+      "points_against": 14493.56,
       "championships": 2,
       "runner_ups": 2,
       "third_place_finishes": 1,
@@ -26471,20 +26469,20 @@
       "worst_finish": 12,
       "high_score": 185.5,
       "low_score": 70.0,
-      "games_played": 133,
-      "win_pct": 0.6015,
-      "points_diff": 1251.2,
-      "ppg": 117.2
+      "games_played": 134,
+      "win_pct": 0.597,
+      "points_diff": 1213.02,
+      "ppg": 117.21
     },
     {
       "owner_id": "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}",
       "display_name": "Stefan Lachkar",
       "seasons": 10,
       "wins": 76,
-      "losses": 57,
+      "losses": 58,
       "ties": 0,
-      "points_for": 15545.42,
-      "points_against": 14870.42,
+      "points_for": 15654.34,
+      "points_against": 14987.64,
       "championships": 2,
       "runner_ups": 1,
       "third_place_finishes": 0,
@@ -26493,10 +26491,10 @@
       "worst_finish": 8,
       "high_score": 180.56,
       "low_score": 72.34,
-      "games_played": 133,
-      "win_pct": 0.5714,
-      "points_diff": 675.0,
-      "ppg": 116.88
+      "games_played": 134,
+      "win_pct": 0.5672,
+      "points_diff": 666.7,
+      "ppg": 116.82
     },
     {
       "owner_id": "{600CAC49-2450-42EF-ABF1-33E7F0327DE9}",
@@ -26524,11 +26522,11 @@
       "owner_id": "{3A1A4E24-2A98-4038-9A4E-242A98803865}",
       "display_name": "Bennett Schiff",
       "seasons": 10,
-      "wins": 70,
+      "wins": 71,
       "losses": 62,
       "ties": 1,
-      "points_for": 15111.92,
-      "points_against": 14725.62,
+      "points_for": 15215.56,
+      "points_against": 14810.02,
       "championships": 0,
       "runner_ups": 1,
       "third_place_finishes": 3,
@@ -26537,42 +26535,20 @@
       "worst_finish": 9,
       "high_score": 176.28,
       "low_score": 57.48,
-      "games_played": 133,
-      "win_pct": 0.5301,
-      "points_diff": 386.3,
-      "ppg": 113.62
-    },
-    {
-      "owner_id": "{93FE02E3-D523-4B1D-AC57-E31C8D235433}",
-      "display_name": "Jules Salkind",
-      "seasons": 3,
-      "wins": 21,
-      "losses": 19,
-      "ties": 0,
-      "points_for": 4804.06,
-      "points_against": 4647.3,
-      "championships": 0,
-      "runner_ups": 0,
-      "third_place_finishes": 0,
-      "playoff_appearances": 1,
-      "best_finish": 5,
-      "worst_finish": 9,
-      "high_score": 185.96,
-      "low_score": 69.24,
-      "games_played": 40,
-      "win_pct": 0.525,
-      "points_diff": 156.76,
-      "ppg": 120.1
+      "games_played": 134,
+      "win_pct": 0.5336,
+      "points_diff": 405.54,
+      "ppg": 113.55
     },
     {
       "owner_id": "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}",
       "display_name": "Ben Katz",
       "seasons": 10,
-      "wins": 69,
+      "wins": 70,
       "losses": 64,
       "ties": 0,
-      "points_for": 15000.18,
-      "points_against": 15238.9,
+      "points_for": 15113.5,
+      "points_against": 15329.32,
       "championships": 0,
       "runner_ups": 1,
       "third_place_finishes": 2,
@@ -26581,20 +26557,20 @@
       "worst_finish": 8,
       "high_score": 171.0,
       "low_score": 62.5,
-      "games_played": 133,
-      "win_pct": 0.5188,
-      "points_diff": -238.72,
-      "ppg": 112.78
+      "games_played": 134,
+      "win_pct": 0.5224,
+      "points_diff": -215.82,
+      "ppg": 112.79
     },
     {
       "owner_id": "{429F0506-3667-4F0B-A2ED-1761D0A3F682}",
       "display_name": "Ben Wolbransky",
       "seasons": 9,
       "wins": 62,
-      "losses": 58,
+      "losses": 59,
       "ties": 0,
-      "points_for": 13419.62,
-      "points_against": 13144.08,
+      "points_for": 13510.04,
+      "points_against": 13257.4,
       "championships": 1,
       "runner_ups": 0,
       "third_place_finishes": 0,
@@ -26603,10 +26579,32 @@
       "worst_finish": 9,
       "high_score": 174.58,
       "low_score": 63.5,
-      "games_played": 120,
-      "win_pct": 0.5167,
-      "points_diff": 275.54,
-      "ppg": 111.83
+      "games_played": 121,
+      "win_pct": 0.5124,
+      "points_diff": 252.64,
+      "ppg": 111.65
+    },
+    {
+      "owner_id": "{93FE02E3-D523-4B1D-AC57-E31C8D235433}",
+      "display_name": "Jules Salkind",
+      "seasons": 3,
+      "wins": 21,
+      "losses": 20,
+      "ties": 0,
+      "points_for": 4888.46,
+      "points_against": 4750.94,
+      "championships": 0,
+      "runner_ups": 0,
+      "third_place_finishes": 0,
+      "playoff_appearances": 1,
+      "best_finish": 5,
+      "worst_finish": 9,
+      "high_score": 185.96,
+      "low_score": 69.24,
+      "games_played": 41,
+      "win_pct": 0.5122,
+      "points_diff": 137.52,
+      "ppg": 119.23
     },
     {
       "owner_id": "{5431883D-E365-4401-97B9-DAD7EC2156AD}",
@@ -26634,11 +26632,11 @@
       "owner_id": "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}",
       "display_name": "Jonathan Coopersmith",
       "seasons": 9,
-      "wins": 59,
+      "wins": 60,
       "losses": 60,
       "ties": 1,
-      "points_for": 13376.02,
-      "points_against": 13377.74,
+      "points_for": 13477.5,
+      "points_against": 13466.64,
       "championships": 2,
       "runner_ups": 1,
       "third_place_finishes": 0,
@@ -26647,10 +26645,32 @@
       "worst_finish": 10,
       "high_score": 167.56,
       "low_score": 58.5,
-      "games_played": 120,
-      "win_pct": 0.4958,
-      "points_diff": -1.72,
-      "ppg": 111.47
+      "games_played": 121,
+      "win_pct": 0.5,
+      "points_diff": 10.86,
+      "ppg": 111.38
+    },
+    {
+      "owner_id": "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}",
+      "display_name": "Jake Fischer",
+      "seasons": 8,
+      "wins": 50,
+      "losses": 58,
+      "ties": 0,
+      "points_for": 12061.68,
+      "points_against": 12385.86,
+      "championships": 1,
+      "runner_ups": 1,
+      "third_place_finishes": 1,
+      "playoff_appearances": 5,
+      "best_finish": 1,
+      "worst_finish": 8,
+      "high_score": 188.7,
+      "low_score": 65.04,
+      "games_played": 108,
+      "win_pct": 0.463,
+      "points_diff": -324.18,
+      "ppg": 111.68
     },
     {
       "owner_id": "{4F5F2872-3868-445B-A9B7-97762020CC26}",
@@ -26719,36 +26739,14 @@
       "ppg": 111.74
     },
     {
-      "owner_id": "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}",
-      "display_name": "Jake Fischer",
-      "seasons": 8,
-      "wins": 49,
-      "losses": 58,
-      "ties": 0,
-      "points_for": 11904.92,
-      "points_against": 12267.28,
-      "championships": 1,
-      "runner_ups": 1,
-      "third_place_finishes": 1,
-      "playoff_appearances": 5,
-      "best_finish": 1,
-      "worst_finish": 8,
-      "high_score": 188.7,
-      "low_score": 65.04,
-      "games_played": 107,
-      "win_pct": 0.4579,
-      "points_diff": -362.36,
-      "ppg": 111.26
-    },
-    {
       "owner_id": "{8D1E7E24-92F1-49FC-ADF1-C8193EA1C44E}",
       "display_name": "Adam Heckelman",
       "seasons": 7,
-      "wins": 42,
+      "wins": 43,
       "losses": 52,
       "ties": 0,
-      "points_for": 10508.78,
-      "points_against": 10772.02,
+      "points_for": 10626.0,
+      "points_against": 10880.94,
       "championships": 0,
       "runner_ups": 1,
       "third_place_finishes": 0,
@@ -26757,32 +26755,10 @@
       "worst_finish": 10,
       "high_score": 166.26,
       "low_score": 30.0,
-      "games_played": 94,
-      "win_pct": 0.4468,
-      "points_diff": -263.24,
-      "ppg": 111.8
-    },
-    {
-      "owner_id": "{CBF6473A-C5A3-46D7-8EF8-BFAF0D868891}",
-      "display_name": "Ben Goldstein",
-      "seasons": 9,
-      "wins": 51,
-      "losses": 69,
-      "ties": 0,
-      "points_for": 13024.5,
-      "points_against": 13803.18,
-      "championships": 0,
-      "runner_ups": 0,
-      "third_place_finishes": 2,
-      "playoff_appearances": 3,
-      "best_finish": 3,
-      "worst_finish": 10,
-      "high_score": 163.5,
-      "low_score": 54.54,
-      "games_played": 120,
-      "win_pct": 0.425,
-      "points_diff": -778.68,
-      "ppg": 108.54
+      "games_played": 95,
+      "win_pct": 0.4526,
+      "points_diff": -254.94,
+      "ppg": 111.85
     },
     {
       "owner_id": "{61CFF49A-6ECD-4466-8FF4-9A6ECD9466D1}",
@@ -26805,6 +26781,28 @@
       "win_pct": 0.4231,
       "points_diff": -97.74,
       "ppg": 91.03
+    },
+    {
+      "owner_id": "{CBF6473A-C5A3-46D7-8EF8-BFAF0D868891}",
+      "display_name": "Ben Goldstein",
+      "seasons": 9,
+      "wins": 51,
+      "losses": 70,
+      "ties": 0,
+      "points_for": 13113.4,
+      "points_against": 13904.66,
+      "championships": 0,
+      "runner_ups": 0,
+      "third_place_finishes": 2,
+      "playoff_appearances": 3,
+      "best_finish": 3,
+      "worst_finish": 10,
+      "high_score": 163.5,
+      "low_score": 54.54,
+      "games_played": 121,
+      "win_pct": 0.4215,
+      "points_diff": -791.26,
+      "ppg": 108.38
     },
     {
       "owner_id": "{92775292-B9FA-4B38-B752-92B9FADB38B0}",
@@ -27183,11 +27181,11 @@
     {
       "owner_a": "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}",
       "owner_b": "{429F0506-3667-4F0B-A2ED-1761D0A3F682}",
-      "wins": 3,
+      "wins": 4,
       "losses": 7,
       "ties": 0,
-      "points_for": 1009.04,
-      "points_against": 1157.88
+      "points_for": 1122.36,
+      "points_against": 1248.3
     },
     {
       "owner_a": "{600CAC49-2450-42EF-ABF1-33E7F0327DE9}",
@@ -27858,11 +27856,11 @@
     {
       "owner_a": "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}",
       "owner_b": "{CBF6473A-C5A3-46D7-8EF8-BFAF0D868891}",
-      "wins": 2,
+      "wins": 3,
       "losses": 5,
       "ties": 0,
-      "points_for": 695.42,
-      "points_against": 761.96
+      "points_for": 796.9,
+      "points_against": 850.86
     },
     {
       "owner_a": "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}",
@@ -28200,11 +28198,11 @@
     {
       "owner_a": "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}",
       "owner_b": "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}",
-      "wins": 1,
+      "wins": 2,
       "losses": 2,
       "ties": 0,
-      "points_for": 328.52,
-      "points_against": 360.6
+      "points_for": 485.28,
+      "points_against": 479.18
     },
     {
       "owner_a": "{429F0506-3667-4F0B-A2ED-1761D0A3F682}",
@@ -28380,11 +28378,11 @@
     {
       "owner_a": "{8D1E7E24-92F1-49FC-ADF1-C8193EA1C44E}",
       "owner_b": "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}",
-      "wins": 2,
+      "wins": 3,
       "losses": 2,
       "ties": 0,
-      "points_for": 438.56,
-      "points_against": 479.46
+      "points_for": 555.78,
+      "points_against": 588.38
     },
     {
       "owner_a": "{96349FBC-DBBD-4841-B49F-BCDBBD9841B6}",
@@ -28804,10 +28802,10 @@
       "owner_a": "{93FE02E3-D523-4B1D-AC57-E31C8D235433}",
       "owner_b": "{3A1A4E24-2A98-4038-9A4E-242A98803865}",
       "wins": 1,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
-      "points_for": 252.56,
-      "points_against": 248.16
+      "points_for": 336.96,
+      "points_against": 351.8
     },
     {
       "owner_a": "{93FE02E3-D523-4B1D-AC57-E31C8D235433}",

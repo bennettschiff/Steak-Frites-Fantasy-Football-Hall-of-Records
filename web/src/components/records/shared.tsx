@@ -1,8 +1,25 @@
 "use client";
 
 import Link from "next/link";
+import { createContext, useContext } from "react";
 
 export type SortDir = "asc" | "desc";
+
+export const PlayoffSchedule = createContext<Record<number, number | null>>({});
+const PLAYOFF_ROUNDS = ["First Round", "Semi-Finals", "Championship"];
+
+export function GameWhen({ game }: { game: { year: number; week: number } }) {
+  const regularWeeks = useContext(PlayoffSchedule)[game.year];
+  const round = regularWeeks == null ? null : PLAYOFF_ROUNDS[game.week - regularWeeks - 1];
+
+  return (
+    <td className="px-3 py-2 text-xs font-semibold text-[#766d61] align-top whitespace-nowrap">
+      <Link href={`/seasons/${game.year}`} className="hover:underline hover:text-[#123d35]">
+        {game.year} {round ? <span className="block font-normal">{round}</span> : `W${game.week}`}
+      </Link>
+    </td>
+  );
+}
 
 /** Keeps the record category visible above the column labels while rows scroll. */
 export function RecordTableTitle({ children }: { children: React.ReactNode }) {

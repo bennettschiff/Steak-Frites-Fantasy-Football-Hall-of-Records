@@ -14,6 +14,10 @@ export default function RecordsPage() {
   const meta = loadMeta();
   const currentYear = meta.current_year;
   const season = loadSeason(currentYear);
+  const regularWeeksByYear = Object.fromEntries(meta.years.map(year => {
+    const { settings } = year === currentYear ? season : loadSeason(year);
+    return [year, settings.reg_season_count];
+  }));
   const completedWeeks = season.matchups.filter(m => m.home_score != null && m.away_score != null && (m.home_score > 0 || m.away_score > 0)).map(m => m.week);
   const latestWeek = Math.max(0, ...completedWeeks);
   const regularSeasonWeeks = season.settings.reg_season_count ?? 14;
@@ -82,6 +86,7 @@ export default function RecordsPage() {
       </header>
 
       <RecordBookTabs
+        regularWeeksByYear={regularWeeksByYear}
         records={{
           opening_week_highest: r.opening_week_highest,
           opening_week_lowest: r.opening_week_lowest,

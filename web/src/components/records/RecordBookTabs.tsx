@@ -7,6 +7,7 @@ import MatchupTable from "./MatchupTable";
 import SeasonTable from "./SeasonTable";
 import StreakTable from "./StreakTable";
 import TeamGameTable from "./TeamGameTable";
+import { PlayoffSchedule } from "./shared";
 
 const TABS = [
   { id: "single-week", label: "Single Week", description: "Regular-season game records" },
@@ -35,12 +36,14 @@ type RecordBookData = Pick<
 
 export default function RecordBookTabs({
   records,
+  regularWeeksByYear,
   playerContent,
   playerSeasonContent,
   seasonHistoryContent,
   openingPlayerContent,
 }: {
   records: RecordBookData;
+  regularWeeksByYear: Record<number, number | null>;
   playerContent: ReactNode;
   playerSeasonContent: ReactNode;
   seasonHistoryContent: ReactNode;
@@ -136,7 +139,7 @@ export default function RecordBookTabs({
         id="record-tab-panel"
         role="tabpanel"
         aria-labelledby={`record-tab-${activeTab}`}
-        className="space-y-10"
+        className={`space-y-10 ${activeTab === "playoffs" ? "max-sm:[&_th]:px-2 max-sm:[&_td]:px-2" : ""}`}
       >
         {activeTab === "week-one" && (
           <>
@@ -159,7 +162,9 @@ export default function RecordBookTabs({
         )}
 
         {activeTab === "playoffs" && (
-          <GameRecordSections records={records.game_records.playoffs} context="playoff" />
+          <PlayoffSchedule value={regularWeeksByYear}>
+            <GameRecordSections records={records.game_records.playoffs} context="playoff" />
+          </PlayoffSchedule>
         )}
 
         {activeTab === "championship" && (

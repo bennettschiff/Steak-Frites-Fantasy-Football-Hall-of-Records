@@ -1,10 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import type { MatchupGame } from "@/lib/types";
 import { fmt } from "@/lib/format";
-import { OwnerNames, RecordTableTitle, SortDir, SortHeader, cmp } from "./shared";
+import { GameWhen, OwnerNames, RecordTableTitle, SortDir, SortHeader, cmp } from "./shared";
 
 type ColKey = "rank" | "when" | "matchup" | "value";
 
@@ -82,11 +81,7 @@ export default function MatchupTable({
                 <td className="px-3 py-2 align-top">
                   <span className="rank-medal" data-rank={originalRank}>{originalRank}</span>
                 </td>
-                <td className="px-3 py-2 text-xs font-semibold text-[#766d61] align-top whitespace-nowrap">
-                  <Link href={`/seasons/${g.year}`} className="hover:underline hover:text-[#123d35]">
-                    {g.year} W{g.week}
-                  </Link>
-                </td>
+                <GameWhen game={g} />
                 <td className="px-3 py-2 align-top">
                   <div className="flex flex-wrap items-baseline gap-x-2">
                     <OwnerNames className={homeWon ? "font-black" : "font-semibold"} names={g.home_owners ?? []} ids={g.home_owner_ids ?? []} />

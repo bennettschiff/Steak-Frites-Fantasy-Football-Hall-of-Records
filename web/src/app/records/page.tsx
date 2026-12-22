@@ -2,8 +2,8 @@ import Link from "next/link";
 import { loadMeta, loadPlayers, loadRecords, loadSeason } from "@/lib/data";
 import { fmt } from "@/lib/format";
 import RecordBookTabs from "@/components/records/RecordBookTabs";
-import { recordHighlights } from "@/lib/record-highlights";
-import PlayerSeasonRecords from "@/components/records/PlayerSeasonRecords";
+import { recordHighlights, regularSeasonProgress } from "@/lib/record-highlights";
+import PlayerSeasonRecords, { PlayerPlayoffRecords } from "@/components/records/PlayerSeasonRecords";
 import PlayerRecordsSections, { OpeningWeekPlayers, PlayerSeasonHistory } from "@/components/records/PlayerRecordsSections";
 
 export const metadata = { title: "Records — Steak Frites" };
@@ -18,10 +18,8 @@ export default function RecordsPage() {
     const { settings } = year === currentYear ? season : loadSeason(year);
     return [year, settings.reg_season_count];
   }));
-  const completedWeeks = season.matchups.filter(m => m.home_score != null && m.away_score != null && (m.home_score > 0 || m.away_score > 0)).map(m => m.week);
-  const latestWeek = Math.max(0, ...completedWeeks);
-  const regularSeasonWeeks = season.settings.reg_season_count ?? 14;
-  const highlights = recordHighlights(r, players, currentYear, Math.min(latestWeek, regularSeasonWeeks), latestWeek >= regularSeasonWeeks);
+  const regular = regularSeasonProgress(season);
+  const highlights = recordHighlights(r, players, currentYear, regular.week, regular.complete);
   const playerRecords = {
     all_time_top_by_position: players.all_time_top_by_position,
     winning_team_appearances: players.winning_team_appearances,
@@ -47,7 +45,9 @@ export default function RecordsPage() {
             </p>
             <p className="mt-6 text-sm text-[#f7edda]/68">
               {highlights.length ? `${highlights.length} top-three entries from ${currentYear}, newest first.` : `No all-time top-three records from ${currentYear} yet.`}
-              {" "}Season lows and averages join the watch after the regular season ends.
+              {" "}{regular.complete
+                ? `Regular-season records are final through Week ${regular.week}.`
+                : "Season lows and averages join the watch after the regular season ends."}
             </p>
             {highlights.length > 5 && <p className="mt-3 text-xs font-bold text-[#f7d77d]">Scroll to see all {highlights.length} entries ↓</p>}
           </div>
@@ -98,7 +98,8 @@ export default function RecordsPage() {
           streaks: r.streaks,
         }}
         playerContent={<PlayerRecordsSections players={playerRecords} />}
-        playerSeasonContent={<PlayerSeasonRecords records={players.regular_season_records} currentYear={currentYear} />}
+        playerSeasonContent={<PlayerSeasonRecords records={players.regular_season_records} activeYear={regular.complete ? null : currentYear} />}
+        playerPlayoffContent={<PlayerPlayoffRecords records={players.playoff_records} />}
         seasonHistoryContent={<PlayerSeasonHistory players={playerRecords} />}
         openingPlayerContent={<OpeningWeekPlayers players={playerRecords} />}
       />

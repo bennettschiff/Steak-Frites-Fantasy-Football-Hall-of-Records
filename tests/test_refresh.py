@@ -50,6 +50,27 @@ class PullValidationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "no teams"):
             pull.validate_current_season(self.season)
 
+    def test_playoff_validation_requires_games_and_lineups_but_skips_byes(self):
+        self.season["settings"] = {"reg_season_count": 1, "playoff_team_count": 6,
+                                   "playoff_matchup_period_length": 1}
+        game = dict(self.season["matchups"][0], week=2, matchup_type="WINNERS_BRACKET")
+        self.season["matchups"].extend([
+            game, dict(game, home_team_id=3, away_team_id=4),
+            dict(game, home_team_id=5, away_team_id=None),
+            dict(game, home_team_id=7, away_team_id=8, matchup_type="LOSERS_CONSOLATION_LADDER"),
+        ])
+        self.season["box_scores"]["2"] = [{"team_id": i} for i in range(1, 5)]
+        pull.validate_playoffs(self.season, scoring_period=3)
+        with self.assertRaisesRegex(ValueError, "Week 3"):
+            pull.validate_playoffs(self.season, scoring_period=4)
+        self.season["box_scores"]["2"].pop()
+        with self.assertRaisesRegex(ValueError, "Week 2"):
+            pull.validate_playoffs(self.season, scoring_period=3)
+        self.season["box_scores"]["2"].append({"team_id": 4})
+        game.update(home_score=0, away_score=0)
+        with self.assertRaisesRegex(ValueError, "Week 2"):
+            pull.validate_playoffs(self.season, scoring_period=3)
+
     def test_active_pull_failure_does_not_write_freshness_or_cached_season(self):
         with patch.object(pull, "YEARS", [pull.CURRENT_YEAR]), \
              patch.object(pull, "season_to_dict", side_effect=RuntimeError("ESPN unavailable")), \

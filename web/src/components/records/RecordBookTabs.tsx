@@ -12,9 +12,10 @@ import { PlayoffSchedule } from "./shared";
 const TABS = [
   { id: "single-week", label: "Single Week", description: "Regular-season game records" },
   { id: "season", label: "Season", description: "Single-season team records" },
-  { id: "nfl-players", label: "NFL Player Single Week", description: "Starter and bench explosions" },
+  { id: "nfl-players", label: "NFL Player Single Week", description: "Regular-season starter and bench scores" },
   { id: "nfl-player-season", label: "NFL Player Season", description: "Regular-season player totals and lineup decisions" },
   { id: "playoffs", label: "Playoffs", description: "Winners-bracket performances" },
+  { id: "nfl-player-playoffs", label: "NFL Player Playoffs", description: "Winners’ bracket starters by game and postseason" },
   { id: "championship", label: "Championship", description: "Title-game history" },
   { id: "seasons", label: "Seasons", description: "Season MVPs, winning rosters and streaks" },
   { id: "week-one", label: "Week 1", description: "Opening-week highs and lows" },
@@ -39,6 +40,7 @@ export default function RecordBookTabs({
   regularWeeksByYear,
   playerContent,
   playerSeasonContent,
+  playerPlayoffContent,
   seasonHistoryContent,
   openingPlayerContent,
 }: {
@@ -46,6 +48,7 @@ export default function RecordBookTabs({
   regularWeeksByYear: Record<number, number | null>;
   playerContent: ReactNode;
   playerSeasonContent: ReactNode;
+  playerPlayoffContent: ReactNode;
   seasonHistoryContent: ReactNode;
   openingPlayerContent: ReactNode;
 }) {
@@ -164,6 +167,12 @@ export default function RecordBookTabs({
         {activeTab === "playoffs" && (
           <PlayoffSchedule value={regularWeeksByYear}>
             <GameRecordSections records={records.game_records.playoffs} context="playoff" />
+          </PlayoffSchedule>
+        )}
+
+        {activeTab === "nfl-player-playoffs" && (
+          <PlayoffSchedule value={regularWeeksByYear}>
+            {playerPlayoffContent}
           </PlayoffSchedule>
         )}
 

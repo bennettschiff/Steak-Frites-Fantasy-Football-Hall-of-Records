@@ -5,6 +5,7 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
+from .matchups import scored, regular_game, playoff_game
 from .config import YEARS, DATA_DIR, SEASONS_DIR, EXCLUDED_RECORD_YEARS
 
 
@@ -63,9 +64,7 @@ def compute() -> dict:
     for s in seasons:
         teams = _team_lookup(s)
         for m in s["matchups"]:
-            if m["home_score"] is None or m["away_score"] is None:
-                continue
-            if (m["home_score"] or 0) <= 0 and (m["away_score"] or 0) <= 0:
+            if not scored(m):
                 continue
             hid, aid = m["home_team_id"], m["away_team_id"]
             home_team = teams.get(hid)
@@ -73,8 +72,7 @@ def compute() -> dict:
             if not home_team or not away_team:
                 continue
             is_championship = (
-                bool(m["is_playoff"])
-                and m["matchup_type"] == "WINNERS_BRACKET"
+                playoff_game(s, m)
                 and {home_team.get("final_standing"), away_team.get("final_standing")} == {1, 2}
             )
             margin = abs(m["home_score"] - m["away_score"])
@@ -82,7 +80,7 @@ def compute() -> dict:
                 "year": s["year"],
                 "week": m["week"],
                 "matchup_type": m["matchup_type"],
-                "is_playoff": m["is_playoff"],
+                "is_playoff": not regular_game(s, m),
                 "is_championship": is_championship,
                 "home_team_id": hid,
                 "home_team": home_team["name"],
@@ -180,15 +178,16 @@ def compute() -> dict:
             )[:20],
         }
 
+    seasons_by_year = {s["year"]: s for s in seasons}
     regular_games = [g for g in games if not g["is_playoff"]]
     regular_team_games = [g for g in team_games if not g["is_playoff"]]
     playoff_games = [
         g for g in games
-        if g["is_playoff"] and g["matchup_type"] == "WINNERS_BRACKET"
+        if playoff_game(seasons_by_year[g["year"]], g)
     ]
     playoff_team_games = [
         g for g in team_games
-        if g["is_playoff"] and g["matchup_type"] == "WINNERS_BRACKET"
+        if playoff_game(seasons_by_year[g["year"]], g)
     ]
     championship_games = [g for g in games if g["is_championship"]]
     championship_team_games = [g for g in team_games if g["is_championship"]]

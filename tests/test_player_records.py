@@ -1,7 +1,9 @@
 """Season totals must preserve lineup roles and exclude postseason/future rows."""
 import unittest
 
-from pipeline.players import regular_season_records
+from unittest.mock import patch
+
+from pipeline.players import compute, regular_season_records
 
 
 def make_season(year=2025):
@@ -70,6 +72,36 @@ class SeasonRecordTests(unittest.TestCase):
         self.assertEqual(result["lowest_starting_points"][0]["player_id"], 2)
         self.assertEqual(result["best_starter_ppg"][0]["ppg_started"], 10)
         self.assertEqual(result["worst_starter_ppg"][0]["ppg_started"], 1)
+
+    def test_playoff_starters_separate_from_regular_boards_and_mvp(self):
+        season = make_season()
+        season["matchups"][7].update(matchup_type="WINNERS_BRACKET")
+        season["matchups"][8].update(matchup_type="WINNERS_BRACKET", home_score=98, away_score=96)
+        season["box_scores"] = {str(w): [player(10)] for w in range(1, 8)}
+        season["box_scores"]["8"] = [player(24), player(24), player(65, "BE", pid=2),
+                                      player(99, "IR", pid=3), player(72, team=2, pid=4)]
+        season["box_scores"]["9"] = [player(8), player(1, team=2, pid=4)]
+        for w, kind, opponent, score in [
+            (10, "WINNERS_BRACKET", None, 100), (11, "WINNERS_CONSOLATION_LADDER", 2, 100),
+            (12, "LOSERS_CONSOLATION_LADDER", 2, 100), (13, "WINNERS_BRACKET", 2, 0),
+            (14, "NONE", 2, 100),
+        ]:
+            season["matchups"].append(dict(season["matchups"][7], week=w, matchup_type=kind,
+                                           away_team_id=opponent, home_score=score, away_score=score))
+            season["box_scores"][str(w)] = [player(999)]
+        with patch("pipeline.players._load_seasons", return_value=[season, dict(season, year=2021)]):
+            result = compute()
+        self.assertEqual(result["regular_season_records"]["top_by_position"]["QB"][0]["total_points"], 70)
+        self.assertEqual(len(result["all_time_top_by_position"]["QB"]), 7)
+        self.assertEqual(result["biggest_bench_scores"], [])
+        self.assertTrue(all(p["week"] <= 7 for p in result["biggest_carry_jobs"]))
+        mvp = result["mvps_by_season"]["2025"]["regular_season"]["mvp"]
+        self.assertEqual((mvp["team_games"], mvp["games_started"], mvp["starting_points"]), (7, 7, 70))
+        playoffs = result["playoff_records"]
+        self.assertEqual([p["points"] for p in playoffs["single_game"]], [72, 24, 8, 1])
+        self.assertEqual(playoffs["single_game"], playoffs["single_game_by_position"]["QB"])
+        self.assertEqual([(p["starting_points"], p["games_started"], p["last_week"])
+                          for p in playoffs["totals_by_position"]["QB"]], [(73, 2, 9), (32, 2, 9)])
 
     def test_sleeper_season_excluded(self):
         season = make_season(2021)

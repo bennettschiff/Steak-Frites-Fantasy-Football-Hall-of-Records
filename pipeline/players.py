@@ -3,7 +3,8 @@
 Inputs: data/seasons/<year>.json (only years with box_scores → 2019+).
 Output: data/players.json with:
   - regular_season_records: player-season totals, bench points, and starter averages
-  - all_time_top_by_position: top single-week performances per position
+  - all_time_top_by_position: regular-season single-week performances per position
+  - playoff_records: winners-bracket starter scores and playoff totals
   - season_top_by_position: top performances per season per position
   - winning_team_appearances: players most often on winning weekly rosters
   - mvps_by_season: regular-season + playoff MVP per season with methodology
@@ -14,6 +15,7 @@ import json
 from collections import defaultdict
 from typing import Any
 
+from .matchups import scored, regular_game, playoff_game
 from .config import YEARS, DATA_DIR, SEASONS_DIR, EXCLUDED_RECORD_YEARS
 
 # Slot codes that mean "this player was in the starting lineup" for the week.
@@ -48,14 +50,12 @@ def _matchup_winners_for_season(season: dict) -> dict[tuple[int, int], dict]:
     """
     out: dict[tuple[int, int], dict] = {}
     for m in season.get("matchups", []):
-        if m.get("home_score") is None or m.get("away_score") is None:
-            continue
-        if m.get("home_team_id") is None or m.get("away_team_id") is None:
+        if not scored(m) or not (regular_game(season, m) or playoff_game(season, m)):
             continue
         hs, as_ = m["home_score"], m["away_score"]
         hid, aid = m["home_team_id"], m["away_team_id"]
         wk = m["week"]
-        is_playoff = bool(m.get("is_playoff"))
+        is_playoff = playoff_game(season, m)
         out[(wk, hid)] = {
             "won": hs > as_,
             "tied": hs == as_,
@@ -112,67 +112,67 @@ def _enrich_perf(row: dict, season: dict, week: int, winners: dict) -> dict:
     }
 
 
+def _performances(season: dict, winners: dict) -> list[dict]:
+    """One eligible lineup per player-week. Prefer a start over a duplicate bench row."""
+    unique = {}
+    for week_key, rows in (season.get("box_scores") or {}).items():
+        week = int(week_key)
+        for row in rows:
+            if (week, row.get("team_id")) not in winners:
+                continue
+            if not row.get("player_id") or not row.get("slot_position") or row["slot_position"] == "IR":
+                continue
+            perf = _enrich_perf(row, season, week, winners)
+            key = (week, perf["player_id"])
+            if key not in unique or perf["started"]:
+                unique[key] = perf
+    return list(unique.values())
+
+
+def _season_totals(performances: list[dict]) -> list[dict]:
+    """Combine team changes within a season, keeping lineup roles distinct."""
+    grouped = {}
+    for perf in performances:
+        rec = grouped.setdefault((perf["year"], perf["player_id"]), {
+            "year": perf["year"], "player_id": perf["player_id"],
+            "player_name": perf["player_name"], "position": perf["position"],
+            "total_points": 0.0, "starting_points": 0.0, "bench_points": 0.0,
+            "games_rostered": 0, "games_started": 0, "games_benched": 0,
+            "fantasy_teams": [],
+        })
+        if perf["is_playoff"]:
+            rec["last_week"] = max(rec.get("last_week", 0), perf["week"])
+        rec["total_points"] += perf["points"]
+        rec["games_rostered"] += 1
+        bucket = "starting_points" if perf["started"] else "bench_points"
+        games = "games_started" if perf["started"] else "games_benched"
+        rec[bucket] += perf["points"]
+        rec[games] += 1
+        if all(t["team_id"] != perf["team_id"] for t in rec["fantasy_teams"]):
+            rec["fantasy_teams"].append({k: perf[k] for k in ("team_id", "team_name", "owner_ids", "owner_names")})
+    for rec in grouped.values():
+        rec["ppg_started"] = round(rec["starting_points"] / rec["games_started"], 2) if rec["games_started"] else 0
+        for key in ("total_points", "starting_points", "bench_points"):
+            rec[key] = round(rec[key], 2)
+    return list(grouped.values())
+
+
+def rank(rows, metric, descending=True, limit=15):
+    return sorted(rows, key=lambda r: (
+        -r[metric] if descending else r[metric], -r["year"], r["player_id"]
+    ))[:limit]
+
+
 def regular_season_records(seasons: list[dict]) -> dict:
-    """Aggregate unique rostered player-weeks, across fantasy-team changes.
+    return _regular_boards([
+        p for season in seasons if season["year"] not in EXCLUDED_RECORD_YEARS
+        for p in _performances(season, _matchup_winners_for_season(season))
+        if not p["is_playoff"]
+    ])
 
-    Overall points include starters and BE, not IR. Counts represent lineup
-    weeks (including bye/inactive zeroes), since NFL games played aren't supplied.
-    """
-    totals = []
-    for season in seasons:
-        if season["year"] in EXCLUDED_RECORD_YEARS:
-            continue
-        limit = season.get("settings", {}).get("reg_season_count", 0)
-        winners = _matchup_winners_for_season(season)
-        # Only finalized regular-season matchups; never infer regular season
-        # from a missing playoff flag (consolation and bye weeks can lack one).
-        valid = {
-            (week, team_id) for (week, team_id), result in winners.items()
-            if week <= limit and not result["is_playoff"]
-            and (result["team_score"] > 0 or
-                 winners.get((week, result["opp_team_id"]), {}).get("team_score", 0) > 0)
-        }
-        unique = {}
-        for week_key, rows in (season.get("box_scores") or {}).items():
-            week = int(week_key)
-            for row in rows:
-                if (week, row.get("team_id")) not in valid:
-                    continue
-                if not row.get("player_id") or not row.get("slot_position") or row["slot_position"] == "IR":
-                    continue
-                perf = _enrich_perf(row, season, week, winners)
-                key = (week, perf["player_id"])
-                # Duplicate rows must not double-count a player's score.
-                if key not in unique or perf["started"]:
-                    unique[key] = perf
-        grouped = {}
-        for perf in unique.values():
-            rec = grouped.setdefault(perf["player_id"], {
-                "year": season["year"], "player_id": perf["player_id"],
-                "player_name": perf["player_name"], "position": perf["position"],
-                "total_points": 0.0, "starting_points": 0.0, "bench_points": 0.0,
-                "games_rostered": 0, "games_started": 0, "games_benched": 0,
-                "fantasy_teams": [],
-            })
-            rec["total_points"] += perf["points"]
-            rec["games_rostered"] += 1
-            bucket = "starting_points" if perf["started"] else "bench_points"
-            games = "games_started" if perf["started"] else "games_benched"
-            rec[bucket] += perf["points"]
-            rec[games] += 1
-            if all(t["team_id"] != perf["team_id"] for t in rec["fantasy_teams"]):
-                rec["fantasy_teams"].append({k: perf[k] for k in ("team_id", "team_name", "owner_ids", "owner_names")})
-        for rec in grouped.values():
-            rec["ppg_started"] = round(rec["starting_points"] / rec["games_started"], 2) if rec["games_started"] else 0
-            for key in ("total_points", "starting_points", "bench_points"):
-                rec[key] = round(rec[key], 2)
-            totals.append(rec)
 
-    def rank(rows, metric, descending=True):
-        return sorted(rows, key=lambda r: (
-            -r[metric] if descending else r[metric], -r["year"], r["player_id"]
-        ))[:15]
-
+def _regular_boards(performances: list[dict]) -> dict:
+    totals = _season_totals(performances)
     qualified = [r for r in totals if r["games_started"] >= 6]
     return {
         "top_by_position": {
@@ -187,45 +187,56 @@ def regular_season_records(seasons: list[dict]) -> dict:
     }
 
 
+def _by_position(rows: list[dict], metric: str, limit: int = 15) -> dict:
+    groups = defaultdict(list)
+    for row in rows:
+        pos = row["position"]
+        groups[pos if pos in POSITION_ORDER else "OTHER"].append(row)
+    return {pos: rank(groups[pos], metric, limit=limit) for pos in [*POSITION_ORDER, "OTHER"] if groups[pos]}
+
+
+def _playoff_boards(starts: list[dict]) -> dict:
+    totals = _season_totals(starts)
+    return {
+        "single_game": rank(starts, "points"),
+        "single_game_by_position": _by_position(starts, "points"),
+        "totals": rank(totals, "starting_points"),
+        "totals_by_position": _by_position(totals, "starting_points"),
+    }
+
+
 def compute() -> dict[str, Any]:
     seasons = _load_seasons()
 
-    # Flatten all (player-week-team) performances across every season with box scores.
-    perfs_started: list[dict] = []   # only starting lineup performances
-    perfs_all_roster: list[dict] = []  # all rostered (incl. bench) — for winning-team count
-    team_week_scores: dict[tuple[int, int, int], float] = {}
+    regular_roster = []
+    playoff_starts = []
+    team_week_scores = {}
     for s in seasons:
-        if s["year"] in EXCLUDED_RECORD_YEARS:
-            continue
-        bx = s.get("box_scores") or {}
-        if not bx:
+        if s["year"] in EXCLUDED_RECORD_YEARS or not s.get("box_scores"):
             continue
         winners = _matchup_winners_for_season(s)
         for (week, team_id), result in winners.items():
-            team_week_scores[(s["year"], week, team_id)] = float(result["team_score"])
-        for week_key, rows in bx.items():
-            week = int(week_key)
-            for row in rows:
-                if not row.get("player_id"):
-                    continue
-                enriched = _enrich_perf(row, s, week, winners)
-                perfs_all_roster.append(enriched)
-                if enriched["started"]:
-                    perfs_started.append(enriched)
+            team_week_scores[(s["year"], week, team_id)] = result["team_score"]
+        for perf in _performances(s, winners):
+            if not perf["is_playoff"]:
+                regular_roster.append(perf)
+            elif perf["started"]:
+                playoff_starts.append(perf)
+    regular_starts = [p for p in regular_roster if p["started"]]
 
     # Fun-record leaderboards that work as recurring weekly editorial hooks.
     opening_week_top = sorted(
-        [p for p in perfs_started if p["week"] == 1],
+        [p for p in regular_starts if p["week"] == 1],
         key=lambda x: x["points"],
         reverse=True,
     )[:20]
     biggest_bench_scores = sorted(
-        [p for p in perfs_all_roster if p["slot_position"] == "BE" and p["points"] > 0],
+        [p for p in regular_roster if p["slot_position"] == "BE" and p["points"] > 0],
         key=lambda x: x["points"],
         reverse=True,
     )[:20]
     carry_jobs = []
-    for p in perfs_started:
+    for p in regular_starts:
         team_score = team_week_scores.get((p["year"], p["week"], p["team_id"]))
         if not team_score or team_score <= 0 or p["points"] <= 0:
             continue
@@ -240,48 +251,16 @@ def compute() -> dict[str, Any]:
         reverse=True,
     )[:20]
 
-    # ─── Top single-week performances by position (all-time) ──────────────
-    by_pos_all_time: dict[str, list[dict]] = defaultdict(list)
-    for p in perfs_started:
-        pos = p.get("position") or "OTHER"
-        if pos not in POSITION_ORDER:
-            pos = "OTHER"
-        by_pos_all_time[pos].append(p)
-    all_time_top_by_position: dict[str, list[dict]] = {}
-    for pos in POSITION_ORDER + (["OTHER"] if "OTHER" in by_pos_all_time else []):
-        if pos not in by_pos_all_time:
-            continue
-        ranked = sorted(by_pos_all_time[pos], key=lambda x: x["points"], reverse=True)[:15]
-        all_time_top_by_position[pos] = ranked
-
-    # ─── Top performances per season per position ─────────────────────────
-    season_top_by_position: dict[str, dict[str, list[dict]]] = {}
-    for s in seasons:
-        if s["year"] in EXCLUDED_RECORD_YEARS:
-            continue
-        bx = s.get("box_scores") or {}
-        if not bx:
-            continue
-        year_perfs = [p for p in perfs_started if p["year"] == s["year"]]
-        by_pos: dict[str, list[dict]] = defaultdict(list)
-        for p in year_perfs:
-            pos = p.get("position") or "OTHER"
-            if pos not in POSITION_ORDER:
-                pos = "OTHER"
-            by_pos[pos].append(p)
-        season_top_by_position[str(s["year"])] = {
-            pos: sorted(by_pos[pos], key=lambda x: x["points"], reverse=True)[:5]
-            for pos in POSITION_ORDER
-            if pos in by_pos
-        }
+    all_time_top_by_position = _by_position(regular_starts, "points")
+    season_top_by_position = {
+        str(s["year"]): _by_position([p for p in regular_starts if p["year"] == s["year"]], "points", 5)
+        for s in seasons if s.get("box_scores") and s["year"] not in EXCLUDED_RECORD_YEARS
+    }
 
     # ─── Most frequently on winning teams ─────────────────────────────────
-    # For each player across all seasons, count weeks where:
-    #   - they were rostered (started or bench), AND
-    #   - their team won that week
-    # plus tie-break stats.
+    # Career wins include regular-season and winners-bracket starts.
     player_agg: dict[int, dict] = {}
-    for p in perfs_all_roster:
+    for p in regular_starts + playoff_starts:
         pid = p["player_id"]
         if pid is None:
             continue
@@ -350,24 +329,14 @@ def compute() -> dict[str, Any]:
         if not bx:
             continue
         year = s["year"]
-        year_perfs = [p for p in perfs_started if p["year"] == year]
+        year_perfs = [p for p in regular_starts if p["year"] == year]
         teams = _team_lookup(s)
 
-        # Per-team win/games for the regular season + playoffs
-        reg_team_wins: dict[int, dict] = defaultdict(lambda: {"wins": 0, "games": 0})
-        playoff_team_wins: dict[int, dict] = defaultdict(lambda: {"wins": 0, "games": 0})
-        for m in s.get("matchups", []):
-            if m.get("home_score") is None or m.get("away_score") is None:
-                continue
-            hs, as_ = m["home_score"], m["away_score"]
-            hid, aid = m["home_team_id"], m["away_team_id"]
-            bucket = playoff_team_wins if m.get("is_playoff") else reg_team_wins
-            for tid, ts, opp in ((hid, hs, as_), (aid, as_, hs)):
-                if tid is None:
-                    continue
-                bucket[tid]["games"] += 1
-                if ts > opp:
-                    bucket[tid]["wins"] += 1
+        reg_team_wins = defaultdict(lambda: {"wins": 0, "games": 0})
+        for (_, tid), result in _matchup_winners_for_season(s).items():
+            if not result["is_playoff"]:
+                reg_team_wins[tid]["games"] += 1
+                reg_team_wins[tid]["wins"] += int(result["won"])
 
         # Precompute team-week starting totals so winning_share is O(1) per row.
         team_week_total: dict[tuple[int, int], float] = defaultdict(float)
@@ -379,8 +348,6 @@ def compute() -> dict[str, Any]:
         # Regular season MVP candidates: aggregate by player_id over reg games only.
         reg_agg: dict[int, dict] = {}
         for p in year_perfs:
-            if p["is_playoff"]:
-                continue
             pid = p["player_id"]
             if pid is None:
                 continue
@@ -453,10 +420,8 @@ def compute() -> dict[str, Any]:
         playoff_runners = []
         if champ_team_id is not None:
             playoff_agg: dict[int, dict] = {}
-            for p in year_perfs:
-                if not p["is_playoff"]:
-                    continue
-                if p["team_id"] != champ_team_id:
+            for p in playoff_starts:
+                if p["year"] != year or p["team_id"] != champ_team_id:
                     continue
                 pid = p["player_id"]
                 if pid is None:
@@ -479,8 +444,8 @@ def compute() -> dict[str, Any]:
                 rec["games_started"] += 1
             # Compute best/worst single-week points per player during the playoff run
             best_week: dict[int, float] = defaultdict(lambda: float("-inf"))
-            for p in year_perfs:
-                if not p["is_playoff"] or p["team_id"] != champ_team_id:
+            for p in playoff_starts:
+                if p["year"] != year or p["team_id"] != champ_team_id:
                     continue
                 if p["player_id"] in playoff_agg:
                     if p["points"] > best_week[p["player_id"]]:
@@ -533,7 +498,8 @@ def compute() -> dict[str, Any]:
     }
 
     return {
-        "regular_season_records": regular_season_records(seasons),
+        "regular_season_records": _regular_boards(regular_roster),
+        "playoff_records": _playoff_boards(playoff_starts),
         "all_time_top_by_position": all_time_top_by_position,
         "season_top_by_position": season_top_by_position,
         "winning_team_appearances": winning_team_appearances,

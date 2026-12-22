@@ -413,7 +413,15 @@ export type PlayerSeasonRecord = {
   }>;
 };
 
+export type PlayoffTotal = PlayerSeasonRecord & { last_week: number };
+
 export type PlayerData = {
+  playoff_records: {
+    single_game: PlayerPerformance[];
+    single_game_by_position: Record<string, PlayerPerformance[]>;
+    totals: PlayoffTotal[];
+    totals_by_position: Record<string, PlayoffTotal[]>;
+  };
   regular_season_records: {
     top_by_position: Record<string, PlayerSeasonRecord[]>;
     most_bench_points: PlayerSeasonRecord[];

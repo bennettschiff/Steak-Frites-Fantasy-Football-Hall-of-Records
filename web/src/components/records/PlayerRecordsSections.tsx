@@ -25,7 +25,7 @@ export default function PlayerRecordsSections({ players }: { players: PlayerReco
       <Section
         eyebrow="Stat-stuffer Hall"
         title="Top single-week performances by position"
-        subtitle="The 15 best starting-lineup performances at every position, all-time."
+        subtitle="The 15 highest regular-season scores by starters at each position."
       >
         <div className="grid gap-4 md:grid-cols-2">
           {POSITION_ORDER.filter((position) => players.all_time_top_by_position[position]).map(

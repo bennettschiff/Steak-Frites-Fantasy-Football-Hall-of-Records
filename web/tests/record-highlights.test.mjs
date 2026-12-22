@@ -1,13 +1,14 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import fs from 'node:fs';
-import { recordHighlights } from '../src/lib/record-highlights.ts';
+import { recordHighlights, regularSeasonProgress } from '../src/lib/record-highlights.ts';
 
 function fixture() {
   const records = JSON.parse(fs.readFileSync(new URL('../../data/records.json', import.meta.url)));
   const players = JSON.parse(fs.readFileSync(new URL('../../data/players.json', import.meta.url)));
   for (const key of Object.keys(records)) if (Array.isArray(records[key])) records[key] = [];
   for (const set of Object.values(records.game_records)) for (const key of Object.keys(set)) set[key] = [];
+  players.playoff_records = { single_game: [], totals: [], single_game_by_position: {}, totals_by_position: {} };
   players.all_time_top_by_position = {};
   players.biggest_bench_scores = players.biggest_carry_jobs = players.opening_week_top = [];
   players.regular_season_records.top_by_position = {};
@@ -63,4 +64,25 @@ test('streak records use the ending week for newest-first sorting', () => {
   assert.equal(result.length, 1);
   assert.equal(result[0].week, 7);
   assert.equal(result[0].href, '/records#seasons');
+});
+
+test('season finality uses settled standings and the configured regular-season limit', () => {
+  const progress = (...wins) => regularSeasonProgress({
+    settings: { reg_season_count: 13 }, teams: wins.map(w => ({ wins: w, losses: 4, ties: 1 })),
+  });
+  assert.deepEqual(progress(), { week: 0, complete: false });
+  assert.deepEqual(progress(8, 7), { week: 12, complete: false });
+  assert.deepEqual(progress(8, 8), { week: 13, complete: true });
+  assert.deepEqual(progress(9, 10), { week: 13, complete: true });
+});
+
+test('playoff scores and totals link to their own tab and retain their actual week', () => {
+  const { records, players } = fixture();
+  const row = { year: 2026, week: 15, player_name: 'Receiver', points: 32, owner_names: ['Ben'] };
+  players.playoff_records.single_game_by_position.WR = [row];
+  players.playoff_records.totals = [{ ...row, last_week: 16, starting_points: 62, fantasy_teams: [row] }];
+  records.game_records.playoffs.highest_scores = [game(2026, 15, 182.8)];
+  const result = recordHighlights(records, players, 2026, 14, true);
+  assert.deepEqual(result.filter(r => r.href === '/records#nfl-player-playoffs').map(r => [r.week, r.value]), [[16, 62], [15, 32]]);
+  assert.equal(result.find(r => r.href === '/records#playoffs').value, 182.8);
 });

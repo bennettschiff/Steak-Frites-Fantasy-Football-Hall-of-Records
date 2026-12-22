@@ -114,7 +114,7 @@ The retired Newsroom product concept is preserved in
 ### Record book maintenance
 
 `/records` opens on Single Week. Tabs are Single Week, Season (team totals),
-NFL Player Single Week, NFL Player Season, Playoffs, Championship, Seasons
+NFL Player Single Week, NFL Player Season, Playoffs, NFL Player Playoffs, Championship, Seasons
 (MVP history and streaks), and Week 1. Existing `#nfl-players` links still work.
 The header lists this season's entries in the displayed all-time top three,
 newest week first, and scrolls internally after five entries. Cumulative season highs can qualify during the season; season lows and averages
@@ -126,8 +126,17 @@ recorded starting and BE weeks; IR, unrostered weeks, unplayed matchups, and all
 weeks beyond that year's regular-season length are excluded. Coverage starts in
 2019 and excludes 2021. Game counts mean recorded lineup weeks (including byes
 and inactive weeks), not verified NFL appearances. Bench records show BE points
-and weeks; starter lows and best/worst PPG require six starts. Active-season
-leaderboards show totals to date. Rebuild with `python -m pipeline.players`;
+and weeks. Starter lows and best/worst PPG require six starts. Regular-season
+totals are final once every team has played the configured number of games.
+Weekly player, bench and team-share records also stop at that cutoff.
+
+NFL Player Playoffs (`#nfl-player-playoffs`) ranks individual games and totals
+for a single postseason, overall and by position. Only starters in scored
+winners’ bracket games count, including the championship. Byes and consolation
+games are excluded. The refresh checks completed rounds for missing games
+and lineups independently of the regular-season standings.
+
+Rebuild with `python -m pipeline.players`;
 check aggregation with `python -m unittest discover -s tests -p 'test_player_records.py'`.
 
 ### Ben page maintenance

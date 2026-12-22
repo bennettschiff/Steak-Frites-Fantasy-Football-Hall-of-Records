@@ -1,4 +1,4 @@
-import type { PlayerData, Records } from "./types";
+import type { PlayerData, Records, Season } from "./types";
 
 export type RecordHighlight = {
   id: string;
@@ -11,6 +11,13 @@ export type RecordHighlight = {
   unit: string;
   href: string;
 };
+
+/** ESPN standings count settled regular-season games, even during the playoffs. */
+export function regularSeasonProgress({ settings, teams }: Pick<Season, "settings" | "teams">) {
+  const limit = settings.reg_season_count ?? 14;
+  const week = teams.length ? Math.min(limit, ...teams.map(t => t.wins + t.losses + t.ties)) : 0;
+  return { week, complete: week === limit };
+}
 
 /** Rank matches the displayed leaderboard; newest week comes first. */
 export function recordHighlights(records: Records, players: PlayerData, year: number, latestWeek: number, regularSeasonComplete: boolean): RecordHighlight[] {
@@ -45,6 +52,19 @@ export function recordHighlights(records: Records, players: PlayerData, year: nu
   }
   for (const [key, label] of [["opening_week_highest", "Week 1 · highest score"], ["opening_week_lowest", "Week 1 · lowest score"]] as const) {
     add(records[key], label, "week-one", row => ({ week: row.week, holder: row.owners.join(" & "), detail: row.team, value: row.score, unit: "pts" }));
+  }
+  const playoffs = players.playoff_records;
+  const playoffTab = "nfl-player-playoffs";
+  for (const [position, rows] of Object.entries({ Overall: playoffs.single_game, ...playoffs.single_game_by_position })) {
+    add(rows, `Playoffs · ${position} · highest player score`, playoffTab, row => ({
+      week: row.week, holder: row.player_name, detail: row.owner_names.join(" & "), value: row.points, unit: "pts",
+    }));
+  }
+  for (const [position, rows] of Object.entries({ Overall: playoffs.totals, ...playoffs.totals_by_position })) {
+    add(rows, `Playoffs · ${position} · most points in one postseason`, playoffTab, row => ({
+      week: row.last_week, holder: row.player_name, detail: row.fantasy_teams.map(t => t.owner_names.join(" & ")).join(" / "),
+      value: row.starting_points, unit: "pts",
+    }));
   }
   for (const [position, rows] of Object.entries(players.all_time_top_by_position)) {
     add(rows, `${position} · highest single-week score`, "nfl-players", row => ({

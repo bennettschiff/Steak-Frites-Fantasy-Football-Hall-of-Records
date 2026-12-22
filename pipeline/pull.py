@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .config import YEARS, DATA_DIR, SEASONS_DIR, LEAGUE_ID, CURRENT_YEAR, NEXT_YEAR, EXCLUDED_RECORD_YEARS
 from .espn import load_league
+from .matchups import scored, playoff_game
 from .overrides import (
     CO_OWNER_MERGES,
     CO_OWNER_SOURCE_NAMES,
@@ -94,7 +95,8 @@ def season_to_dict(year: int) -> dict:
     # Matchups + box scores
     matchups = []
     box_scores: dict[int, list[dict]] = {}  # week -> rows
-    max_weeks = 18
+    # The ESPN client can return the current box again for a future week.
+    max_weeks = min(18, league.current_week) if year == CURRENT_YEAR else 18
     for week in range(1, max_weeks + 1):
         boxes = None
         used_scoreboard = False
@@ -169,7 +171,7 @@ def season_to_dict(year: int) -> dict:
     for t in teams:
         apply_overrides_to_team(t)
 
-    return {
+    payload = {
         "year": year,
         "settings": settings_dict,
         "members": members,
@@ -178,6 +180,33 @@ def season_to_dict(year: int) -> dict:
         "matchups": matchups,
         "box_scores": box_scores,
     }
+    if year == CURRENT_YEAR:
+        validate_playoffs(payload, league.scoringPeriodId)
+    return payload
+
+
+def validate_playoffs(payload: dict, scoring_period: int) -> None:
+    """Standings freeze at the regular-season cutoff. Check each past round separately."""
+    settings = payload["settings"]
+    remaining = settings["playoff_team_count"] or 0
+    week = settings["reg_season_count"]
+    if week is None or settings["playoff_matchup_period_length"] != 1:
+        return
+
+    # A six-team bracket has two first-round games, two semifinals and one final.
+    while remaining > 1:
+        week += 1
+        advancing = 1 << ((remaining - 1).bit_length() - 1)
+        expected = remaining - advancing
+        games = [m for m in payload["matchups"] if m["week"] == week
+                 and playoff_game(payload, m) and scored(m)]
+        if week >= scoring_period and not games:
+            break
+        participants = {m[f"{side}_team_id"] for m in games for side in ("home", "away")}
+        rows = payload["box_scores"].get(week, payload["box_scores"].get(str(week), []))
+        if len(participants) != 2 * expected or not participants.issubset({r["team_id"] for r in rows}):
+            raise ValueError(f"Active season Week {week} is missing playoff scores or player lineups")
+        remaining = advancing
 
 
 def write_season(year: int, payload: dict):

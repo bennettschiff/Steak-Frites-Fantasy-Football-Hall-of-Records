@@ -1,7 +1,6 @@
-import Link from "next/link";
 import { fmt } from "@/lib/format";
 import type { PlayerPerformance } from "@/lib/types";
-import { RecordTableTitle } from "./shared";
+import { GameWhen, OwnerNames, RecordTableTitle } from "./shared";
 
 export default function PlayerRecordTable({
   title,
@@ -15,13 +14,13 @@ export default function PlayerRecordTable({
   return (
     <div className="table-shell max-h-[420px] overflow-y-auto rounded-lg">
       <RecordTableTitle>{title}</RecordTableTitle>
-      <table className="min-w-full text-sm">
+      <table className="player-record-table min-w-full text-sm">
         <thead className="sticky top-11 z-10">
           <tr>
             <th className="px-3 py-3 text-left text-xs font-black uppercase tracking-[0.14em]">Rank</th>
             <th className="px-3 py-3 text-left text-xs font-black uppercase tracking-[0.14em]">Player</th>
             <th className="px-3 py-3 text-left text-xs font-black uppercase tracking-[0.14em]">When</th>
-            <th className="px-3 py-3 text-left text-xs font-black uppercase tracking-[0.14em]">Fantasy Team</th>
+            <th className="player-team px-3 py-3 text-left text-xs font-black uppercase tracking-[0.14em]">Fantasy Team</th>
             <th className="px-3 py-3 text-right text-xs font-black uppercase tracking-[0.14em]">
               {metric === "share" ? "Share" : "Pts"}
             </th>
@@ -39,27 +38,9 @@ export default function PlayerRecordTable({
                   {[row.position, row.pro_team].filter(Boolean).join(" · ")}
                 </div>
               </td>
-              <td className="whitespace-nowrap px-3 py-2.5 align-top text-xs font-semibold text-[#766d61]">
-                <Link href={`/seasons/${row.year}`} className="hover:text-[#123d35] hover:underline">
-                  {row.year} W{row.week}
-                </Link>
-              </td>
-              <td className="px-3 py-2.5 align-top">
-                <div className="font-bold">
-                  {row.owner_names.map((name, ownerIndex) => {
-                    const ownerId = row.owner_ids[ownerIndex];
-                    return (
-                      <span key={`${ownerId ?? name}-${ownerIndex}`}>
-                        {ownerIndex > 0 && ", "}
-                        {ownerId ? (
-                          <Link href={`/teams/${encodeURIComponent(ownerId)}`} className="hover:text-[#123d35] hover:underline">
-                            {name}
-                          </Link>
-                        ) : name}
-                      </span>
-                    );
-                  })}
-                </div>
+              <GameWhen game={{ year: row.year, week: row.week }} />
+              <td className="player-team px-3 py-2.5 align-top">
+                <OwnerNames names={row.owner_names} ids={row.owner_ids} className="font-bold" />
                 <div className="text-[11px] text-[#766d61]">{row.team_name ?? "—"}</div>
               </td>
               <td className="px-3 py-2.5 text-right align-top font-black tabular-nums">

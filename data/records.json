@@ -146,6 +146,53 @@
     },
     {
       "year": 2026,
+      "week": 15,
+      "matchup_type": "WINNERS_BRACKET",
+      "is_playoff": true,
+      "is_championship": false,
+      "home_team_id": 12,
+      "home_team": "Run CMC ft. Omarion",
+      "home_owners": [
+        "Ryan Vader"
+      ],
+      "home_owner_ids": [
+        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+      ],
+      "home_score": 118.7,
+      "away_team_id": 7,
+      "away_team": "Los Peloteros De Katz",
+      "away_owners": [
+        "Ben Katz"
+      ],
+      "away_owner_ids": [
+        "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}"
+      ],
+      "away_score": 182.8,
+      "winner_team_id": 7,
+      "loser_team_id": 12,
+      "margin": 64.10000000000001,
+      "combined": 301.5,
+      "team_id": 7,
+      "team": "Los Peloteros De Katz",
+      "owners": [
+        "Ben Katz"
+      ],
+      "owner_ids": [
+        "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}"
+      ],
+      "score": 182.8,
+      "opp_team_id": 12,
+      "opp_team": "Run CMC ft. Omarion",
+      "opp_owners": [
+        "Ryan Vader"
+      ],
+      "opp_owner_ids": [
+        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+      ],
+      "opp_score": 118.7
+    },
+    {
+      "year": 2026,
       "week": 10,
       "matchup_type": "NONE",
       "is_playoff": false,
@@ -709,6 +756,53 @@
       "opp_score": 68.92
     },
     {
+      "year": 2026,
+      "week": 15,
+      "matchup_type": "WINNERS_BRACKET",
+      "is_playoff": true,
+      "is_championship": false,
+      "home_team_id": 3,
+      "home_team": "Amon-Ra Dog It",
+      "home_owners": [
+        "Stefan Lachkar"
+      ],
+      "home_owner_ids": [
+        "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
+      ],
+      "home_score": 96.38,
+      "away_team_id": 6,
+      "away_team": "Nude Egg",
+      "away_owners": [
+        "Ben Wolbransky"
+      ],
+      "away_owner_ids": [
+        "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
+      ],
+      "away_score": 168.0,
+      "winner_team_id": 6,
+      "loser_team_id": 3,
+      "margin": 71.62,
+      "combined": 264.38,
+      "team_id": 6,
+      "team": "Nude Egg",
+      "owners": [
+        "Ben Wolbransky"
+      ],
+      "owner_ids": [
+        "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
+      ],
+      "score": 168.0,
+      "opp_team_id": 3,
+      "opp_team": "Amon-Ra Dog It",
+      "opp_owners": [
+        "Stefan Lachkar"
+      ],
+      "opp_owner_ids": [
+        "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
+      ],
+      "opp_score": 96.38
+    },
+    {
       "year": 2024,
       "week": 6,
       "matchup_type": "NONE",
@@ -848,100 +942,6 @@
         "{8D1E7E24-92F1-49FC-ADF1-C8193EA1C44E}"
       ],
       "opp_score": 95.9
-    },
-    {
-      "year": 2026,
-      "week": 4,
-      "matchup_type": "NONE",
-      "is_playoff": false,
-      "is_championship": false,
-      "home_team_id": 5,
-      "home_team": "Bijan Mustard",
-      "home_owners": [
-        "Jonathan Coopersmith"
-      ],
-      "home_owner_ids": [
-        "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
-      ],
-      "home_score": 166.58,
-      "away_team_id": 1,
-      "away_team": "We Did It, Joe!",
-      "away_owners": [
-        "Bennett Schiff"
-      ],
-      "away_owner_ids": [
-        "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-      ],
-      "away_score": 157.82,
-      "winner_team_id": 5,
-      "loser_team_id": 1,
-      "margin": 8.76000000000002,
-      "combined": 324.4,
-      "team_id": 5,
-      "team": "Bijan Mustard",
-      "owners": [
-        "Jonathan Coopersmith"
-      ],
-      "owner_ids": [
-        "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
-      ],
-      "score": 166.58,
-      "opp_team_id": 1,
-      "opp_team": "We Did It, Joe!",
-      "opp_owners": [
-        "Bennett Schiff"
-      ],
-      "opp_owner_ids": [
-        "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-      ],
-      "opp_score": 157.82
-    },
-    {
-      "year": 2017,
-      "week": 16,
-      "matchup_type": "WINNERS_BRACKET",
-      "is_playoff": true,
-      "is_championship": true,
-      "home_team_id": 6,
-      "home_team": "2017 Fantasy   Champ FTL",
-      "home_owners": [
-        "Stefan Lachkar"
-      ],
-      "home_owner_ids": [
-        "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
-      ],
-      "home_score": 166.5,
-      "away_team_id": 12,
-      "away_team": "Kentucky Buckets",
-      "away_owners": [
-        "Ryan Vader"
-      ],
-      "away_owner_ids": [
-        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
-      ],
-      "away_score": 107.56,
-      "winner_team_id": 6,
-      "loser_team_id": 12,
-      "margin": 58.94,
-      "combined": 274.06,
-      "team_id": 6,
-      "team": "2017 Fantasy   Champ FTL",
-      "owners": [
-        "Stefan Lachkar"
-      ],
-      "owner_ids": [
-        "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
-      ],
-      "score": 166.5,
-      "opp_team_id": 12,
-      "opp_team": "Kentucky Buckets",
-      "opp_owners": [
-        "Ryan Vader"
-      ],
-      "opp_owner_ids": [
-        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
-      ],
-      "opp_score": 107.56
     }
   ],
   "lowest_single_game": [
@@ -3371,6 +3371,35 @@
       "combined": 307.34000000000003
     },
     {
+      "year": 2026,
+      "week": 15,
+      "matchup_type": "WINNERS_BRACKET",
+      "is_playoff": true,
+      "is_championship": false,
+      "home_team_id": 12,
+      "home_team": "Run CMC ft. Omarion",
+      "home_owners": [
+        "Ryan Vader"
+      ],
+      "home_owner_ids": [
+        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+      ],
+      "home_score": 118.7,
+      "away_team_id": 7,
+      "away_team": "Los Peloteros De Katz",
+      "away_owners": [
+        "Ben Katz"
+      ],
+      "away_owner_ids": [
+        "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}"
+      ],
+      "away_score": 182.8,
+      "winner_team_id": 7,
+      "loser_team_id": 12,
+      "margin": 64.10000000000001,
+      "combined": 301.5
+    },
+    {
       "year": 2024,
       "week": 9,
       "matchup_type": "NONE",
@@ -3601,35 +3630,6 @@
       "loser_team_id": 7,
       "margin": 28.28,
       "combined": 293.4
-    },
-    {
-      "year": 2018,
-      "week": 12,
-      "matchup_type": "NONE",
-      "is_playoff": false,
-      "is_championship": false,
-      "home_team_id": 12,
-      "home_team": "Where is Tyreeks Neck",
-      "home_owners": [
-        "Ryan Vader"
-      ],
-      "home_owner_ids": [
-        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
-      ],
-      "home_score": 151.98,
-      "away_team_id": 10,
-      "away_team": "Team Goldstein",
-      "away_owners": [
-        "Ben Goldstein"
-      ],
-      "away_owner_ids": [
-        "{CBF6473A-C5A3-46D7-8EF8-BFAF0D868891}"
-      ],
-      "away_score": 141.12,
-      "winner_team_id": 12,
-      "loser_team_id": 10,
-      "margin": 10.859999999999985,
-      "combined": 293.1
     }
   ],
   "lowest_combined": [
@@ -14084,6 +14084,53 @@
     "playoffs": {
       "highest_scores": [
         {
+          "year": 2026,
+          "week": 15,
+          "matchup_type": "WINNERS_BRACKET",
+          "is_playoff": true,
+          "is_championship": false,
+          "home_team_id": 12,
+          "home_team": "Run CMC ft. Omarion",
+          "home_owners": [
+            "Ryan Vader"
+          ],
+          "home_owner_ids": [
+            "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+          ],
+          "home_score": 118.7,
+          "away_team_id": 7,
+          "away_team": "Los Peloteros De Katz",
+          "away_owners": [
+            "Ben Katz"
+          ],
+          "away_owner_ids": [
+            "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}"
+          ],
+          "away_score": 182.8,
+          "winner_team_id": 7,
+          "loser_team_id": 12,
+          "margin": 64.10000000000001,
+          "combined": 301.5,
+          "team_id": 7,
+          "team": "Los Peloteros De Katz",
+          "owners": [
+            "Ben Katz"
+          ],
+          "owner_ids": [
+            "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}"
+          ],
+          "score": 182.8,
+          "opp_team_id": 12,
+          "opp_team": "Run CMC ft. Omarion",
+          "opp_owners": [
+            "Ryan Vader"
+          ],
+          "opp_owner_ids": [
+            "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+          ],
+          "opp_score": 118.7
+        },
+        {
           "year": 2018,
           "week": 14,
           "matchup_type": "WINNERS_BRACKET",
@@ -14129,6 +14176,53 @@
             "{600CAC49-2450-42EF-ABF1-33E7F0327DE9}"
           ],
           "opp_score": 106.54
+        },
+        {
+          "year": 2026,
+          "week": 15,
+          "matchup_type": "WINNERS_BRACKET",
+          "is_playoff": true,
+          "is_championship": false,
+          "home_team_id": 3,
+          "home_team": "Amon-Ra Dog It",
+          "home_owners": [
+            "Stefan Lachkar"
+          ],
+          "home_owner_ids": [
+            "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
+          ],
+          "home_score": 96.38,
+          "away_team_id": 6,
+          "away_team": "Nude Egg",
+          "away_owners": [
+            "Ben Wolbransky"
+          ],
+          "away_owner_ids": [
+            "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
+          ],
+          "away_score": 168.0,
+          "winner_team_id": 6,
+          "loser_team_id": 3,
+          "margin": 71.62,
+          "combined": 264.38,
+          "team_id": 6,
+          "team": "Nude Egg",
+          "owners": [
+            "Ben Wolbransky"
+          ],
+          "owner_ids": [
+            "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
+          ],
+          "score": 168.0,
+          "opp_team_id": 3,
+          "opp_team": "Amon-Ra Dog It",
+          "opp_owners": [
+            "Stefan Lachkar"
+          ],
+          "opp_owner_ids": [
+            "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
+          ],
+          "opp_score": 96.38
         },
         {
           "year": 2017,
@@ -14928,100 +15022,6 @@
             "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
           ],
           "opp_score": 142.16
-        },
-        {
-          "year": 2023,
-          "week": 16,
-          "matchup_type": "WINNERS_BRACKET",
-          "is_playoff": true,
-          "is_championship": false,
-          "home_team_id": 1,
-          "home_team": "Started From The Bottom",
-          "home_owners": [
-            "Bennett Schiff"
-          ],
-          "home_owner_ids": [
-            "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-          ],
-          "home_score": 133.38,
-          "away_team_id": 10,
-          "away_team": "Team Goldstein",
-          "away_owners": [
-            "Ben Goldstein"
-          ],
-          "away_owner_ids": [
-            "{CBF6473A-C5A3-46D7-8EF8-BFAF0D868891}"
-          ],
-          "away_score": 122.34,
-          "winner_team_id": 1,
-          "loser_team_id": 10,
-          "margin": 11.039999999999992,
-          "combined": 255.72,
-          "team_id": 1,
-          "team": "Started From The Bottom",
-          "owners": [
-            "Bennett Schiff"
-          ],
-          "owner_ids": [
-            "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-          ],
-          "score": 133.38,
-          "opp_team_id": 10,
-          "opp_team": "Team Goldstein",
-          "opp_owners": [
-            "Ben Goldstein"
-          ],
-          "opp_owner_ids": [
-            "{CBF6473A-C5A3-46D7-8EF8-BFAF0D868891}"
-          ],
-          "opp_score": 122.34
-        },
-        {
-          "year": 2017,
-          "week": 15,
-          "matchup_type": "WINNERS_BRACKET",
-          "is_playoff": true,
-          "is_championship": false,
-          "home_team_id": 6,
-          "home_team": "2017 Fantasy   Champ FTL",
-          "home_owners": [
-            "Stefan Lachkar"
-          ],
-          "home_owner_ids": [
-            "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
-          ],
-          "home_score": 137.14,
-          "away_team_id": 1,
-          "away_team": "Counting Crowells",
-          "away_owners": [
-            "Bennett Schiff"
-          ],
-          "away_owner_ids": [
-            "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-          ],
-          "away_score": 133.1,
-          "winner_team_id": 6,
-          "loser_team_id": 1,
-          "margin": 4.039999999999992,
-          "combined": 270.24,
-          "team_id": 1,
-          "team": "Counting Crowells",
-          "owners": [
-            "Bennett Schiff"
-          ],
-          "owner_ids": [
-            "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-          ],
-          "score": 133.1,
-          "opp_team_id": 6,
-          "opp_team": "2017 Fantasy   Champ FTL",
-          "opp_owners": [
-            "Stefan Lachkar"
-          ],
-          "opp_owner_ids": [
-            "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
-          ],
-          "opp_score": 137.14
         }
       ],
       "lowest_scores": [
@@ -16391,6 +16391,53 @@
           "opp_score": 121.38
         },
         {
+          "year": 2026,
+          "week": 15,
+          "matchup_type": "WINNERS_BRACKET",
+          "is_playoff": true,
+          "is_championship": false,
+          "home_team_id": 12,
+          "home_team": "Run CMC ft. Omarion",
+          "home_owners": [
+            "Ryan Vader"
+          ],
+          "home_owner_ids": [
+            "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+          ],
+          "home_score": 118.7,
+          "away_team_id": 7,
+          "away_team": "Los Peloteros De Katz",
+          "away_owners": [
+            "Ben Katz"
+          ],
+          "away_owner_ids": [
+            "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}"
+          ],
+          "away_score": 182.8,
+          "winner_team_id": 7,
+          "loser_team_id": 12,
+          "margin": 64.10000000000001,
+          "combined": 301.5,
+          "team_id": 12,
+          "team": "Run CMC ft. Omarion",
+          "owners": [
+            "Ryan Vader"
+          ],
+          "owner_ids": [
+            "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+          ],
+          "score": 118.7,
+          "opp_team_id": 7,
+          "opp_team": "Los Peloteros De Katz",
+          "opp_owners": [
+            "Ben Katz"
+          ],
+          "opp_owner_ids": [
+            "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}"
+          ],
+          "opp_score": 182.8
+        },
+        {
           "year": 2019,
           "week": 14,
           "matchup_type": "WINNERS_BRACKET",
@@ -16859,53 +16906,6 @@
             "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
           ],
           "opp_score": 108.18
-        },
-        {
-          "year": 2024,
-          "week": 15,
-          "matchup_type": "WINNERS_BRACKET",
-          "is_playoff": true,
-          "is_championship": false,
-          "home_team_id": 3,
-          "home_team": "Stroud Boys",
-          "home_owners": [
-            "Stefan Lachkar"
-          ],
-          "home_owner_ids": [
-            "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
-          ],
-          "home_score": 104.84,
-          "away_team_id": 2,
-          "away_team": "Jake and Seth",
-          "away_owners": [
-            "Jake Fischer"
-          ],
-          "away_owner_ids": [
-            "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}"
-          ],
-          "away_score": 131.94,
-          "winner_team_id": 2,
-          "loser_team_id": 3,
-          "margin": 27.099999999999994,
-          "combined": 236.78,
-          "team_id": 3,
-          "team": "Stroud Boys",
-          "owners": [
-            "Stefan Lachkar"
-          ],
-          "owner_ids": [
-            "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
-          ],
-          "score": 104.84,
-          "opp_team_id": 2,
-          "opp_team": "Jake and Seth",
-          "opp_owners": [
-            "Jake Fischer"
-          ],
-          "opp_owner_ids": [
-            "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}"
-          ],
-          "opp_score": 131.94
         }
       ],
       "lowest_winning_scores": [
@@ -17910,6 +17910,35 @@
           "combined": 199.0
         },
         {
+          "year": 2026,
+          "week": 15,
+          "matchup_type": "WINNERS_BRACKET",
+          "is_playoff": true,
+          "is_championship": false,
+          "home_team_id": 3,
+          "home_team": "Amon-Ra Dog It",
+          "home_owners": [
+            "Stefan Lachkar"
+          ],
+          "home_owner_ids": [
+            "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
+          ],
+          "home_score": 96.38,
+          "away_team_id": 6,
+          "away_team": "Nude Egg",
+          "away_owners": [
+            "Ben Wolbransky"
+          ],
+          "away_owner_ids": [
+            "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
+          ],
+          "away_score": 168.0,
+          "winner_team_id": 6,
+          "loser_team_id": 3,
+          "margin": 71.62,
+          "combined": 264.38
+        },
+        {
           "year": 2025,
           "week": 16,
           "matchup_type": "WINNERS_BRACKET",
@@ -17937,6 +17966,35 @@
           "loser_team_id": 3,
           "margin": 66.57999999999998,
           "combined": 248.82
+        },
+        {
+          "year": 2026,
+          "week": 15,
+          "matchup_type": "WINNERS_BRACKET",
+          "is_playoff": true,
+          "is_championship": false,
+          "home_team_id": 12,
+          "home_team": "Run CMC ft. Omarion",
+          "home_owners": [
+            "Ryan Vader"
+          ],
+          "home_owner_ids": [
+            "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+          ],
+          "home_score": 118.7,
+          "away_team_id": 7,
+          "away_team": "Los Peloteros De Katz",
+          "away_owners": [
+            "Ben Katz"
+          ],
+          "away_owner_ids": [
+            "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}"
+          ],
+          "away_score": 182.8,
+          "winner_team_id": 7,
+          "loser_team_id": 12,
+          "margin": 64.10000000000001,
+          "combined": 301.5
         },
         {
           "year": 2018,
@@ -18372,64 +18430,6 @@
           "loser_team_id": 5,
           "margin": 23.739999999999995,
           "combined": 254.89999999999998
-        },
-        {
-          "year": 2025,
-          "week": 15,
-          "matchup_type": "WINNERS_BRACKET",
-          "is_playoff": true,
-          "is_championship": false,
-          "home_team_id": 6,
-          "home_team": "Nude Egg",
-          "home_owners": [
-            "Ben Wolbransky"
-          ],
-          "home_owner_ids": [
-            "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
-          ],
-          "home_score": 109.2,
-          "away_team_id": 5,
-          "away_team": "McConkey Kong",
-          "away_owners": [
-            "Jonathan Coopersmith"
-          ],
-          "away_owner_ids": [
-            "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
-          ],
-          "away_score": 132.8,
-          "winner_team_id": 5,
-          "loser_team_id": 6,
-          "margin": 23.60000000000001,
-          "combined": 242.0
-        },
-        {
-          "year": 2025,
-          "week": 15,
-          "matchup_type": "WINNERS_BRACKET",
-          "is_playoff": true,
-          "is_championship": false,
-          "home_team_id": 11,
-          "home_team": "E Bo Nix",
-          "home_owners": [
-            "Jules Salkind"
-          ],
-          "home_owner_ids": [
-            "{93FE02E3-D523-4B1D-AC57-E31C8D235433}"
-          ],
-          "home_score": 107.2,
-          "away_team_id": 2,
-          "away_team": "Jake and Seth",
-          "away_owners": [
-            "Jake Fischer"
-          ],
-          "away_owner_ids": [
-            "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}"
-          ],
-          "away_score": 130.26,
-          "winner_team_id": 2,
-          "loser_team_id": 11,
-          "margin": 23.059999999999988,
-          "combined": 237.45999999999998
         }
       ],
       "closest_games": [
@@ -19045,6 +19045,35 @@
           "combined": 314.91999999999996
         },
         {
+          "year": 2026,
+          "week": 15,
+          "matchup_type": "WINNERS_BRACKET",
+          "is_playoff": true,
+          "is_championship": false,
+          "home_team_id": 12,
+          "home_team": "Run CMC ft. Omarion",
+          "home_owners": [
+            "Ryan Vader"
+          ],
+          "home_owner_ids": [
+            "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+          ],
+          "home_score": 118.7,
+          "away_team_id": 7,
+          "away_team": "Los Peloteros De Katz",
+          "away_owners": [
+            "Ben Katz"
+          ],
+          "away_owner_ids": [
+            "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}"
+          ],
+          "away_score": 182.8,
+          "winner_team_id": 7,
+          "loser_team_id": 12,
+          "margin": 64.10000000000001,
+          "combined": 301.5
+        },
+        {
           "year": 2024,
           "week": 16,
           "matchup_type": "WINNERS_BRACKET",
@@ -19246,6 +19275,35 @@
           "loser_team_id": 1,
           "margin": 11.920000000000016,
           "combined": 268.2
+        },
+        {
+          "year": 2026,
+          "week": 15,
+          "matchup_type": "WINNERS_BRACKET",
+          "is_playoff": true,
+          "is_championship": false,
+          "home_team_id": 3,
+          "home_team": "Amon-Ra Dog It",
+          "home_owners": [
+            "Stefan Lachkar"
+          ],
+          "home_owner_ids": [
+            "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}"
+          ],
+          "home_score": 96.38,
+          "away_team_id": 6,
+          "away_team": "Nude Egg",
+          "away_owners": [
+            "Ben Wolbransky"
+          ],
+          "away_owner_ids": [
+            "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
+          ],
+          "away_score": 168.0,
+          "winner_team_id": 6,
+          "loser_team_id": 3,
+          "margin": 71.62,
+          "combined": 264.38
         },
         {
           "year": 2023,
@@ -19536,64 +19594,6 @@
           "loser_team_id": 3,
           "margin": 27.099999999999994,
           "combined": 236.78
-        },
-        {
-          "year": 2019,
-          "week": 16,
-          "matchup_type": "WINNERS_BRACKET",
-          "is_playoff": true,
-          "is_championship": true,
-          "home_team_id": 12,
-          "home_team": "Where is Tyreeks Neck",
-          "home_owners": [
-            "Ryan Vader"
-          ],
-          "home_owner_ids": [
-            "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
-          ],
-          "home_score": 79.1,
-          "away_team_id": 6,
-          "away_team": "The Turbo Team",
-          "away_owners": [
-            "Ben Wolbransky"
-          ],
-          "away_owner_ids": [
-            "{429F0506-3667-4F0B-A2ED-1761D0A3F682}"
-          ],
-          "away_score": 155.88,
-          "winner_team_id": 6,
-          "loser_team_id": 12,
-          "margin": 76.78,
-          "combined": 234.98
-        },
-        {
-          "year": 2024,
-          "week": 15,
-          "matchup_type": "WINNERS_BRACKET",
-          "is_playoff": true,
-          "is_championship": false,
-          "home_team_id": 5,
-          "home_team": "CeeDeez Nuts",
-          "home_owners": [
-            "Jonathan Coopersmith"
-          ],
-          "home_owner_ids": [
-            "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
-          ],
-          "home_score": 142.14,
-          "away_team_id": 1,
-          "away_team": "Just Happy To Be Here",
-          "away_owners": [
-            "Bennett Schiff"
-          ],
-          "away_owner_ids": [
-            "{3A1A4E24-2A98-4038-9A4E-242A98803865}"
-          ],
-          "away_score": 91.78,
-          "winner_team_id": 5,
-          "loser_team_id": 1,
-          "margin": 50.359999999999985,
-          "combined": 233.92
         }
       ],
       "lowest_combined": [
@@ -26555,7 +26555,7 @@
       "playoff_appearances": 5,
       "best_finish": 2,
       "worst_finish": 8,
-      "high_score": 171.0,
+      "high_score": 182.8,
       "low_score": 62.5,
       "games_played": 135,
       "win_pct": 0.5259,
@@ -26975,10 +26975,10 @@
       "owner_a": "{6EB109A3-B9E1-4D2D-B109-A3B9E10D2D41}",
       "owner_b": "{429F0506-3667-4F0B-A2ED-1761D0A3F682}",
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "points_for": 1186.44,
-      "points_against": 1173.68
+      "points_for": 1282.82,
+      "points_against": 1341.68
     },
     {
       "owner_a": "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}",
@@ -27497,10 +27497,10 @@
       "owner_a": "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}",
       "owner_b": "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}",
       "wins": 2,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "points_for": 1162.36,
-      "points_against": 1291.22
+      "points_for": 1281.06,
+      "points_against": 1474.02
     },
     {
       "owner_a": "{429F0506-3667-4F0B-A2ED-1761D0A3F682}",
@@ -27821,10 +27821,10 @@
       "owner_a": "{CBF6473A-C5A3-46D7-8EF8-BFAF0D868891}",
       "owner_b": "{3A1A4E24-2A98-4038-9A4E-242A98803865}",
       "wins": 3,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "points_for": 936.4,
-      "points_against": 1056.2
+      "points_for": 1016.16,
+      "points_against": 1170.28
     },
     {
       "owner_a": "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}",
@@ -28793,10 +28793,10 @@
       "owner_a": "{4F3E4D57-5F87-4D74-92C0-40815B7DFD51}",
       "owner_b": "{93FE02E3-D523-4B1D-AC57-E31C8D235433}",
       "wins": 0,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "points_for": 440.72,
-      "points_against": 579.98
+      "points_for": 518.3,
+      "points_against": 667.86
     },
     {
       "owner_a": "{93FE02E3-D523-4B1D-AC57-E31C8D235433}",
@@ -29502,6 +29502,53 @@
     },
     {
       "year": 2026,
+      "week": 15,
+      "matchup_type": "WINNERS_BRACKET",
+      "is_playoff": true,
+      "is_championship": false,
+      "home_team_id": 12,
+      "home_team": "Run CMC ft. Omarion",
+      "home_owners": [
+        "Ryan Vader"
+      ],
+      "home_owner_ids": [
+        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+      ],
+      "home_score": 118.7,
+      "away_team_id": 7,
+      "away_team": "Los Peloteros De Katz",
+      "away_owners": [
+        "Ben Katz"
+      ],
+      "away_owner_ids": [
+        "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}"
+      ],
+      "away_score": 182.8,
+      "winner_team_id": 7,
+      "loser_team_id": 12,
+      "margin": 64.10000000000001,
+      "combined": 301.5,
+      "team_id": 7,
+      "team": "Los Peloteros De Katz",
+      "owners": [
+        "Ben Katz"
+      ],
+      "owner_ids": [
+        "{ECD9E4C2-4E30-4915-AC59-6C1700E34A69}"
+      ],
+      "score": 182.8,
+      "opp_team_id": 12,
+      "opp_team": "Run CMC ft. Omarion",
+      "opp_owners": [
+        "Ryan Vader"
+      ],
+      "opp_owner_ids": [
+        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
+      ],
+      "opp_score": 118.7
+    },
+    {
+      "year": 2026,
       "week": 10,
       "matchup_type": "NONE",
       "is_playoff": false,
@@ -29546,53 +29593,6 @@
         "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
       ],
       "opp_score": 164.4
-    },
-    {
-      "year": 2023,
-      "week": 12,
-      "matchup_type": "NONE",
-      "is_playoff": false,
-      "is_championship": false,
-      "home_team_id": 12,
-      "home_team": "Pls Trade Me Thick Necks",
-      "home_owners": [
-        "Ryan Vader"
-      ],
-      "home_owner_ids": [
-        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
-      ],
-      "home_score": 177.16,
-      "away_team_id": 5,
-      "away_team": "Bijan Mustard",
-      "away_owners": [
-        "Jonathan Coopersmith"
-      ],
-      "away_owner_ids": [
-        "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
-      ],
-      "away_score": 108.84,
-      "winner_team_id": 12,
-      "loser_team_id": 5,
-      "margin": 68.32,
-      "combined": 286.0,
-      "team_id": 12,
-      "team": "Pls Trade Me Thick Necks",
-      "owners": [
-        "Ryan Vader"
-      ],
-      "owner_ids": [
-        "{B792F7C9-61CE-4E29-940C-DC1C5E6C4208}"
-      ],
-      "score": 177.16,
-      "opp_team_id": 5,
-      "opp_team": "Bijan Mustard",
-      "opp_owners": [
-        "Jonathan Coopersmith"
-      ],
-      "opp_owner_ids": [
-        "{BDC02B8B-DDC4-464E-B2E9-065DF145DDBB}"
-      ],
-      "opp_score": 108.84
     }
   ],
   "weekly_low": [

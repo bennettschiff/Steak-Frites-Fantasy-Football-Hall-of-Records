@@ -69,10 +69,17 @@ available for an explicit override.
 ## Weekly auto-refresh
 
 `.github/workflows/refresh.yml` runs every Tuesday at **9:00am Eastern**,
-year-round, with catch-up runs at 10:15am and 12:15pm. The explicit
+year-round, with separate catch-up runs at 9:13am, 10:37am and 12:41pm. The explicit
 `America/New_York` timezone follows daylight saving time automatically.
 GitHub schedules can be delayed or dropped, so 9am is the requested start time,
-not a guaranteed publication deadline.
+and actual publication can be later. The Actions run title identifies the
+requested cron slot. The run summary lists the latest scored week. A late
+scheduled run checks out current `main` after acquiring the refresh lock.
+
+If the Tuesday run is missing, check `gh run list --workflow refresh.yml`.
+With no active refresh, `gh workflow run refresh.yml --ref main` dispatches the
+same job independently of GitHub's cron scheduler. Verify the resulting week in
+the run summary and the live `/api/power-rankings-feed` CSV after deployment.
 
 1. Reads ESPN cookies from repo secrets `ESPN_S2` and `SWID`.
 2. Pulls season scores, standings, and player lineups from ESPN.

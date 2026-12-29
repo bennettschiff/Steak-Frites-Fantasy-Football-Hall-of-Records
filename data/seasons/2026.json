@@ -130,7 +130,7 @@
       "ties": 0,
       "points_for": 1776.3600000000004,
       "points_against": 1740.6,
-      "acquisitions": 24,
+      "acquisitions": 25,
       "drops": 25,
       "trades": 0,
       "standing": 3,
@@ -156,8 +156,8 @@
       "ties": 0,
       "points_for": 1802.1600000000003,
       "points_against": 1679.08,
-      "acquisitions": 19,
-      "drops": 17,
+      "acquisitions": 22,
+      "drops": 20,
       "trades": 1,
       "standing": 2,
       "final_standing": 0,
@@ -182,8 +182,8 @@
       "ties": 0,
       "points_for": 1638.78,
       "points_against": 1645.48,
-      "acquisitions": 38,
-      "drops": 36,
+      "acquisitions": 40,
+      "drops": 38,
       "trades": 1,
       "standing": 6,
       "final_standing": 0,
@@ -208,8 +208,8 @@
       "ties": 0,
       "points_for": 1657.54,
       "points_against": 1707.96,
-      "acquisitions": 61,
-      "drops": 64,
+      "acquisitions": 65,
+      "drops": 69,
       "trades": 0,
       "standing": 5,
       "final_standing": 0,
@@ -234,8 +234,8 @@
       "ties": 0,
       "points_for": 1713.62,
       "points_against": 1581.04,
-      "acquisitions": 19,
-      "drops": 19,
+      "acquisitions": 20,
+      "drops": 20,
       "trades": 0,
       "standing": 1,
       "final_standing": 0,
@@ -2619,8 +2619,8 @@
       "matchup_type": "WINNERS_BRACKET",
       "home_team_id": 9,
       "away_team_id": 7,
-      "home_score": 0.0,
-      "away_score": 0.0,
+      "home_score": 126.78,
+      "away_score": 118.2,
       "is_playoff": true
     },
     {
@@ -2628,12 +2628,57 @@
       "matchup_type": "WINNERS_BRACKET",
       "home_team_id": 5,
       "away_team_id": 6,
+      "home_score": 86.64,
+      "away_score": 149.4,
+      "is_playoff": true
+    },
+    {
+      "week": 16,
+      "matchup_type": "WINNERS_CONSOLATION_LADDER",
+      "home_team_id": 3,
+      "away_team_id": 12,
+      "home_score": 85.34,
+      "away_score": 116.02,
+      "is_playoff": true
+    },
+    {
+      "week": 16,
+      "matchup_type": "LOSERS_CONSOLATION_LADDER",
+      "home_team_id": 1,
+      "away_team_id": 11,
+      "home_score": 106.98,
+      "away_score": 108.72,
+      "is_playoff": true
+    },
+    {
+      "week": 16,
+      "matchup_type": "LOSERS_CONSOLATION_LADDER",
+      "home_team_id": 10,
+      "away_team_id": 2,
+      "home_score": 104.66,
+      "away_score": 92.68,
+      "is_playoff": true
+    },
+    {
+      "week": 17,
+      "matchup_type": "WINNERS_BRACKET",
+      "home_team_id": 9,
+      "away_team_id": 6,
       "home_score": 0.0,
       "away_score": 0.0,
       "is_playoff": true
     },
     {
-      "week": 16,
+      "week": 17,
+      "matchup_type": "WINNERS_CONSOLATION_LADDER",
+      "home_team_id": 5,
+      "away_team_id": 7,
+      "home_score": 0.0,
+      "away_score": 0.0,
+      "is_playoff": true
+    },
+    {
+      "week": 17,
       "matchup_type": "WINNERS_CONSOLATION_LADDER",
       "home_team_id": 3,
       "away_team_id": 12,
@@ -2642,18 +2687,18 @@
       "is_playoff": true
     },
     {
-      "week": 16,
+      "week": 17,
       "matchup_type": "LOSERS_CONSOLATION_LADDER",
-      "home_team_id": 1,
+      "home_team_id": 10,
       "away_team_id": 11,
       "home_score": 0.0,
       "away_score": 0.0,
       "is_playoff": true
     },
     {
-      "week": 16,
+      "week": 17,
       "matchup_type": "LOSERS_CONSOLATION_LADDER",
-      "home_team_id": 10,
+      "home_team_id": 1,
       "away_team_id": 2,
       "home_score": 0.0,
       "away_score": 0.0,
@@ -2672,7 +2717,7 @@
         "pro_team": "CIN",
         "points": 16.3,
         "projected_points": 14.15,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -2684,7 +2729,7 @@
         "pro_team": "PHI",
         "points": 8.5,
         "projected_points": 16.4,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "home",
@@ -2780,7 +2825,7 @@
         "pro_team": "CLE",
         "points": 6.0,
         "projected_points": 12.2,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -2912,7 +2957,7 @@
         "pro_team": "TB",
         "points": 16.8,
         "projected_points": 12.43,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "away",
@@ -2936,7 +2981,7 @@
         "pro_team": "PHI",
         "points": 6.8,
         "projected_points": 12.16,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -3104,7 +3149,7 @@
         "pro_team": "BUF",
         "points": 18.5,
         "projected_points": 9.64,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -3248,7 +3293,7 @@
         "pro_team": "BUF",
         "points": 15.5,
         "projected_points": 6.94,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -3272,7 +3317,7 @@
         "pro_team": "DET",
         "points": 23.7,
         "projected_points": 15.43,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -3488,7 +3533,7 @@
         "pro_team": "ARI",
         "points": 12.0,
         "projected_points": 12.03,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -3668,7 +3713,7 @@
         "pro_team": "DAL",
         "points": 12.9,
         "projected_points": 14.18,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -3764,7 +3809,7 @@
         "pro_team": "PHI",
         "points": 21.7,
         "projected_points": 8.85,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -3800,7 +3845,7 @@
         "pro_team": "DAL",
         "points": 1.6,
         "projected_points": 7.65,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "away",
@@ -3824,7 +3869,7 @@
         "pro_team": "JAX",
         "points": 26.1,
         "projected_points": 17.63,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -4040,7 +4085,7 @@
         "pro_team": "CHI",
         "points": 19.4,
         "projected_points": 9.5,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "home",
@@ -4052,7 +4097,7 @@
         "pro_team": "LV",
         "points": 6.2,
         "projected_points": 7.34,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -4136,7 +4181,7 @@
         "pro_team": "GB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -4160,7 +4205,7 @@
         "pro_team": "JAX",
         "points": 5.5,
         "projected_points": 8.54,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -4412,7 +4457,7 @@
         "pro_team": "LV",
         "points": 4.1,
         "projected_points": 6.91,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -4424,7 +4469,7 @@
         "pro_team": "CHI",
         "points": 0.0,
         "projected_points": 9.67,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -4460,7 +4505,7 @@
         "pro_team": "DET",
         "points": 31.1,
         "projected_points": 20.48,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -4508,7 +4553,7 @@
         "pro_team": "CIN",
         "points": 15.16,
         "projected_points": 18.81,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -4568,7 +4613,7 @@
         "pro_team": "KC",
         "points": 3.3,
         "projected_points": 7.95,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -4654,7 +4699,7 @@
         "pro_team": "DET",
         "points": 20.3,
         "projected_points": 22.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -4702,7 +4747,7 @@
         "pro_team": "CIN",
         "points": 16.18,
         "projected_points": 17.19,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -4762,7 +4807,7 @@
         "pro_team": "KC",
         "points": 11.0,
         "projected_points": 9.34,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -4894,7 +4939,7 @@
         "pro_team": "BUF",
         "points": -0.1,
         "projected_points": 10.49,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -5014,7 +5059,7 @@
         "pro_team": "BUF",
         "points": 19.0,
         "projected_points": 8.42,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -5134,7 +5179,7 @@
         "pro_team": "GB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -5158,7 +5203,7 @@
         "pro_team": "JAX",
         "points": 5.5,
         "projected_points": 8.09,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -5398,7 +5443,7 @@
         "pro_team": "CHI",
         "points": 0.8,
         "projected_points": 9.42,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -5494,7 +5539,7 @@
         "pro_team": "TB",
         "points": 11.0,
         "projected_points": 13.17,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "home",
@@ -5518,7 +5563,7 @@
         "pro_team": "PHI",
         "points": 22.7,
         "projected_points": 11.31,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -5674,7 +5719,7 @@
         "pro_team": "ARI",
         "points": 6.0,
         "projected_points": 11.27,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -5866,7 +5911,7 @@
         "pro_team": "DAL",
         "points": 31.3,
         "projected_points": 14.93,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -5962,7 +6007,7 @@
         "pro_team": "PHI",
         "points": 0.9,
         "projected_points": 8.64,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -5998,7 +6043,7 @@
         "pro_team": "DAL",
         "points": 18.3,
         "projected_points": 7.67,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "home",
@@ -6010,7 +6055,7 @@
         "pro_team": "JAX",
         "points": 7.16,
         "projected_points": 16.69,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -6226,7 +6271,7 @@
         "pro_team": "CHI",
         "points": 6.8,
         "projected_points": 9.08,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "away",
@@ -6262,7 +6307,7 @@
         "pro_team": "DET",
         "points": 30.7,
         "projected_points": 16.46,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -6454,7 +6499,7 @@
         "pro_team": "CIN",
         "points": 9.7,
         "projected_points": 13.48,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -6466,7 +6511,7 @@
         "pro_team": "PHI",
         "points": 2.5,
         "projected_points": 16.38,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "away",
@@ -6562,7 +6607,7 @@
         "pro_team": "CLE",
         "points": 7.3,
         "projected_points": 10.92,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -6696,7 +6741,7 @@
         "pro_team": "BUF",
         "points": 9.7,
         "projected_points": 10.48,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -6780,7 +6825,7 @@
         "pro_team": "BUF",
         "points": 2.8,
         "projected_points": 9.39,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -6936,7 +6981,7 @@
         "pro_team": "GB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -6960,7 +7005,7 @@
         "pro_team": "JAX",
         "points": 1.3,
         "projected_points": 8.94,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -7212,7 +7257,7 @@
         "pro_team": "CHI",
         "points": 3.1,
         "projected_points": 7.67,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "home",
@@ -7308,7 +7353,7 @@
         "pro_team": "TB",
         "points": 6.8,
         "projected_points": 14.2,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "away",
@@ -7332,7 +7377,7 @@
         "pro_team": "PHI",
         "points": 9.5,
         "projected_points": 12.73,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -7464,7 +7509,7 @@
         "pro_team": "DET",
         "points": 37.9,
         "projected_points": 23.4,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -7512,7 +7557,7 @@
         "pro_team": "CIN",
         "points": 22.58,
         "projected_points": 16.98,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -7560,7 +7605,7 @@
         "pro_team": "KC",
         "points": 3.0,
         "projected_points": 9.71,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -7668,7 +7713,7 @@
         "pro_team": "DET",
         "points": 9.9,
         "projected_points": 16.21,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -8004,7 +8049,7 @@
         "pro_team": "CHI",
         "points": 5.1,
         "projected_points": 7.74,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -8076,7 +8121,7 @@
         "pro_team": "DAL",
         "points": 16.7,
         "projected_points": 14.03,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -8172,7 +8217,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -8208,7 +8253,7 @@
         "pro_team": "DAL",
         "points": 7.8,
         "projected_points": 6.77,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "away",
@@ -8220,7 +8265,7 @@
         "pro_team": "JAX",
         "points": 20.78,
         "projected_points": 18.27,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -8292,7 +8337,7 @@
         "pro_team": "ARI",
         "points": 19.4,
         "projected_points": 11.19,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -8472,7 +8517,7 @@
         "pro_team": "CIN",
         "points": 7.9,
         "projected_points": 14.62,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -8484,7 +8529,7 @@
         "pro_team": "PHI",
         "points": 8.5,
         "projected_points": 16.13,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "away",
@@ -8580,7 +8625,7 @@
         "pro_team": "CLE",
         "points": 8.9,
         "projected_points": 12.57,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -8750,7 +8795,7 @@
         "pro_team": "GB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -8774,7 +8819,7 @@
         "pro_team": "JAX",
         "points": 8.7,
         "projected_points": 6.91,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -8882,7 +8927,7 @@
         "pro_team": "DET",
         "points": 15.7,
         "projected_points": 23.79,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -8930,7 +8975,7 @@
         "pro_team": "CIN",
         "points": 25.72,
         "projected_points": 18.72,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -8966,7 +9011,7 @@
         "pro_team": "KC",
         "points": 9.0,
         "projected_points": 8.25,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -9122,7 +9167,7 @@
         "pro_team": "TB",
         "points": 6.1,
         "projected_points": 14.67,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "home",
@@ -9146,7 +9191,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -9422,7 +9467,7 @@
         "pro_team": "CHI",
         "points": 8.7,
         "projected_points": 6.99,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -9470,7 +9515,7 @@
         "pro_team": "MIA",
         "points": 0.7,
         "projected_points": 6.65,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -9494,7 +9539,7 @@
         "pro_team": "DAL",
         "points": 32.8,
         "projected_points": 13.65,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -9578,7 +9623,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -9614,7 +9659,7 @@
         "pro_team": "DAL",
         "points": 2.6,
         "projected_points": 6.35,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "home",
@@ -9722,7 +9767,7 @@
         "pro_team": "BUF",
         "points": 2.2,
         "projected_points": 10.84,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -9794,7 +9839,7 @@
         "pro_team": "BUF",
         "points": 1.2,
         "projected_points": 8.62,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -9842,7 +9887,7 @@
         "pro_team": "MIA",
         "points": 17.0,
         "projected_points": 8.04,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -9878,7 +9923,7 @@
         "pro_team": "JAX",
         "points": 13.08,
         "projected_points": 19.35,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -9890,7 +9935,7 @@
         "pro_team": "CIN",
         "points": 13.6,
         "projected_points": 14.3,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -9902,7 +9947,7 @@
         "pro_team": "PHI",
         "points": 1.5,
         "projected_points": 13.35,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "home",
@@ -9998,7 +10043,7 @@
         "pro_team": "CLE",
         "points": 18.6,
         "projected_points": 11.42,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -10226,7 +10271,7 @@
         "pro_team": "CHI",
         "points": 27.5,
         "projected_points": 7.57,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "away",
@@ -10298,7 +10343,7 @@
         "pro_team": "DET",
         "points": 11.5,
         "projected_points": 16.49,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -10526,7 +10571,7 @@
         "pro_team": "ARI",
         "points": 6.0,
         "projected_points": 14.17,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -10828,7 +10873,7 @@
         "pro_team": "CHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "home",
@@ -10936,7 +10981,7 @@
         "pro_team": "ARI",
         "points": 2.2,
         "projected_points": 13.06,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -11104,7 +11149,7 @@
         "pro_team": "LV",
         "points": 1.5,
         "projected_points": 4.63,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -11188,7 +11233,7 @@
         "pro_team": "GB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -11212,7 +11257,7 @@
         "pro_team": "JAX",
         "points": 0.0,
         "projected_points": 6.37,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -11320,7 +11365,7 @@
         "pro_team": "DET",
         "points": 9.9,
         "projected_points": 16.37,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -11512,7 +11557,7 @@
         "pro_team": "JAX",
         "points": 22.74,
         "projected_points": 19.6,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -11656,7 +11701,7 @@
         "pro_team": "CHI",
         "points": 2.9,
         "projected_points": 7.85,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -11716,7 +11761,7 @@
         "pro_team": "CIN",
         "points": 5.5,
         "projected_points": 15.31,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -11728,7 +11773,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "away",
@@ -11812,7 +11857,7 @@
         "pro_team": "CLE",
         "points": 6.5,
         "projected_points": 13.1,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -11920,7 +11965,7 @@
         "pro_team": "DET",
         "points": 35.2,
         "projected_points": 24.57,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -11968,7 +12013,7 @@
         "pro_team": "CIN",
         "points": 24.6,
         "projected_points": 20.69,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -12004,7 +12049,7 @@
         "pro_team": "KC",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -12136,7 +12181,7 @@
         "pro_team": "DAL",
         "points": 1.9,
         "projected_points": 15.46,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -12208,7 +12253,7 @@
         "pro_team": "PHI",
         "points": 6.8,
         "projected_points": 8.5,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -12364,7 +12409,7 @@
         "pro_team": "BUF",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -12436,7 +12481,7 @@
         "pro_team": "BUF",
         "points": 3.2,
         "projected_points": 6.99,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -12472,7 +12517,7 @@
         "pro_team": "MIA",
         "points": 14.8,
         "projected_points": 10.07,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -12568,7 +12613,7 @@
         "pro_team": "TB",
         "points": 30.5,
         "projected_points": 13.97,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "away",
@@ -12592,7 +12637,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -12750,7 +12795,7 @@
         "pro_team": "DAL",
         "points": 11.5,
         "projected_points": 14.94,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -12822,7 +12867,7 @@
         "pro_team": "PHI",
         "points": 9.1,
         "projected_points": 8.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -13014,7 +13059,7 @@
         "pro_team": "GB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -13182,7 +13227,7 @@
         "pro_team": "TB",
         "points": 5.9,
         "projected_points": 14.79,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "home",
@@ -13206,7 +13251,7 @@
         "pro_team": "PHI",
         "points": 17.0,
         "projected_points": 10.95,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -13338,7 +13383,7 @@
         "pro_team": "DET",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -13386,7 +13431,7 @@
         "pro_team": "CIN",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -13422,7 +13467,7 @@
         "pro_team": "KC",
         "points": 10.8,
         "projected_points": 9.3,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -13542,7 +13587,7 @@
         "pro_team": "DET",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -13698,7 +13743,7 @@
         "pro_team": "JAX",
         "points": 28.34,
         "projected_points": 18.42,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -13854,7 +13899,7 @@
         "pro_team": "CHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "away",
@@ -13974,7 +14019,7 @@
         "pro_team": "ARI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -14106,7 +14151,7 @@
         "pro_team": "LV",
         "points": 5.5,
         "projected_points": 3.75,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -14142,7 +14187,7 @@
         "pro_team": "CHI",
         "points": 15.5,
         "projected_points": 7.03,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -14358,7 +14403,7 @@
         "pro_team": "CIN",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -14370,7 +14415,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "home",
@@ -14454,7 +14499,7 @@
         "pro_team": "CLE",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -14598,7 +14643,7 @@
         "pro_team": "BUF",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -14682,7 +14727,7 @@
         "pro_team": "MIA",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -14780,7 +14825,7 @@
         "pro_team": "DAL",
         "points": 21.9,
         "projected_points": 15.03,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -14852,7 +14897,7 @@
         "pro_team": "PHI",
         "points": 7.3,
         "projected_points": 8.8,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -14972,7 +15017,7 @@
         "pro_team": "DET",
         "points": 19.7,
         "projected_points": 15.9,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -15128,7 +15173,7 @@
         "pro_team": "JAX",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -15356,7 +15401,7 @@
         "pro_team": "PIT",
         "points": 11.0,
         "projected_points": 11.36,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -15488,7 +15533,7 @@
         "pro_team": "CHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "away",
@@ -15620,7 +15665,7 @@
         "pro_team": "BUF",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -15704,7 +15749,7 @@
         "pro_team": "MIA",
         "points": 16.8,
         "projected_points": 11.04,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -15812,7 +15857,7 @@
         "pro_team": "ARI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -15956,7 +16001,7 @@
         "pro_team": "CHI",
         "points": 16.4,
         "projected_points": 9.45,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -16064,7 +16109,7 @@
         "pro_team": "GB",
         "points": 17.6,
         "projected_points": 11.58,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -16232,7 +16277,7 @@
         "pro_team": "TB",
         "points": 23.5,
         "projected_points": 12.81,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "away",
@@ -16256,7 +16301,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -16400,7 +16445,7 @@
         "pro_team": "DET",
         "points": 14.8,
         "projected_points": 23.49,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -16448,7 +16493,7 @@
         "pro_team": "CIN",
         "points": 28.88,
         "projected_points": 19.96,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -16484,7 +16529,7 @@
         "pro_team": "KC",
         "points": 2.6,
         "projected_points": 9.92,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -16592,7 +16637,7 @@
         "pro_team": "CIN",
         "points": 7.8,
         "projected_points": 12.6,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -16604,7 +16649,7 @@
         "pro_team": "PHI",
         "points": 14.1,
         "projected_points": 13.9,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "away",
@@ -16688,7 +16733,7 @@
         "pro_team": "CLE",
         "points": 22.9,
         "projected_points": 11.91,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -16798,7 +16843,7 @@
         "pro_team": "DET",
         "points": 9.1,
         "projected_points": 14.43,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -16954,7 +16999,7 @@
         "pro_team": "JAX",
         "points": 19.4,
         "projected_points": 21.05,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -17158,7 +17203,7 @@
         "pro_team": "PIT",
         "points": 8.0,
         "projected_points": 10.43,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -17182,7 +17227,7 @@
         "pro_team": "BUF",
         "points": 16.6,
         "projected_points": 7.16,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -17314,7 +17359,7 @@
         "pro_team": "CHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "home",
@@ -17446,7 +17491,7 @@
         "pro_team": "BUF",
         "points": 14.6,
         "projected_points": 11.44,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -17530,7 +17575,7 @@
         "pro_team": "MIA",
         "points": 6.9,
         "projected_points": 13.36,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -17650,7 +17695,7 @@
         "pro_team": "TB",
         "points": 21.0,
         "projected_points": 15.8,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "home",
@@ -17674,7 +17719,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -17830,7 +17875,7 @@
         "pro_team": "DAL",
         "points": 9.3,
         "projected_points": 16.87,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -17902,7 +17947,7 @@
         "pro_team": "PHI",
         "points": 5.2,
         "projected_points": 8.33,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -18022,7 +18067,7 @@
         "pro_team": "CIN",
         "points": 12.1,
         "projected_points": 14.96,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -18034,7 +18079,7 @@
         "pro_team": "PHI",
         "points": 11.9,
         "projected_points": 12.79,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "home",
@@ -18118,7 +18163,7 @@
         "pro_team": "CLE",
         "points": 5.9,
         "projected_points": 10.11,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -18298,7 +18343,7 @@
         "pro_team": "GB",
         "points": 20.2,
         "projected_points": 13.62,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -18454,7 +18499,7 @@
         "pro_team": "ARI",
         "points": 2.3,
         "projected_points": 10.34,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -18574,7 +18619,7 @@
         "pro_team": "CHI",
         "points": 8.0,
         "projected_points": 9.41,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -18634,7 +18679,7 @@
         "pro_team": "DET",
         "points": 23.8,
         "projected_points": 22.34,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -18682,7 +18727,7 @@
         "pro_team": "CIN",
         "points": 42.48,
         "projected_points": 23.42,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -18718,7 +18763,7 @@
         "pro_team": "KC",
         "points": 2.8,
         "projected_points": 6.5,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -18826,7 +18871,7 @@
         "pro_team": "CIN",
         "points": 2.4,
         "projected_points": 6.75,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       }
     ],
     "9": [
@@ -18876,7 +18921,7 @@
         "pro_team": "TB",
         "points": 26.5,
         "projected_points": 14.33,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "home",
@@ -18900,7 +18945,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -19044,7 +19089,7 @@
         "pro_team": "DET",
         "points": 12.6,
         "projected_points": 16.81,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -19200,7 +19245,7 @@
         "pro_team": "JAX",
         "points": 13.58,
         "projected_points": 20.74,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -19380,7 +19425,7 @@
         "pro_team": "BUF",
         "points": 4.3,
         "projected_points": 6.89,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -19404,7 +19449,7 @@
         "pro_team": "LV",
         "points": -0.3,
         "projected_points": 6.64,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -19416,7 +19461,7 @@
         "pro_team": "JAX",
         "points": 0.0,
         "projected_points": 5.73,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -19488,7 +19533,7 @@
         "pro_team": "BUF",
         "points": 5.1,
         "projected_points": 10.52,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -19560,7 +19605,7 @@
         "pro_team": "MIA",
         "points": 6.9,
         "projected_points": 15.69,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -19764,7 +19809,7 @@
         "pro_team": "CHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "home",
@@ -19860,7 +19905,7 @@
         "pro_team": "DET",
         "points": 13.4,
         "projected_points": 24.16,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -19908,7 +19953,7 @@
         "pro_team": "CIN",
         "points": 29.54,
         "projected_points": 21.98,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -19944,7 +19989,7 @@
         "pro_team": "KC",
         "points": 7.8,
         "projected_points": 7.67,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -20064,7 +20109,7 @@
         "pro_team": "DAL",
         "points": 28.5,
         "projected_points": 17.68,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -20136,7 +20181,7 @@
         "pro_team": "PHI",
         "points": 7.5,
         "projected_points": 6.54,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -20244,7 +20289,7 @@
         "pro_team": "CIN",
         "points": 9.0,
         "projected_points": 14.39,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -20256,7 +20301,7 @@
         "pro_team": "PHI",
         "points": 8.2,
         "projected_points": 11.81,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "away",
@@ -20340,7 +20385,7 @@
         "pro_team": "CLE",
         "points": 5.0,
         "projected_points": 13.24,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -20520,7 +20565,7 @@
         "pro_team": "GB",
         "points": 0.5,
         "projected_points": 14.64,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -20640,7 +20685,7 @@
         "pro_team": "NYG",
         "points": 7.28,
         "projected_points": 18.38,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "away",
@@ -20676,7 +20721,7 @@
         "pro_team": "ARI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -20784,7 +20829,7 @@
         "pro_team": "CHI",
         "points": 7.4,
         "projected_points": 9.8,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -20844,7 +20889,7 @@
         "pro_team": "MIA",
         "points": 4.82,
         "projected_points": 18.18,
-        "injury_status": "ACTIVE"
+        "injury_status": "OUT"
       }
     ],
     "10": [
@@ -20858,7 +20903,7 @@
         "pro_team": "CIN",
         "points": 24.3,
         "projected_points": 11.11,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -20870,7 +20915,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "home",
@@ -20954,7 +20999,7 @@
         "pro_team": "CLE",
         "points": 14.6,
         "projected_points": 11.04,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -21098,7 +21143,7 @@
         "pro_team": "TB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "away",
@@ -21122,7 +21167,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -21266,7 +21311,7 @@
         "pro_team": "DET",
         "points": 40.7,
         "projected_points": 21.63,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -21314,7 +21359,7 @@
         "pro_team": "CIN",
         "points": 33.16,
         "projected_points": 19.8,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -21350,7 +21395,7 @@
         "pro_team": "KC",
         "points": 0.0,
         "projected_points": 8.14,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -21602,7 +21647,7 @@
         "pro_team": "BUF",
         "points": 6.8,
         "projected_points": 7.22,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -21698,7 +21743,7 @@
         "pro_team": "ARI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -21806,7 +21851,7 @@
         "pro_team": "CHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -21986,7 +22031,7 @@
         "pro_team": "CHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "away",
@@ -22082,7 +22127,7 @@
         "pro_team": "DET",
         "points": 23.8,
         "projected_points": 16.37,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -22226,7 +22271,7 @@
         "pro_team": "JAX",
         "points": 27.78,
         "projected_points": 22.05,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -22346,7 +22391,7 @@
         "pro_team": "GB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -22514,7 +22559,7 @@
         "pro_team": "BUF",
         "points": 17.4,
         "projected_points": 11.45,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -22574,7 +22619,7 @@
         "pro_team": "MIA",
         "points": 13.5,
         "projected_points": 14.99,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -22682,7 +22727,7 @@
         "pro_team": "DAL",
         "points": 16.7,
         "projected_points": 17.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -22754,7 +22799,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -22876,7 +22921,7 @@
         "pro_team": "DET",
         "points": 25.8,
         "projected_points": 19.8,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -22924,7 +22969,7 @@
         "pro_team": "CIN",
         "points": 19.9,
         "projected_points": 23.57,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -23068,7 +23113,7 @@
         "pro_team": "CIN",
         "points": 6.1,
         "projected_points": 13.16,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -23080,7 +23125,7 @@
         "pro_team": "PHI",
         "points": 13.5,
         "projected_points": 11.05,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "away",
@@ -23164,7 +23209,7 @@
         "pro_team": "CLE",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -23260,7 +23305,7 @@
         "pro_team": "PIT",
         "points": 13.0,
         "projected_points": 10.16,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -23284,7 +23329,7 @@
         "pro_team": "ARI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -23392,7 +23437,7 @@
         "pro_team": "CHI",
         "points": 10.4,
         "projected_points": 10.31,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -23476,7 +23521,7 @@
         "pro_team": "DET",
         "points": 12.2,
         "projected_points": 14.27,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -23608,7 +23653,7 @@
         "pro_team": "JAX",
         "points": 14.74,
         "projected_points": 20.23,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -23704,7 +23749,7 @@
         "pro_team": "TB",
         "points": 17.5,
         "projected_points": 16.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "home",
@@ -23728,7 +23773,7 @@
         "pro_team": "PHI",
         "points": 6.6,
         "projected_points": 10.67,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -23848,7 +23893,7 @@
         "pro_team": "HOU",
         "points": 2.3,
         "projected_points": 9.39,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -23896,7 +23941,7 @@
         "pro_team": "BUF",
         "points": 19.1,
         "projected_points": 11.75,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -23956,7 +24001,7 @@
         "pro_team": "MIA",
         "points": 7.7,
         "projected_points": 12.86,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -24028,7 +24073,7 @@
         "pro_team": "LV",
         "points": 0.9,
         "projected_points": 6.61,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -24172,7 +24217,7 @@
         "pro_team": "BUF",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -24364,7 +24409,7 @@
         "pro_team": "CHI",
         "points": 1.8,
         "projected_points": 8.36,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "away",
@@ -24520,7 +24565,7 @@
         "pro_team": "GB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -24676,7 +24721,7 @@
         "pro_team": "DAL",
         "points": 24.7,
         "projected_points": 18.87,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -24736,7 +24781,7 @@
         "pro_team": "PHI",
         "points": 4.3,
         "projected_points": 6.12,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -24906,7 +24951,7 @@
         "pro_team": "BUF",
         "points": 2.5,
         "projected_points": 10.32,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -24966,7 +25011,7 @@
         "pro_team": "MIA",
         "points": 14.8,
         "projected_points": 13.01,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -25122,7 +25167,7 @@
         "pro_team": "GB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -25266,7 +25311,7 @@
         "pro_team": "DET",
         "points": 18.1,
         "projected_points": 14.52,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -25398,7 +25443,7 @@
         "pro_team": "JAX",
         "points": 16.42,
         "projected_points": 23.91,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -25458,7 +25503,7 @@
         "pro_team": "JAX",
         "points": 8.3,
         "projected_points": 10.13,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -25590,7 +25635,7 @@
         "pro_team": "BUF",
         "points": 2.3,
         "projected_points": 6.51,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -25770,7 +25815,7 @@
         "pro_team": "CHI",
         "points": 15.4,
         "projected_points": 7.27,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "home",
@@ -25866,7 +25911,7 @@
         "pro_team": "JAX",
         "points": 1.2,
         "projected_points": 10.24,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -25914,7 +25959,7 @@
         "pro_team": "TB",
         "points": 28.7,
         "projected_points": 19.51,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "away",
@@ -25938,7 +25983,7 @@
         "pro_team": "PHI",
         "points": 37.5,
         "projected_points": 11.58,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -26046,7 +26091,7 @@
         "pro_team": "HOU",
         "points": 1.6,
         "projected_points": 8.2,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -26082,7 +26127,7 @@
         "pro_team": "DAL",
         "points": 16.9,
         "projected_points": 16.99,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -26142,7 +26187,7 @@
         "pro_team": "PHI",
         "points": 1.4,
         "projected_points": 6.3,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -26310,7 +26355,7 @@
         "pro_team": "CIN",
         "points": 19.14,
         "projected_points": 22.96,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -26406,7 +26451,7 @@
         "pro_team": "CIN",
         "points": 6.4,
         "projected_points": 8.09,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -26478,7 +26523,7 @@
         "pro_team": "CIN",
         "points": 3.5,
         "projected_points": 14.04,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -26490,7 +26535,7 @@
         "pro_team": "PHI",
         "points": 0.7,
         "projected_points": 13.54,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "home",
@@ -26574,7 +26619,7 @@
         "pro_team": "CLE",
         "points": 7.6,
         "projected_points": 14.95,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -26670,7 +26715,7 @@
         "pro_team": "PIT",
         "points": 10.0,
         "projected_points": 8.66,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -26694,7 +26739,7 @@
         "pro_team": "ARI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -26778,7 +26823,7 @@
         "pro_team": "CHI",
         "points": -1.0,
         "projected_points": 8.28,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -26850,7 +26895,7 @@
         "pro_team": "DET",
         "points": 45.7,
         "projected_points": 23.95,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -26874,7 +26919,7 @@
         "pro_team": "LV",
         "points": 1.9,
         "projected_points": 7.2,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       }
     ],
     "13": [
@@ -26924,7 +26969,7 @@
         "pro_team": "TB",
         "points": 19.3,
         "projected_points": 20.88,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "home",
@@ -26948,7 +26993,7 @@
         "pro_team": "PHI",
         "points": 14.0,
         "projected_points": 13.72,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -27080,7 +27125,7 @@
         "pro_team": "BUF",
         "points": 12.1,
         "projected_points": 6.52,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -27092,7 +27137,7 @@
         "pro_team": "DET",
         "points": 9.1,
         "projected_points": 15.34,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -27224,7 +27269,7 @@
         "pro_team": "JAX",
         "points": 13.56,
         "projected_points": 17.9,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -27260,7 +27305,7 @@
         "pro_team": "JAX",
         "points": 2.5,
         "projected_points": 8.47,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -27392,7 +27437,7 @@
         "pro_team": "CHI",
         "points": 7.3,
         "projected_points": 7.89,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "home",
@@ -27476,7 +27521,7 @@
         "pro_team": "JAX",
         "points": 0.0,
         "projected_points": 6.27,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -27524,7 +27569,7 @@
         "pro_team": "CIN",
         "points": 11.24,
         "projected_points": 19.76,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -27620,7 +27665,7 @@
         "pro_team": "CIN",
         "points": 5.7,
         "projected_points": 8.24,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -27728,7 +27773,7 @@
         "pro_team": "BUF",
         "points": 5.5,
         "projected_points": 11.48,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -27788,7 +27833,7 @@
         "pro_team": "MIA",
         "points": 4.6,
         "projected_points": 12.03,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -27908,7 +27953,7 @@
         "pro_team": "ARI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -27992,7 +28037,7 @@
         "pro_team": "CHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -28052,7 +28097,7 @@
         "pro_team": "DET",
         "points": 21.0,
         "projected_points": 26.28,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -28148,7 +28193,7 @@
         "pro_team": "GB",
         "points": 9.2,
         "projected_points": 12.19,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -28304,7 +28349,7 @@
         "pro_team": "CIN",
         "points": 8.3,
         "projected_points": 10.99,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -28316,7 +28361,7 @@
         "pro_team": "PHI",
         "points": 23.3,
         "projected_points": 12.29,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "away",
@@ -28400,7 +28445,7 @@
         "pro_team": "CLE",
         "points": 9.4,
         "projected_points": 10.73,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -28460,7 +28505,7 @@
         "pro_team": "PIT",
         "points": 7.0,
         "projected_points": 8.15,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -28520,7 +28565,7 @@
         "pro_team": "DAL",
         "points": 18.4,
         "projected_points": 16.75,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -28556,7 +28601,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -28954,7 +28999,7 @@
         "pro_team": "CIN",
         "points": 14.68,
         "projected_points": 19.22,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -29026,7 +29071,7 @@
         "pro_team": "CIN",
         "points": 2.6,
         "projected_points": 7.26,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -29158,7 +29203,7 @@
         "pro_team": "TB",
         "points": 7.8,
         "projected_points": 18.78,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "away",
@@ -29182,7 +29227,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 14.93,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -29302,7 +29347,7 @@
         "pro_team": "BUF",
         "points": 5.8,
         "projected_points": 6.05,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -29554,7 +29599,7 @@
         "pro_team": "BUF",
         "points": 16.5,
         "projected_points": 10.18,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -29614,7 +29659,7 @@
         "pro_team": "MIA",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -29698,7 +29743,7 @@
         "pro_team": "MIA",
         "points": 13.2,
         "projected_points": 10.57,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -29734,7 +29779,7 @@
         "pro_team": "ARI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -29806,7 +29851,7 @@
         "pro_team": "CHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -29866,7 +29911,7 @@
         "pro_team": "DET",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -29974,7 +30019,7 @@
         "pro_team": "GB",
         "points": 16.6,
         "projected_points": 13.81,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -30130,7 +30175,7 @@
         "pro_team": "DET",
         "points": 20.2,
         "projected_points": 18.41,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -30262,7 +30307,7 @@
         "pro_team": "JAX",
         "points": 8.2,
         "projected_points": 16.24,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -30286,7 +30331,7 @@
         "pro_team": "JAX",
         "points": 7.4,
         "projected_points": 7.89,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -30430,7 +30475,7 @@
         "pro_team": "CHI",
         "points": 15.7,
         "projected_points": 16.26,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "away",
@@ -30514,7 +30559,7 @@
         "pro_team": "JAX",
         "points": 1.5,
         "projected_points": 5.03,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -30526,7 +30571,7 @@
         "pro_team": "CIN",
         "points": 19.0,
         "projected_points": 9.95,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -30538,7 +30583,7 @@
         "pro_team": "PHI",
         "points": 5.6,
         "projected_points": 12.91,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "home",
@@ -30622,7 +30667,7 @@
         "pro_team": "CLE",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -30670,7 +30715,7 @@
         "pro_team": "PIT",
         "points": 11.0,
         "projected_points": 8.73,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -30742,7 +30787,7 @@
         "pro_team": "DAL",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -30778,7 +30823,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -30972,7 +31017,7 @@
         "pro_team": "TB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "home",
@@ -30996,7 +31041,7 @@
         "pro_team": "PHI",
         "points": 17.9,
         "projected_points": 12.02,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -31104,7 +31149,7 @@
         "pro_team": "BUF",
         "points": 1.1,
         "projected_points": 6.28,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -31368,7 +31413,7 @@
         "pro_team": "BUF",
         "points": 26.3,
         "projected_points": 11.01,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -31428,7 +31473,7 @@
         "pro_team": "MIA",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -31536,7 +31581,7 @@
         "pro_team": "DET",
         "points": 4.9,
         "projected_points": 13.94,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -31668,7 +31713,7 @@
         "pro_team": "JAX",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -31740,7 +31785,7 @@
         "pro_team": "ARI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "INJURY_RESERVE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -31812,7 +31857,7 @@
         "pro_team": "CHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -31860,7 +31905,7 @@
         "pro_team": "DET",
         "points": 28.7,
         "projected_points": 20.66,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -31980,7 +32025,7 @@
         "pro_team": "GB",
         "points": 17.0,
         "projected_points": 16.06,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -32124,7 +32169,7 @@
         "pro_team": "PIT",
         "points": 6.9,
         "projected_points": 6.21,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -32136,7 +32181,7 @@
         "pro_team": "CIN",
         "points": 10.1,
         "projected_points": 12.94,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -32148,7 +32193,7 @@
         "pro_team": "PHI",
         "points": 6.6,
         "projected_points": 7.92,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "home",
@@ -32232,7 +32277,7 @@
         "pro_team": "CLE",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -32280,7 +32325,7 @@
         "pro_team": "PIT",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -32376,7 +32421,7 @@
         "pro_team": "CIN",
         "points": 17.18,
         "projected_points": 22.51,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -32448,7 +32493,7 @@
         "pro_team": "CIN",
         "points": 2.6,
         "projected_points": 8.11,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -32556,7 +32601,7 @@
         "pro_team": "DAL",
         "points": 3.1,
         "projected_points": 16.81,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -32592,7 +32637,7 @@
         "pro_team": "PHI",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -32844,7 +32889,7 @@
         "pro_team": "CHI",
         "points": 12.4,
         "projected_points": 9.06,
-        "injury_status": "ACTIVE"
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "away",
@@ -32916,7 +32961,7 @@
         "pro_team": "JAX",
         "points": 0.0,
         "projected_points": 3.55,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -32952,7 +32997,7 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "IND",
-        "points": 0.0,
+        "points": 13.0,
         "projected_points": 16.01,
         "injury_status": "ACTIVE"
       },
@@ -32964,8 +33009,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "MIN",
-        "points": 0.0,
-        "projected_points": 16.06,
+        "points": 8.9,
+        "projected_points": 16.07,
         "injury_status": "ACTIVE"
       },
       {
@@ -32976,8 +33021,8 @@
         "position": "WR",
         "slot_position": "RB/WR/TE",
         "pro_team": "NYG",
-        "points": 0.0,
-        "projected_points": 12.13,
+        "points": 5.1,
+        "projected_points": 12.15,
         "injury_status": "ACTIVE"
       },
       {
@@ -32990,7 +33035,7 @@
         "pro_team": "TB",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "OUT"
       },
       {
         "side": "home",
@@ -33000,8 +33045,8 @@
         "position": "WR",
         "slot_position": "RB/WR/TE",
         "pro_team": "DET",
-        "points": 0.0,
-        "projected_points": 11.15,
+        "points": 13.0,
+        "projected_points": 12.26,
         "injury_status": "ACTIVE"
       },
       {
@@ -33012,9 +33057,9 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "PHI",
-        "points": 0.0,
-        "projected_points": 12.2,
-        "injury_status": "QUESTIONABLE"
+        "points": 5.9,
+        "projected_points": 12.46,
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -33024,8 +33069,8 @@
         "position": "QB",
         "slot_position": "QB",
         "pro_team": "DAL",
-        "points": 0.0,
-        "projected_points": 18.64,
+        "points": 21.88,
+        "projected_points": 18.67,
         "injury_status": "ACTIVE"
       },
       {
@@ -33036,7 +33081,7 @@
         "position": "TE",
         "slot_position": "TE",
         "pro_team": "NYG",
-        "points": 0.0,
+        "points": 19.1,
         "projected_points": 11.16,
         "injury_status": "ACTIVE"
       },
@@ -33048,8 +33093,8 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "HOU",
-        "points": 0.0,
-        "projected_points": 9.08,
+        "points": 8.9,
+        "projected_points": 11.06,
         "injury_status": "ACTIVE"
       },
       {
@@ -33060,8 +33105,8 @@
         "position": "QB",
         "slot_position": "BE",
         "pro_team": "LAR",
-        "points": 0.0,
-        "projected_points": 11.41,
+        "points": 5.64,
+        "projected_points": 11.39,
         "injury_status": "ACTIVE"
       },
       {
@@ -33072,8 +33117,8 @@
         "position": "K",
         "slot_position": "BE",
         "pro_team": "HOU",
-        "points": 0.0,
-        "projected_points": 10.19,
+        "points": 4.0,
+        "projected_points": 9.41,
         "injury_status": "ACTIVE"
       },
       {
@@ -33084,21 +33129,9 @@
         "position": "K",
         "slot_position": "K",
         "pro_team": "JAX",
-        "points": 0.0,
+        "points": 18.0,
         "projected_points": 11.39,
         "injury_status": "ACTIVE"
-      },
-      {
-        "side": "home",
-        "team_id": 9,
-        "player_id": -16003,
-        "player_name": "Bears D/ST",
-        "position": "D/ST",
-        "slot_position": "D/ST",
-        "pro_team": "CHI",
-        "points": 0.0,
-        "projected_points": 4.8,
-        "injury_status": "NORMAL"
       },
       {
         "side": "home",
@@ -33108,7 +33141,7 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "NYG",
-        "points": 0.0,
+        "points": 5.8,
         "projected_points": 6.61,
         "injury_status": "ACTIVE"
       },
@@ -33120,9 +33153,9 @@
         "position": "TE",
         "slot_position": "BE",
         "pro_team": "BUF",
-        "points": 0.0,
+        "points": 14.6,
         "projected_points": 6.23,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -33132,9 +33165,21 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "TB",
-        "points": 0.0,
+        "points": 0.5,
         "projected_points": 6.87,
         "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": -16018,
+        "player_name": "Saints D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "NO",
+        "points": 13.0,
+        "projected_points": 7.74,
+        "injury_status": "NORMAL"
       },
       {
         "side": "away",
@@ -33144,8 +33189,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "CIN",
-        "points": 0.0,
-        "projected_points": 16.48,
+        "points": 11.5,
+        "projected_points": 16.54,
         "injury_status": "ACTIVE"
       },
       {
@@ -33156,8 +33201,8 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "LV",
-        "points": 0.0,
-        "projected_points": 16.73,
+        "points": 22.7,
+        "projected_points": 16.71,
         "injury_status": "ACTIVE"
       },
       {
@@ -33168,8 +33213,8 @@
         "position": "TE",
         "slot_position": "TE",
         "pro_team": "LV",
-        "points": 0.0,
-        "projected_points": 13.9,
+        "points": 14.5,
+        "projected_points": 14.4,
         "injury_status": "ACTIVE"
       },
       {
@@ -33178,11 +33223,11 @@
         "player_id": 3915416,
         "player_name": "DJ Moore",
         "position": "WR",
-        "slot_position": "RB/WR/TE",
+        "slot_position": "BE",
         "pro_team": "BUF",
-        "points": 0.0,
+        "points": 12.5,
         "projected_points": 10.72,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -33192,20 +33237,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "CAR",
-        "points": 0.0,
-        "projected_points": 11.29,
-        "injury_status": "ACTIVE"
-      },
-      {
-        "side": "away",
-        "team_id": 7,
-        "player_id": 2976212,
-        "player_name": "Stefon Diggs",
-        "position": "WR",
-        "slot_position": "BE",
-        "pro_team": "WSH",
-        "points": 0.0,
-        "projected_points": 8.06,
+        "points": 16.7,
+        "projected_points": 11.36,
         "injury_status": "ACTIVE"
       },
       {
@@ -33216,20 +33249,8 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "DAL",
-        "points": 0.0,
-        "projected_points": 14.89,
-        "injury_status": "ACTIVE"
-      },
-      {
-        "side": "away",
-        "team_id": 7,
-        "player_id": 3046779,
-        "player_name": "Jared Goff",
-        "position": "QB",
-        "slot_position": "BE",
-        "pro_team": "DET",
-        "points": 0.0,
-        "projected_points": 18.06,
+        "points": 5.4,
+        "projected_points": 14.98,
         "injury_status": "ACTIVE"
       },
       {
@@ -33238,11 +33259,11 @@
         "player_id": 4711533,
         "player_name": "Ollie Gordon II",
         "position": "RB",
-        "slot_position": "IR",
+        "slot_position": "BE",
         "pro_team": "MIA",
-        "points": 0.0,
+        "points": 14.3,
         "projected_points": 12.42,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -33250,9 +33271,9 @@
         "player_id": 4239996,
         "player_name": "Travis Etienne Jr.",
         "position": "RB",
-        "slot_position": "BE",
+        "slot_position": "RB/WR/TE",
         "pro_team": "NO",
-        "points": 0.0,
+        "points": 6.2,
         "projected_points": 13.81,
         "injury_status": "ACTIVE"
       },
@@ -33264,8 +33285,8 @@
         "position": "QB",
         "slot_position": "QB",
         "pro_team": "GB",
-        "points": 0.0,
-        "projected_points": 18.71,
+        "points": 17.2,
+        "projected_points": 18.67,
         "injury_status": "ACTIVE"
       },
       {
@@ -33276,33 +33297,9 @@
         "position": "K",
         "slot_position": "K",
         "pro_team": "NYJ",
-        "points": 0.0,
+        "points": 10.0,
         "projected_points": 12.66,
         "injury_status": "ACTIVE"
-      },
-      {
-        "side": "away",
-        "team_id": 7,
-        "player_id": 4601080,
-        "player_name": "Raheim Sanders",
-        "position": "RB",
-        "slot_position": "BE",
-        "pro_team": "CLE",
-        "points": 0.0,
-        "projected_points": 0.45,
-        "injury_status": "ACTIVE"
-      },
-      {
-        "side": "away",
-        "team_id": 7,
-        "player_id": -16009,
-        "player_name": "Packers D/ST",
-        "position": "D/ST",
-        "slot_position": "BE",
-        "pro_team": "GB",
-        "points": 0.0,
-        "projected_points": 3.63,
-        "injury_status": "NORMAL"
       },
       {
         "side": "away",
@@ -33312,8 +33309,8 @@
         "position": "WR",
         "slot_position": "RB/WR/TE",
         "pro_team": "ARI",
-        "points": 0.0,
-        "projected_points": 8.19,
+        "points": 7.0,
+        "projected_points": 8.18,
         "injury_status": "ACTIVE"
       },
       {
@@ -33324,20 +33321,56 @@
         "position": "D/ST",
         "slot_position": "D/ST",
         "pro_team": "DET",
-        "points": 0.0,
-        "projected_points": 7.12,
+        "points": 7.0,
+        "projected_points": 7.05,
         "injury_status": "NORMAL"
       },
       {
         "side": "away",
         "team_id": 7,
-        "player_id": 4372780,
-        "player_name": "Tommy Tremble",
-        "position": "TE",
+        "player_id": 4837248,
+        "player_name": "Fernando Mendoza",
+        "position": "QB",
         "slot_position": "BE",
-        "pro_team": "CAR",
-        "points": 0.0,
-        "projected_points": 5.35,
+        "pro_team": "LV",
+        "points": 11.24,
+        "projected_points": 21.69,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4686468,
+        "player_name": "Seth McGowan",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "IND",
+        "points": 3.6,
+        "projected_points": 4.34,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": -16007,
+        "player_name": "Broncos D/ST",
+        "position": "D/ST",
+        "slot_position": "BE",
+        "pro_team": "DEN",
+        "points": 7.0,
+        "projected_points": 4.04,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4880281,
+        "player_name": "Jordyn Tyson",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "NO",
+        "points": 11.6,
+        "projected_points": 6.61,
         "injury_status": "ACTIVE"
       },
       {
@@ -33346,10 +33379,10 @@
         "player_id": 4430807,
         "player_name": "Bijan Robinson",
         "position": "RB",
-        "slot_position": "RB",
+        "slot_position": "BE",
         "pro_team": "ATL",
         "points": 0.0,
-        "projected_points": 17.01,
+        "projected_points": 0.0,
         "injury_status": "QUESTIONABLE"
       },
       {
@@ -33358,10 +33391,10 @@
         "player_id": 4426502,
         "player_name": "Drake London",
         "position": "WR",
-        "slot_position": "WR",
+        "slot_position": "IR",
         "pro_team": "ATL",
         "points": 0.0,
-        "projected_points": 12.07,
+        "projected_points": 0.0,
         "injury_status": "QUESTIONABLE"
       },
       {
@@ -33372,8 +33405,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "HOU",
-        "points": 0.0,
-        "projected_points": 10.69,
+        "points": 2.8,
+        "projected_points": 10.61,
         "injury_status": "ACTIVE"
       },
       {
@@ -33382,10 +33415,10 @@
         "player_id": 4569987,
         "player_name": "Jaylen Warren",
         "position": "RB",
-        "slot_position": "RB/WR/TE",
+        "slot_position": "RB",
         "pro_team": "PIT",
-        "points": 0.0,
-        "projected_points": 12.88,
+        "points": 3.6,
+        "projected_points": 12.91,
         "injury_status": "ACTIVE"
       },
       {
@@ -33396,9 +33429,9 @@
         "position": "RB",
         "slot_position": "RB/WR/TE",
         "pro_team": "GB",
-        "points": 0.0,
-        "projected_points": 14.47,
-        "injury_status": "QUESTIONABLE"
+        "points": 4.6,
+        "projected_points": 14.46,
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -33408,20 +33441,8 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "CAR",
-        "points": 0.0,
-        "projected_points": 17.39,
-        "injury_status": "ACTIVE"
-      },
-      {
-        "side": "home",
-        "team_id": 5,
-        "player_id": 4880281,
-        "player_name": "Jordyn Tyson",
-        "position": "WR",
-        "slot_position": "BE",
-        "pro_team": "NO",
-        "points": 0.0,
-        "projected_points": 6.61,
+        "points": 16.7,
+        "projected_points": 17.43,
         "injury_status": "ACTIVE"
       },
       {
@@ -33432,8 +33453,8 @@
         "position": "WR",
         "slot_position": "BE",
         "pro_team": "CHI",
-        "points": 0.0,
-        "projected_points": 11.0,
+        "points": 3.7,
+        "projected_points": 10.89,
         "injury_status": "ACTIVE"
       },
       {
@@ -33444,8 +33465,8 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "SF",
-        "points": 0.0,
-        "projected_points": 4.78,
+        "points": 1.0,
+        "projected_points": 5.37,
         "injury_status": "ACTIVE"
       },
       {
@@ -33454,23 +33475,11 @@
         "player_id": 3126486,
         "player_name": "Deebo Samuel Sr.",
         "position": "WR",
-        "slot_position": "IR",
+        "slot_position": "BE",
         "pro_team": "SF",
         "points": 0.0,
-        "projected_points": 10.53,
+        "projected_points": 0.0,
         "injury_status": "QUESTIONABLE"
-      },
-      {
-        "side": "home",
-        "team_id": 5,
-        "player_id": -16023,
-        "player_name": "Steelers D/ST",
-        "position": "D/ST",
-        "slot_position": "D/ST",
-        "pro_team": "PIT",
-        "points": 0.0,
-        "projected_points": 6.36,
-        "injury_status": "NORMAL"
       },
       {
         "side": "home",
@@ -33480,8 +33489,8 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "CAR",
-        "points": 0.0,
-        "projected_points": 4.11,
+        "points": 2.5,
+        "projected_points": 4.25,
         "injury_status": "ACTIVE"
       },
       {
@@ -33492,8 +33501,8 @@
         "position": "QB",
         "slot_position": "BE",
         "pro_team": "TEN",
-        "points": 0.0,
-        "projected_points": 21.31,
+        "points": 9.5,
+        "projected_points": 21.28,
         "injury_status": "ACTIVE"
       },
       {
@@ -33504,8 +33513,8 @@
         "position": "QB",
         "slot_position": "QB",
         "pro_team": "BUF",
-        "points": 0.0,
-        "projected_points": 21.77,
+        "points": 26.14,
+        "projected_points": 21.78,
         "injury_status": "ACTIVE"
       },
       {
@@ -33514,10 +33523,10 @@
         "player_id": 4887558,
         "player_name": "Emanuel Wilson",
         "position": "RB",
-        "slot_position": "BE",
+        "slot_position": "RB/WR/TE",
         "pro_team": "SEA",
-        "points": 0.0,
-        "projected_points": 6.61,
+        "points": 12.9,
+        "projected_points": 12.55,
         "injury_status": "ACTIVE"
       },
       {
@@ -33528,21 +33537,45 @@
         "position": "K",
         "slot_position": "K",
         "pro_team": "IND",
-        "points": 0.0,
+        "points": 5.0,
         "projected_points": 9.92,
         "injury_status": "ACTIVE"
       },
       {
         "side": "home",
         "team_id": 5,
-        "player_id": 4361411,
-        "player_name": "Pat Freiermuth",
+        "player_id": 4686728,
+        "player_name": "Gunnar Helm",
         "position": "TE",
         "slot_position": "TE",
-        "pro_team": "PIT",
-        "points": 0.0,
-        "projected_points": 5.98,
+        "pro_team": "TEN",
+        "points": 1.2,
+        "projected_points": 8.02,
         "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4883647,
+        "player_name": "Elic Ayomanor",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "TEN",
+        "points": 5.7,
+        "projected_points": 10.08,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": -16024,
+        "player_name": "Chargers D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "LAC",
+        "points": 8.0,
+        "projected_points": 6.77,
+        "injury_status": "NORMAL"
       },
       {
         "side": "away",
@@ -33552,7 +33585,7 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "KC",
-        "points": 0.0,
+        "points": 15.6,
         "projected_points": 17.86,
         "injury_status": "ACTIVE"
       },
@@ -33562,11 +33595,11 @@
         "player_id": 4870808,
         "player_name": "Jeremiyah Love",
         "position": "RB",
-        "slot_position": "IR",
+        "slot_position": "BE",
         "pro_team": "ARI",
-        "points": 0.0,
-        "projected_points": 8.8,
-        "injury_status": "INJURY_RESERVE"
+        "points": 12.3,
+        "projected_points": 7.62,
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -33574,10 +33607,10 @@
         "player_id": 16737,
         "player_name": "Mike Evans",
         "position": "WR",
-        "slot_position": "BE",
+        "slot_position": "IR",
         "pro_team": "SF",
         "points": 0.0,
-        "projected_points": 10.35,
+        "projected_points": 0.0,
         "injury_status": "QUESTIONABLE"
       },
       {
@@ -33588,8 +33621,8 @@
         "position": "TE",
         "slot_position": "TE",
         "pro_team": "DET",
-        "points": 0.0,
-        "projected_points": 8.03,
+        "points": 4.0,
+        "projected_points": 8.01,
         "injury_status": "ACTIVE"
       },
       {
@@ -33600,7 +33633,7 @@
         "position": "RB",
         "slot_position": "RB/WR/TE",
         "pro_team": "JAX",
-        "points": 0.0,
+        "points": 11.5,
         "projected_points": 17.08,
         "injury_status": "ACTIVE"
       },
@@ -33612,8 +33645,8 @@
         "position": "WR",
         "slot_position": "BE",
         "pro_team": "CLE",
-        "points": 0.0,
-        "projected_points": 9.75,
+        "points": 16.4,
+        "projected_points": 9.76,
         "injury_status": "ACTIVE"
       },
       {
@@ -33624,7 +33657,7 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "NYJ",
-        "points": 0.0,
+        "points": 19.5,
         "projected_points": 10.69,
         "injury_status": "ACTIVE"
       },
@@ -33636,9 +33669,9 @@
         "position": "TE",
         "slot_position": "BE",
         "pro_team": "CHI",
-        "points": 0.0,
-        "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "points": 3.7,
+        "projected_points": 8.01,
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -33648,7 +33681,7 @@
         "position": "K",
         "slot_position": "K",
         "pro_team": "CIN",
-        "points": 0.0,
+        "points": 13.0,
         "projected_points": 8.22,
         "injury_status": "ACTIVE"
       },
@@ -33660,7 +33693,7 @@
         "position": "WR",
         "slot_position": "BE",
         "pro_team": "MIA",
-        "points": 0.0,
+        "points": 22.0,
         "projected_points": 8.76,
         "injury_status": "ACTIVE"
       },
@@ -33672,7 +33705,7 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "NO",
-        "points": 0.0,
+        "points": 15.4,
         "projected_points": 12.94,
         "injury_status": "ACTIVE"
       },
@@ -33684,9 +33717,9 @@
         "position": "RB",
         "slot_position": "RB/WR/TE",
         "pro_team": "DET",
-        "points": 0.0,
+        "points": 22.4,
         "projected_points": 24.34,
-        "injury_status": "ACTIVE"
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -33696,8 +33729,8 @@
         "position": "D/ST",
         "slot_position": "D/ST",
         "pro_team": "TB",
-        "points": 0.0,
-        "projected_points": 6.92,
+        "points": 12.0,
+        "projected_points": 7.28,
         "injury_status": "NORMAL"
       },
       {
@@ -33708,20 +33741,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "DEN",
-        "points": 0.0,
-        "projected_points": 10.35,
-        "injury_status": "ACTIVE"
-      },
-      {
-        "side": "away",
-        "team_id": 6,
-        "player_id": 5081397,
-        "player_name": "Dylan Sampson",
-        "position": "RB",
-        "slot_position": "BE",
-        "pro_team": "CLE",
-        "points": 0.0,
-        "projected_points": 7.01,
+        "points": 22.1,
+        "projected_points": 10.34,
         "injury_status": "ACTIVE"
       },
       {
@@ -33732,20 +33753,32 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "TB",
-        "points": 0.0,
-        "projected_points": 17.25,
+        "points": 20.4,
+        "projected_points": 17.24,
         "injury_status": "ACTIVE"
       },
       {
         "side": "away",
         "team_id": 6,
-        "player_id": 4685720,
-        "player_name": "Bryce Young",
+        "player_id": 4241474,
+        "player_name": "Brian Robinson Jr.",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "ATL",
+        "points": 4.2,
+        "projected_points": 13.09,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 3046779,
+        "player_name": "Jared Goff",
         "position": "QB",
         "slot_position": "QB",
-        "pro_team": "CAR",
-        "points": 0.0,
-        "projected_points": 15.72,
+        "pro_team": "DET",
+        "points": 13.0,
+        "projected_points": 18.09,
         "injury_status": "ACTIVE"
       },
       {
@@ -33756,9 +33789,9 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "DET",
-        "points": 0.0,
-        "projected_points": 15.12,
-        "injury_status": "QUESTIONABLE"
+        "points": 12.9,
+        "projected_points": 12.42,
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -33768,7 +33801,7 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "BAL",
-        "points": 0.0,
+        "points": 0.4,
         "projected_points": 14.21,
         "injury_status": "ACTIVE"
       },
@@ -33780,7 +33813,7 @@
         "position": "WR",
         "slot_position": "RB/WR/TE",
         "pro_team": "NYJ",
-        "points": 0.0,
+        "points": 22.1,
         "projected_points": 10.47,
         "injury_status": "ACTIVE"
       },
@@ -33792,7 +33825,7 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "BAL",
-        "points": 0.0,
+        "points": 8.4,
         "projected_points": 11.32,
         "injury_status": "ACTIVE"
       },
@@ -33804,7 +33837,7 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "NYJ",
-        "points": 0.0,
+        "points": 7.0,
         "projected_points": 11.9,
         "injury_status": "ACTIVE"
       },
@@ -33816,8 +33849,8 @@
         "position": "WR",
         "slot_position": "RB/WR/TE",
         "pro_team": "JAX",
-        "points": 0.0,
-        "projected_points": 14.25,
+        "points": 0.9,
+        "projected_points": 14.27,
         "injury_status": "ACTIVE"
       },
       {
@@ -33828,7 +33861,7 @@
         "position": "TE",
         "slot_position": "TE",
         "pro_team": "KC",
-        "points": 0.0,
+        "points": 9.0,
         "projected_points": 9.58,
         "injury_status": "ACTIVE"
       },
@@ -33840,8 +33873,8 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "NYG",
-        "points": 0.0,
-        "projected_points": 9.31,
+        "points": 3.3,
+        "projected_points": 9.47,
         "injury_status": "ACTIVE"
       },
       {
@@ -33852,8 +33885,8 @@
         "position": "QB",
         "slot_position": "QB",
         "pro_team": "SF",
-        "points": 0.0,
-        "projected_points": 19.81,
+        "points": 4.64,
+        "projected_points": 19.83,
         "injury_status": "ACTIVE"
       },
       {
@@ -33864,8 +33897,8 @@
         "position": "D/ST",
         "slot_position": "BE",
         "pro_team": "MIN",
-        "points": 0.0,
-        "projected_points": 7.13,
+        "points": 7.0,
+        "projected_points": 7.08,
         "injury_status": "NORMAL"
       },
       {
@@ -33876,7 +33909,7 @@
         "position": "K",
         "slot_position": "K",
         "pro_team": "MIN",
-        "points": 0.0,
+        "points": 6.0,
         "projected_points": 9.31,
         "injury_status": "ACTIVE"
       },
@@ -33888,9 +33921,9 @@
         "position": "QB",
         "slot_position": "IR",
         "pro_team": "JAX",
-        "points": 0.0,
+        "points": 14.64,
         "projected_points": 20.21,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -33900,8 +33933,8 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "ARI",
-        "points": 0.0,
-        "projected_points": 7.7,
+        "points": 14.5,
+        "projected_points": 8.24,
         "injury_status": "ACTIVE"
       },
       {
@@ -33912,7 +33945,7 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "DEN",
-        "points": 0.0,
+        "points": 10.7,
         "projected_points": 10.18,
         "injury_status": "ACTIVE"
       },
@@ -33924,8 +33957,8 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "JAX",
-        "points": 0.0,
-        "projected_points": 6.58,
+        "points": 9.4,
+        "projected_points": 7.22,
         "injury_status": "ACTIVE"
       },
       {
@@ -33936,9 +33969,21 @@
         "position": "D/ST",
         "slot_position": "D/ST",
         "pro_team": "KC",
-        "points": 0.0,
-        "projected_points": 3.48,
+        "points": 14.0,
+        "projected_points": 3.57,
         "injury_status": "NORMAL"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4371733,
+        "player_name": "Kenny Gainwell",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "TB",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "away",
@@ -33948,8 +33993,8 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "SF",
-        "points": 0.0,
-        "projected_points": 16.94,
+        "points": 7.2,
+        "projected_points": 17.24,
         "injury_status": "ACTIVE"
       },
       {
@@ -33960,7 +34005,7 @@
         "position": "RB",
         "slot_position": "RB/WR/TE",
         "pro_team": "LAC",
-        "points": 0.0,
+        "points": 9.8,
         "projected_points": 13.24,
         "injury_status": "ACTIVE"
       },
@@ -33972,7 +34017,7 @@
         "position": "TE",
         "slot_position": "TE",
         "pro_team": "ARI",
-        "points": 0.0,
+        "points": 3.2,
         "projected_points": 11.75,
         "injury_status": "ACTIVE"
       },
@@ -33984,8 +34029,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "CIN",
-        "points": 0.0,
-        "projected_points": 11.02,
+        "points": 6.8,
+        "projected_points": 11.06,
         "injury_status": "ACTIVE"
       },
       {
@@ -33996,7 +34041,7 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "TEN",
-        "points": 0.0,
+        "points": 18.0,
         "projected_points": 20.37,
         "injury_status": "ACTIVE"
       },
@@ -34008,7 +34053,7 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "TB",
-        "points": 0.0,
+        "points": 18.9,
         "projected_points": 8.1,
         "injury_status": "ACTIVE"
       },
@@ -34020,7 +34065,7 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "KC",
-        "points": 0.0,
+        "points": 4.3,
         "projected_points": 4.24,
         "injury_status": "ACTIVE"
       },
@@ -34032,8 +34077,8 @@
         "position": "WR",
         "slot_position": "IR",
         "pro_team": "WSH",
-        "points": 0.0,
-        "projected_points": 6.75,
+        "points": 18.8,
+        "projected_points": 7.17,
         "injury_status": "ACTIVE"
       },
       {
@@ -34044,7 +34089,7 @@
         "position": "QB",
         "slot_position": "BE",
         "pro_team": "MIN",
-        "points": 0.0,
+        "points": 14.34,
         "projected_points": 15.43,
         "injury_status": "ACTIVE"
       },
@@ -34054,10 +34099,10 @@
         "player_id": 4575131,
         "player_name": "Jacory Croskey-Merritt",
         "position": "RB",
-        "slot_position": "RB/WR/TE",
+        "slot_position": "BE",
         "pro_team": "WSH",
-        "points": 0.0,
-        "projected_points": 9.15,
+        "points": 20.7,
+        "projected_points": 9.16,
         "injury_status": "ACTIVE"
       },
       {
@@ -34068,8 +34113,8 @@
         "position": "D/ST",
         "slot_position": "D/ST",
         "pro_team": "SEA",
-        "points": 0.0,
-        "projected_points": 7.03,
+        "points": 9.0,
+        "projected_points": 7.06,
         "injury_status": "NORMAL"
       },
       {
@@ -34080,7 +34125,7 @@
         "position": "K",
         "slot_position": "K",
         "pro_team": "SEA",
-        "points": 0.0,
+        "points": 10.0,
         "projected_points": 9.17,
         "injury_status": "ACTIVE"
       },
@@ -34090,10 +34135,10 @@
         "player_id": 4429013,
         "player_name": "Tank Bigsby",
         "position": "RB",
-        "slot_position": "BE",
+        "slot_position": "RB/WR/TE",
         "pro_team": "PHI",
-        "points": 0.0,
-        "projected_points": 1.81,
+        "points": 12.7,
+        "projected_points": 10.86,
         "injury_status": "ACTIVE"
       },
       {
@@ -34104,8 +34149,8 @@
         "position": "WR",
         "slot_position": "BE",
         "pro_team": "SF",
-        "points": 0.0,
-        "projected_points": 4.95,
+        "points": 11.4,
+        "projected_points": 9.38,
         "injury_status": "ACTIVE"
       },
       {
@@ -34128,7 +34173,7 @@
         "position": "QB",
         "slot_position": "QB",
         "pro_team": "IND",
-        "points": 0.0,
+        "points": 20.42,
         "projected_points": 18.37,
         "injury_status": "ACTIVE"
       },
@@ -34140,7 +34185,7 @@
         "position": "WR",
         "slot_position": "BE",
         "pro_team": "TB",
-        "points": 0.0,
+        "points": 7.6,
         "projected_points": 8.72,
         "injury_status": "ACTIVE"
       },
@@ -34164,8 +34209,8 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "LAR",
-        "points": 0.0,
-        "projected_points": 7.73,
+        "points": 7.6,
+        "projected_points": 7.93,
         "injury_status": "ACTIVE"
       },
       {
@@ -34176,8 +34221,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "CHI",
-        "points": 0.0,
-        "projected_points": 11.23,
+        "points": 8.6,
+        "projected_points": 10.51,
         "injury_status": "ACTIVE"
       },
       {
@@ -34188,9 +34233,9 @@
         "position": "QB",
         "slot_position": "QB",
         "pro_team": "CIN",
-        "points": 0.0,
-        "projected_points": 19.83,
-        "injury_status": "QUESTIONABLE"
+        "points": 21.48,
+        "projected_points": 19.88,
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -34200,7 +34245,7 @@
         "position": "RB",
         "slot_position": "RB/WR/TE",
         "pro_team": "MIN",
-        "points": 0.0,
+        "points": 11.0,
         "projected_points": 9.34,
         "injury_status": "ACTIVE"
       },
@@ -34212,7 +34257,7 @@
         "position": "TE",
         "slot_position": "RB/WR/TE",
         "pro_team": "IND",
-        "points": 0.0,
+        "points": 17.8,
         "projected_points": 7.99,
         "injury_status": "ACTIVE"
       },
@@ -34224,8 +34269,8 @@
         "position": "TE",
         "slot_position": "TE",
         "pro_team": "MIN",
-        "points": 0.0,
-        "projected_points": 8.98,
+        "points": 6.4,
+        "projected_points": 8.99,
         "injury_status": "ACTIVE"
       },
       {
@@ -34236,7 +34281,7 @@
         "position": "K",
         "slot_position": "K",
         "pro_team": "DET",
-        "points": 0.0,
+        "points": 4.0,
         "projected_points": 9.71,
         "injury_status": "ACTIVE"
       },
@@ -34248,8 +34293,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "CLE",
-        "points": 0.0,
-        "projected_points": 8.8,
+        "points": 4.0,
+        "projected_points": 8.81,
         "injury_status": "ACTIVE"
       },
       {
@@ -34260,9 +34305,9 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "CIN",
-        "points": 0.0,
-        "projected_points": 13.48,
-        "injury_status": "ACTIVE"
+        "points": 30.1,
+        "projected_points": 14.3,
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "home",
@@ -34273,7 +34318,7 @@
         "slot_position": "BE",
         "pro_team": "None",
         "points": 0.0,
-        "projected_points": 3.0,
+        "projected_points": 0.0,
         "injury_status": "ACTIVE"
       },
       {
@@ -34284,8 +34329,8 @@
         "position": "WR",
         "slot_position": "BE",
         "pro_team": "CAR",
-        "points": 0.0,
-        "projected_points": 9.24,
+        "points": 12.3,
+        "projected_points": 9.12,
         "injury_status": "ACTIVE"
       },
       {
@@ -34296,8 +34341,8 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "LAR",
-        "points": 0.0,
-        "projected_points": 15.0,
+        "points": 14.0,
+        "projected_points": 15.38,
         "injury_status": "ACTIVE"
       },
       {
@@ -34308,7 +34353,7 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "DEN",
-        "points": 0.0,
+        "points": 6.7,
         "projected_points": 13.87,
         "injury_status": "ACTIVE"
       },
@@ -34320,8 +34365,8 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "BAL",
-        "points": 0.0,
-        "projected_points": 8.55,
+        "points": 16.8,
+        "projected_points": 8.56,
         "injury_status": "ACTIVE"
       },
       {
@@ -34332,8 +34377,8 @@
         "position": "D/ST",
         "slot_position": "D/ST",
         "pro_team": "LV",
-        "points": 0.0,
-        "projected_points": 3.03,
+        "points": 13.0,
+        "projected_points": 2.99,
         "injury_status": "NORMAL"
       },
       {
@@ -34356,8 +34401,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "SEA",
-        "points": 0.0,
-        "projected_points": 16.7,
+        "points": 22.7,
+        "projected_points": 16.62,
         "injury_status": "ACTIVE"
       },
       {
@@ -34368,8 +34413,8 @@
         "position": "WR",
         "slot_position": "RB/WR/TE",
         "pro_team": "KC",
-        "points": 0.0,
-        "projected_points": 6.88,
+        "points": 15.6,
+        "projected_points": 6.87,
         "injury_status": "ACTIVE"
       },
       {
@@ -34381,7 +34426,7 @@
         "slot_position": "IR",
         "pro_team": "LAR",
         "points": 0.0,
-        "projected_points": 9.8,
+        "projected_points": 0.0,
         "injury_status": "INJURY_RESERVE"
       },
       {
@@ -34392,8 +34437,8 @@
         "position": "QB",
         "slot_position": "QB",
         "pro_team": "WSH",
-        "points": 0.0,
-        "projected_points": 14.29,
+        "points": 13.42,
+        "projected_points": 14.3,
         "injury_status": "ACTIVE"
       },
       {
@@ -34404,8 +34449,8 @@
         "position": "TE",
         "slot_position": "TE",
         "pro_team": "SF",
-        "points": 0.0,
-        "projected_points": 10.16,
+        "points": 3.7,
+        "projected_points": 10.82,
         "injury_status": "ACTIVE"
       },
       {
@@ -34428,8 +34473,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "GB",
-        "points": 0.0,
-        "projected_points": 13.98,
+        "points": 14.5,
+        "projected_points": 13.97,
         "injury_status": "ACTIVE"
       },
       {
@@ -34440,7 +34485,7 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "MIN",
-        "points": 0.0,
+        "points": 7.5,
         "projected_points": 7.55,
         "injury_status": "ACTIVE"
       },
@@ -34452,9 +34497,9 @@
         "position": "RB",
         "slot_position": "RB/WR/TE",
         "pro_team": "CHI",
-        "points": 0.0,
-        "projected_points": 11.0,
-        "injury_status": "ACTIVE"
+        "points": 7.3,
+        "projected_points": 10.64,
+        "injury_status": "DOUBTFUL"
       },
       {
         "side": "away",
@@ -34464,7 +34509,7 @@
         "position": "WR",
         "slot_position": "BE",
         "pro_team": "NO",
-        "points": 0.0,
+        "points": 2.6,
         "projected_points": 6.04,
         "injury_status": "ACTIVE"
       },
@@ -34476,7 +34521,7 @@
         "position": "K",
         "slot_position": "K",
         "pro_team": "BUF",
-        "points": 0.0,
+        "points": 6.0,
         "projected_points": 9.0,
         "injury_status": "ACTIVE"
       },
@@ -34489,7 +34534,7 @@
         "slot_position": "BE",
         "pro_team": "DAL",
         "points": 0.0,
-        "projected_points": 5.72,
+        "projected_points": 6.23,
         "injury_status": "ACTIVE"
       },
       {
@@ -34500,8 +34545,8 @@
         "position": "D/ST",
         "slot_position": "BE",
         "pro_team": "BUF",
-        "points": 0.0,
-        "projected_points": 4.24,
+        "points": 1.0,
+        "projected_points": 4.27,
         "injury_status": "NORMAL"
       },
       {
@@ -34512,8 +34557,8 @@
         "position": "D/ST",
         "slot_position": "BE",
         "pro_team": "SF",
-        "points": 0.0,
-        "projected_points": 5.18,
+        "points": 5.0,
+        "projected_points": 5.17,
         "injury_status": "NORMAL"
       },
       {
@@ -34524,9 +34569,9 @@
         "position": "WR",
         "slot_position": "BE",
         "pro_team": "JAX",
-        "points": 0.0,
-        "projected_points": 4.44,
-        "injury_status": "ACTIVE"
+        "points": 3.0,
+        "projected_points": 4.45,
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -34536,8 +34581,8 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "WSH",
-        "points": 0.0,
-        "projected_points": 5.34,
+        "points": 3.0,
+        "projected_points": 5.36,
         "injury_status": "ACTIVE"
       },
       {
@@ -34548,7 +34593,7 @@
         "position": "D/ST",
         "slot_position": "D/ST",
         "pro_team": "NYJ",
-        "points": 0.0,
+        "points": 15.0,
         "projected_points": 6.9,
         "injury_status": "NORMAL"
       },
@@ -34558,11 +34603,11 @@
         "player_id": 4362238,
         "player_name": "Chase Brown",
         "position": "RB",
-        "slot_position": "RB",
+        "slot_position": "BE",
         "pro_team": "CIN",
         "points": 0.0,
         "projected_points": 0.0,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -34573,8 +34618,8 @@
         "slot_position": "BE",
         "pro_team": "PHI",
         "points": 0.0,
-        "projected_points": 11.62,
-        "injury_status": "QUESTIONABLE"
+        "projected_points": 0.0,
+        "injury_status": "INJURY_RESERVE"
       },
       {
         "side": "home",
@@ -34584,8 +34629,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "LAC",
-        "points": 0.0,
-        "projected_points": 11.09,
+        "points": 7.7,
+        "projected_points": 10.92,
         "injury_status": "ACTIVE"
       },
       {
@@ -34596,8 +34641,8 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "CHI",
-        "points": 0.0,
-        "projected_points": 14.43,
+        "points": 21.0,
+        "projected_points": 14.38,
         "injury_status": "ACTIVE"
       },
       {
@@ -34608,8 +34653,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "GB",
-        "points": 0.0,
-        "projected_points": 13.52,
+        "points": 8.06,
+        "projected_points": 13.51,
         "injury_status": "ACTIVE"
       },
       {
@@ -34620,8 +34665,8 @@
         "position": "WR",
         "slot_position": "RB/WR/TE",
         "pro_team": "DAL",
-        "points": 0.0,
-        "projected_points": 11.87,
+        "points": 26.3,
+        "projected_points": 11.93,
         "injury_status": "ACTIVE"
       },
       {
@@ -34630,9 +34675,9 @@
         "player_id": 4431611,
         "player_name": "Caleb Williams",
         "position": "QB",
-        "slot_position": "BE",
+        "slot_position": "QB",
         "pro_team": "CHI",
-        "points": 0.0,
+        "points": 7.4,
         "projected_points": 20.34,
         "injury_status": "ACTIVE"
       },
@@ -34654,11 +34699,11 @@
         "player_id": 4685702,
         "player_name": "Quinshon Judkins",
         "position": "RB",
-        "slot_position": "BE",
+        "slot_position": "RB",
         "pro_team": "CLE",
-        "points": 0.0,
+        "points": 4.5,
         "projected_points": 11.33,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -34668,7 +34713,7 @@
         "position": "WR",
         "slot_position": "BE",
         "pro_team": "KC",
-        "points": 0.0,
+        "points": 5.2,
         "projected_points": 6.75,
         "injury_status": "ACTIVE"
       },
@@ -34678,10 +34723,10 @@
         "player_id": 3139477,
         "player_name": "Patrick Mahomes",
         "position": "QB",
-        "slot_position": "QB",
+        "slot_position": "BE",
         "pro_team": "KC",
-        "points": 0.0,
-        "projected_points": 15.65,
+        "points": 14.84,
+        "projected_points": 15.66,
         "injury_status": "ACTIVE"
       },
       {
@@ -34692,7 +34737,7 @@
         "position": "RB",
         "slot_position": "BE",
         "pro_team": "JAX",
-        "points": 0.0,
+        "points": 0.3,
         "projected_points": 1.67,
         "injury_status": "ACTIVE"
       },
@@ -34704,9 +34749,9 @@
         "position": "K",
         "slot_position": "K",
         "pro_team": "PIT",
-        "points": 0.0,
+        "points": -1.0,
         "projected_points": 9.88,
-        "injury_status": "QUESTIONABLE"
+        "injury_status": "ACTIVE"
       },
       {
         "side": "home",
@@ -34717,7 +34762,7 @@
         "slot_position": "BE",
         "pro_team": "HOU",
         "points": 0.0,
-        "projected_points": 7.22,
+        "projected_points": 0.0,
         "injury_status": "QUESTIONABLE"
       },
       {
@@ -34728,8 +34773,8 @@
         "position": "WR",
         "slot_position": "RB/WR/TE",
         "pro_team": "LAR",
-        "points": 0.0,
-        "projected_points": 4.99,
+        "points": 10.3,
+        "projected_points": 7.16,
         "injury_status": "ACTIVE"
       },
       {
@@ -34740,8 +34785,8 @@
         "position": "TE",
         "slot_position": "TE",
         "pro_team": "LAR",
-        "points": 0.0,
-        "projected_points": 3.99,
+        "points": 3.4,
+        "projected_points": 4.49,
         "injury_status": "ACTIVE"
       },
       {
@@ -34752,8 +34797,8 @@
         "position": "D/ST",
         "slot_position": "D/ST",
         "pro_team": "CLE",
-        "points": 0.0,
-        "projected_points": 6.9,
+        "points": 17.0,
+        "projected_points": 6.85,
         "injury_status": "NORMAL"
       },
       {
@@ -34764,7 +34809,7 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "BUF",
-        "points": 0.0,
+        "points": 11.6,
         "projected_points": 15.33,
         "injury_status": "ACTIVE"
       },
@@ -34776,9 +34821,9 @@
         "position": "WR",
         "slot_position": "BE",
         "pro_team": "DAL",
-        "points": 0.0,
-        "projected_points": 16.02,
-        "injury_status": "ACTIVE"
+        "points": 9.2,
+        "projected_points": 16.12,
+        "injury_status": "QUESTIONABLE"
       },
       {
         "side": "away",
@@ -34800,8 +34845,8 @@
         "position": "RB",
         "slot_position": "RB",
         "pro_team": "NE",
-        "points": 0.0,
-        "projected_points": 13.88,
+        "points": 6.4,
+        "projected_points": 15.04,
         "injury_status": "ACTIVE"
       },
       {
@@ -34812,9 +34857,9 @@
         "position": "TE",
         "slot_position": "BE",
         "pro_team": "PHI",
-        "points": 0.0,
-        "projected_points": 5.62,
-        "injury_status": "QUESTIONABLE"
+        "points": 5.4,
+        "projected_points": 5.42,
+        "injury_status": "ACTIVE"
       },
       {
         "side": "away",
@@ -34825,7 +34870,7 @@
         "slot_position": "RB/WR/TE",
         "pro_team": "SEA",
         "points": 0.0,
-        "projected_points": 14.65,
+        "projected_points": 0.0,
         "injury_status": "QUESTIONABLE"
       },
       {
@@ -34836,8 +34881,8 @@
         "position": "D/ST",
         "slot_position": "D/ST",
         "pro_team": "HOU",
-        "points": 0.0,
-        "projected_points": 7.35,
+        "points": 10.0,
+        "projected_points": 7.31,
         "injury_status": "NORMAL"
       },
       {
@@ -34848,7 +34893,7 @@
         "position": "WR",
         "slot_position": "BE",
         "pro_team": "MIN",
-        "points": 0.0,
+        "points": 4.7,
         "projected_points": 9.29,
         "injury_status": "ACTIVE"
       },
@@ -34860,7 +34905,7 @@
         "position": "D/ST",
         "slot_position": "BE",
         "pro_team": "JAX",
-        "points": 0.0,
+        "points": 5.0,
         "projected_points": 5.02,
         "injury_status": "NORMAL"
       },
@@ -34872,8 +34917,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "BUF",
-        "points": 0.0,
-        "projected_points": 9.7,
+        "points": 19.8,
+        "projected_points": 9.71,
         "injury_status": "ACTIVE"
       },
       {
@@ -34896,8 +34941,8 @@
         "position": "WR",
         "slot_position": "WR",
         "pro_team": "JAX",
-        "points": 0.0,
-        "projected_points": 9.44,
+        "points": 13.6,
+        "projected_points": 9.45,
         "injury_status": "ACTIVE"
       },
       {
@@ -34908,8 +34953,8 @@
         "position": "TE",
         "slot_position": "TE",
         "pro_team": "SEA",
-        "points": 0.0,
-        "projected_points": 5.87,
+        "points": 8.8,
+        "projected_points": 5.91,
         "injury_status": "ACTIVE"
       },
       {
@@ -34918,7 +34963,7 @@
         "player_id": 4871023,
         "player_name": "Carnell Tate",
         "position": "WR",
-        "slot_position": "RB/WR/TE",
+        "slot_position": "BE",
         "pro_team": "TEN",
         "points": 0.0,
         "projected_points": 0.0,
@@ -34942,10 +34987,2028 @@
         "player_id": 5083076,
         "player_name": "Harold Fannin Jr.",
         "position": "TE",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "CLE",
+        "points": 8.4,
+        "projected_points": 9.05,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 3052587,
+        "player_name": "Baker Mayfield",
+        "position": "QB",
+        "slot_position": "QB",
+        "pro_team": "TB",
+        "points": 14.08,
+        "projected_points": 16.48,
+        "injury_status": "ACTIVE"
+      }
+    ],
+    "17": [
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4242335,
+        "player_name": "Jonathan Taylor",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "IND",
+        "points": 0.0,
+        "projected_points": 13.34,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4262921,
+        "player_name": "Justin Jefferson",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "MIN",
+        "points": 0.0,
+        "projected_points": 15.0,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4595348,
+        "player_name": "Malik Nabers",
+        "position": "WR",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "NYG",
+        "points": 0.0,
+        "projected_points": 13.29,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4596448,
+        "player_name": "Bucky Irving",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "TB",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "OUT"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4426388,
+        "player_name": "Jameson Williams",
+        "position": "WR",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "DET",
+        "points": 0.0,
+        "projected_points": 10.73,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4241478,
+        "player_name": "DeVonta Smith",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "PHI",
+        "points": 0.0,
+        "projected_points": 11.94,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 2577417,
+        "player_name": "Dak Prescott",
+        "position": "QB",
+        "slot_position": "QB",
+        "pro_team": "DAL",
+        "points": 0.0,
+        "projected_points": 22.07,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4361050,
+        "player_name": "Isaiah Likely",
+        "position": "TE",
+        "slot_position": "TE",
+        "pro_team": "NYG",
+        "points": 0.0,
+        "projected_points": 12.34,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4429059,
+        "player_name": "Woody Marks",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "HOU",
+        "points": 0.0,
+        "projected_points": 8.95,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 12483,
+        "player_name": "Matthew Stafford",
+        "position": "QB",
+        "slot_position": "BE",
+        "pro_team": "LAR",
+        "points": 0.0,
+        "projected_points": 12.66,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 2971573,
+        "player_name": "Ka'imi Fairbairn",
+        "position": "K",
+        "slot_position": "BE",
+        "pro_team": "HOU",
+        "points": 0.0,
+        "projected_points": 10.02,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4686361,
+        "player_name": "Cam Little",
+        "position": "K",
+        "slot_position": "K",
+        "pro_team": "JAX",
+        "points": 0.0,
+        "projected_points": 11.11,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4360516,
+        "player_name": "Tyrone Tracy Jr.",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "NYG",
+        "points": 0.0,
+        "projected_points": 8.1,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4385690,
+        "player_name": "Dalton Kincaid",
+        "position": "TE",
+        "slot_position": "BE",
+        "pro_team": "BUF",
+        "points": 0.0,
+        "projected_points": 7.4,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": 4568024,
+        "player_name": "Josh Williams",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "TB",
+        "points": 0.0,
+        "projected_points": 4.6,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 9,
+        "player_id": -16018,
+        "player_name": "Saints D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "NO",
+        "points": 0.0,
+        "projected_points": 6.77,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4567048,
+        "player_name": "Kenneth Walker III",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "KC",
+        "points": 0.0,
+        "projected_points": 19.65,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4870808,
+        "player_name": "Jeremiyah Love",
+        "position": "RB",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "ARI",
+        "points": 0.0,
+        "projected_points": 12.09,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 16737,
+        "player_name": "Mike Evans",
+        "position": "WR",
+        "slot_position": "IR",
+        "pro_team": "SF",
+        "points": 0.0,
+        "projected_points": 11.15,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4430027,
+        "player_name": "Sam LaPorta",
+        "position": "TE",
+        "slot_position": "BE",
+        "pro_team": "DET",
+        "points": 0.0,
+        "projected_points": 7.79,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4882093,
+        "player_name": "Bhayshul Tuten",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "JAX",
+        "points": 0.0,
+        "projected_points": 11.91,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4832800,
+        "player_name": "Denzel Boston",
+        "position": "WR",
         "slot_position": "BE",
         "pro_team": "CLE",
         "points": 0.0,
-        "projected_points": 9.04,
+        "projected_points": 10.2,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4685247,
+        "player_name": "Braelon Allen",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "NYJ",
+        "points": 0.0,
+        "projected_points": 9.84,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4723086,
+        "player_name": "Colston Loveland",
+        "position": "TE",
+        "slot_position": "TE",
+        "pro_team": "CHI",
+        "points": 0.0,
+        "projected_points": 8.67,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4360234,
+        "player_name": "Evan McPherson",
+        "position": "K",
+        "slot_position": "K",
+        "pro_team": "CIN",
+        "points": 0.0,
+        "projected_points": 9.02,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4869645,
+        "player_name": "Caleb Douglas",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "MIA",
+        "points": 0.0,
+        "projected_points": 10.25,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4361370,
+        "player_name": "Chris Olave",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "NO",
+        "points": 0.0,
+        "projected_points": 12.14,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4429795,
+        "player_name": "Jahmyr Gibbs",
+        "position": "RB",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "DET",
+        "points": 0.0,
+        "projected_points": 22.41,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": -16027,
+        "player_name": "Buccaneers D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "TB",
+        "points": 0.0,
+        "projected_points": 4.91,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4600981,
+        "player_name": "Pat Bryant",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "DEN",
+        "points": 0.0,
+        "projected_points": 11.14,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4430871,
+        "player_name": "Sean Tucker",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "TB",
+        "points": 0.0,
+        "projected_points": 15.84,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 4241474,
+        "player_name": "Brian Robinson Jr.",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "ATL",
+        "points": 0.0,
+        "projected_points": 4.66,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 6,
+        "player_id": 3046779,
+        "player_name": "Jared Goff",
+        "position": "QB",
+        "slot_position": "QB",
+        "pro_team": "DET",
+        "points": 0.0,
+        "projected_points": 16.79,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4430807,
+        "player_name": "Bijan Robinson",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "ATL",
+        "points": 0.0,
+        "projected_points": 16.43,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4426502,
+        "player_name": "Drake London",
+        "position": "WR",
+        "slot_position": "IR",
+        "pro_team": "ATL",
+        "points": 0.0,
+        "projected_points": 12.16,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4258173,
+        "player_name": "Nico Collins",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "HOU",
+        "points": 0.0,
+        "projected_points": 10.07,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4569987,
+        "player_name": "Jaylen Warren",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "PIT",
+        "points": 0.0,
+        "projected_points": 12.67,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4047365,
+        "player_name": "Josh Jacobs",
+        "position": "RB",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "GB",
+        "points": 0.0,
+        "projected_points": 14.03,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4241416,
+        "player_name": "Chuba Hubbard",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "CAR",
+        "points": 0.0,
+        "projected_points": 17.5,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4685278,
+        "player_name": "Luther Burden III",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "CHI",
+        "points": 0.0,
+        "projected_points": 10.55,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4696044,
+        "player_name": "Kaelon Black",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "SF",
+        "points": 0.0,
+        "projected_points": 5.6,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 3126486,
+        "player_name": "Deebo Samuel Sr.",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "SF",
+        "points": 0.0,
+        "projected_points": 11.56,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4678008,
+        "player_name": "Jonathon Brooks",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "CAR",
+        "points": 0.0,
+        "projected_points": 4.0,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4688380,
+        "player_name": "Cam Ward",
+        "position": "QB",
+        "slot_position": "BE",
+        "pro_team": "TEN",
+        "points": 0.0,
+        "projected_points": 14.08,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 3918298,
+        "player_name": "Josh Allen",
+        "position": "QB",
+        "slot_position": "QB",
+        "pro_team": "BUF",
+        "points": 0.0,
+        "projected_points": 24.14,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4887558,
+        "player_name": "Emanuel Wilson",
+        "position": "RB",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "SEA",
+        "points": 0.0,
+        "projected_points": 8.41,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4571557,
+        "player_name": "Spencer Shrader",
+        "position": "K",
+        "slot_position": "K",
+        "pro_team": "IND",
+        "points": 0.0,
+        "projected_points": 8.59,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4686728,
+        "player_name": "Gunnar Helm",
+        "position": "TE",
+        "slot_position": "TE",
+        "pro_team": "TEN",
+        "points": 0.0,
+        "projected_points": 4.9,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": 4883647,
+        "player_name": "Elic Ayomanor",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "TEN",
+        "points": 0.0,
+        "projected_points": 5.57,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 5,
+        "player_id": -16024,
+        "player_name": "Chargers D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "LAC",
+        "points": 0.0,
+        "projected_points": 3.73,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4362628,
+        "player_name": "Ja'Marr Chase",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "CIN",
+        "points": 0.0,
+        "projected_points": 17.31,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4890973,
+        "player_name": "Ashton Jeanty",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "LV",
+        "points": 0.0,
+        "projected_points": 17.08,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4432665,
+        "player_name": "Brock Bowers",
+        "position": "TE",
+        "slot_position": "TE",
+        "pro_team": "LV",
+        "points": 0.0,
+        "projected_points": 13.83,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 3915416,
+        "player_name": "DJ Moore",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "BUF",
+        "points": 0.0,
+        "projected_points": 12.37,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4685472,
+        "player_name": "Tetairoa McMillan",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "CAR",
+        "points": 0.0,
+        "projected_points": 12.35,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4361579,
+        "player_name": "Javonte Williams",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "DAL",
+        "points": 0.0,
+        "projected_points": 16.09,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4711533,
+        "player_name": "Ollie Gordon II",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "MIA",
+        "points": 0.0,
+        "projected_points": 10.88,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4239996,
+        "player_name": "Travis Etienne Jr.",
+        "position": "RB",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "NO",
+        "points": 0.0,
+        "projected_points": 11.98,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4036378,
+        "player_name": "Jordan Love",
+        "position": "QB",
+        "slot_position": "QB",
+        "pro_team": "GB",
+        "points": 0.0,
+        "projected_points": 17.65,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 3124679,
+        "player_name": "Jason Sanders",
+        "position": "K",
+        "slot_position": "K",
+        "pro_team": "NYJ",
+        "points": 0.0,
+        "projected_points": 11.76,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4699354,
+        "player_name": "Harrison Wallace III",
+        "position": "WR",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "ARI",
+        "points": 0.0,
+        "projected_points": 9.24,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": -16008,
+        "player_name": "Lions D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "DET",
+        "points": 0.0,
+        "projected_points": 4.44,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4837248,
+        "player_name": "Fernando Mendoza",
+        "position": "QB",
+        "slot_position": "BE",
+        "pro_team": "LV",
+        "points": 0.0,
+        "projected_points": 19.75,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4686468,
+        "player_name": "Seth McGowan",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "IND",
+        "points": 0.0,
+        "projected_points": 4.18,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": -16007,
+        "player_name": "Broncos D/ST",
+        "position": "D/ST",
+        "slot_position": "BE",
+        "pro_team": "DEN",
+        "points": 0.0,
+        "projected_points": 7.22,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 7,
+        "player_id": 4880281,
+        "player_name": "Jordyn Tyson",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "NO",
+        "points": 0.0,
+        "projected_points": 7.81,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4374302,
+        "player_name": "Amon-Ra St. Brown",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "DET",
+        "points": 0.0,
+        "projected_points": 14.67,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 3043078,
+        "player_name": "Derrick Henry",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "BAL",
+        "points": 0.0,
+        "projected_points": 11.67,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4569618,
+        "player_name": "Garrett Wilson",
+        "position": "WR",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "NYJ",
+        "points": 0.0,
+        "projected_points": 10.62,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4429615,
+        "player_name": "Zay Flowers",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "BAL",
+        "points": 0.0,
+        "projected_points": 12.09,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4427366,
+        "player_name": "Breece Hall",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "NYJ",
+        "points": 0.0,
+        "projected_points": 11.47,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4432620,
+        "player_name": "Parker Washington",
+        "position": "WR",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "JAX",
+        "points": 0.0,
+        "projected_points": 12.92,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 15847,
+        "player_name": "Travis Kelce",
+        "position": "TE",
+        "slot_position": "TE",
+        "pro_team": "KC",
+        "points": 0.0,
+        "projected_points": 11.27,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4696981,
+        "player_name": "Cam Skattebo",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "NYG",
+        "points": 0.0,
+        "projected_points": 11.71,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4361741,
+        "player_name": "Brock Purdy",
+        "position": "QB",
+        "slot_position": "QB",
+        "pro_team": "SF",
+        "points": 0.0,
+        "projected_points": 22.53,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": -16016,
+        "player_name": "Vikings D/ST",
+        "position": "D/ST",
+        "slot_position": "BE",
+        "pro_team": "MIN",
+        "points": 0.0,
+        "projected_points": 6.53,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4567104,
+        "player_name": "Will Reichard",
+        "position": "K",
+        "slot_position": "K",
+        "pro_team": "MIN",
+        "points": 0.0,
+        "projected_points": 8.41,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4360310,
+        "player_name": "Trevor Lawrence",
+        "position": "QB",
+        "slot_position": "IR",
+        "pro_team": "JAX",
+        "points": 0.0,
+        "projected_points": 16.79,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4373626,
+        "player_name": "Tyler Allgeier",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "ARI",
+        "points": 0.0,
+        "projected_points": 7.45,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4568490,
+        "player_name": "RJ Harvey",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "DEN",
+        "points": 0.0,
+        "projected_points": 11.59,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4241985,
+        "player_name": "J.K. Dobbins",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "JAX",
+        "points": 0.0,
+        "projected_points": 6.6,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": -16012,
+        "player_name": "Chiefs D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "KC",
+        "points": 0.0,
+        "projected_points": 8.44,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "home",
+        "team_id": 3,
+        "player_id": 4371733,
+        "player_name": "Kenny Gainwell",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "TB",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "INJURY_RESERVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 3117251,
+        "player_name": "Christian McCaffrey",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "SF",
+        "points": 0.0,
+        "projected_points": 20.11,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 4685382,
+        "player_name": "Omarion Hampton",
+        "position": "RB",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "LAC",
+        "points": 0.0,
+        "projected_points": 10.59,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 4361307,
+        "player_name": "Trey McBride",
+        "position": "TE",
+        "slot_position": "TE",
+        "pro_team": "ARI",
+        "points": 0.0,
+        "projected_points": 11.91,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 4239993,
+        "player_name": "Tee Higgins",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "CIN",
+        "points": 0.0,
+        "projected_points": 11.69,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 3916148,
+        "player_name": "Tony Pollard",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "TEN",
+        "points": 0.0,
+        "projected_points": 14.55,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 4567750,
+        "player_name": "Emeka Egbuka",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "TB",
+        "points": 0.0,
+        "projected_points": 8.06,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 4832955,
+        "player_name": "Emmett Johnson",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "KC",
+        "points": 0.0,
+        "projected_points": 4.43,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 5081432,
+        "player_name": "Antonio Williams",
+        "position": "WR",
+        "slot_position": "IR",
+        "pro_team": "WSH",
+        "points": 0.0,
+        "projected_points": 8.33,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 14880,
+        "player_name": "Kirk Cousins",
+        "position": "QB",
+        "slot_position": "BE",
+        "pro_team": "MIN",
+        "points": 0.0,
+        "projected_points": 14.21,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 4575131,
+        "player_name": "Jacory Croskey-Merritt",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "WSH",
+        "points": 0.0,
+        "projected_points": 8.89,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": -16026,
+        "player_name": "Seahawks D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "SEA",
+        "points": 0.0,
+        "projected_points": 6.12,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 2473037,
+        "player_name": "Jason Myers",
+        "position": "K",
+        "slot_position": "K",
+        "pro_team": "SEA",
+        "points": 0.0,
+        "projected_points": 9.49,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 4429013,
+        "player_name": "Tank Bigsby",
+        "position": "RB",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "PHI",
+        "points": 0.0,
+        "projected_points": 4.98,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 15818,
+        "player_name": "Keenan Allen",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "SF",
+        "points": 0.0,
+        "projected_points": 5.45,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 4597500,
+        "player_name": "Adonai Mitchell",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "NYJ",
+        "points": 0.0,
+        "projected_points": 4.63,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 4429084,
+        "player_name": "Anthony Richardson Sr.",
+        "position": "QB",
+        "slot_position": "QB",
+        "pro_team": "IND",
+        "points": 0.0,
+        "projected_points": 16.12,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 12,
+        "player_id": 5220680,
+        "player_name": "Ted Hurst III",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "TB",
+        "points": 0.0,
+        "projected_points": 8.57,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4362238,
+        "player_name": "Chase Brown",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "CIN",
+        "points": 0.0,
+        "projected_points": 11.18,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 3929630,
+        "player_name": "Saquon Barkley",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "PHI",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "INJURY_RESERVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4612826,
+        "player_name": "Ladd McConkey",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "LAC",
+        "points": 0.0,
+        "projected_points": 8.61,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4259545,
+        "player_name": "D'Andre Swift",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "CHI",
+        "points": 0.0,
+        "projected_points": 17.92,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4248528,
+        "player_name": "Christian Watson",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "GB",
+        "points": 0.0,
+        "projected_points": 12.22,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4426354,
+        "player_name": "George Pickens",
+        "position": "WR",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "DAL",
+        "points": 0.0,
+        "projected_points": 13.74,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4431611,
+        "player_name": "Caleb Williams",
+        "position": "QB",
+        "slot_position": "QB",
+        "pro_team": "CHI",
+        "points": 0.0,
+        "projected_points": 19.34,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4572680,
+        "player_name": "Tucker Kraft",
+        "position": "TE",
+        "slot_position": "IR",
+        "pro_team": "GB",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "INJURY_RESERVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4685702,
+        "player_name": "Quinshon Judkins",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "CLE",
+        "points": 0.0,
+        "projected_points": 11.47,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4688813,
+        "player_name": "Josh Downs",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "KC",
+        "points": 0.0,
+        "projected_points": 6.21,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 3139477,
+        "player_name": "Patrick Mahomes",
+        "position": "QB",
+        "slot_position": "BE",
+        "pro_team": "KC",
+        "points": 0.0,
+        "projected_points": 17.47,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4362619,
+        "player_name": "Chris Rodriguez Jr.",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "JAX",
+        "points": 0.0,
+        "projected_points": 1.33,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 17372,
+        "player_name": "Chris Boswell",
+        "position": "K",
+        "slot_position": "K",
+        "pro_team": "PIT",
+        "points": 0.0,
+        "projected_points": 9.21,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4366031,
+        "player_name": "Tank Dell",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "HOU",
+        "points": 0.0,
+        "projected_points": 6.31,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 4710855,
+        "player_name": "Konata Mumpfield",
+        "position": "WR",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "LAR",
+        "points": 0.0,
+        "projected_points": 9.18,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": 2573401,
+        "player_name": "Tyler Higbee",
+        "position": "TE",
+        "slot_position": "TE",
+        "pro_team": "LAR",
+        "points": 0.0,
+        "projected_points": 4.52,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 10,
+        "player_id": -16005,
+        "player_name": "Browns D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "CLE",
+        "points": 0.0,
+        "projected_points": 6.35,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 4430878,
+        "player_name": "Jaxon Smith-Njigba",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "SEA",
+        "points": 0.0,
+        "projected_points": 18.0,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 4428331,
+        "player_name": "Rashee Rice",
+        "position": "WR",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "KC",
+        "points": 0.0,
+        "projected_points": 8.45,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 16800,
+        "player_name": "Davante Adams",
+        "position": "WR",
+        "slot_position": "IR",
+        "pro_team": "LAR",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "INJURY_RESERVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 4426348,
+        "player_name": "Jayden Daniels",
+        "position": "QB",
+        "slot_position": "QB",
+        "pro_team": "WSH",
+        "points": 0.0,
+        "projected_points": 13.7,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 3040151,
+        "player_name": "George Kittle",
+        "position": "TE",
+        "slot_position": "TE",
+        "pro_team": "SF",
+        "points": 0.0,
+        "projected_points": 10.41,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 4035538,
+        "player_name": "David Montgomery",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "HOU",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "INJURY_RESERVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 4701936,
+        "player_name": "Matthew Golden",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "GB",
+        "points": 0.0,
+        "projected_points": 12.66,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 4360569,
+        "player_name": "Jordan Mason",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "MIN",
+        "points": 0.0,
+        "projected_points": 7.66,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 4608686,
+        "player_name": "Kyle Monangai",
+        "position": "RB",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "CHI",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "DOUBTFUL"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 4569559,
+        "player_name": "Devaughn Vele",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "NO",
+        "points": 0.0,
+        "projected_points": 4.84,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 3917232,
+        "player_name": "Tyler Bass",
+        "position": "K",
+        "slot_position": "K",
+        "pro_team": "BUF",
+        "points": 0.0,
+        "projected_points": 9.58,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 5083754,
+        "player_name": "Ryan Flournoy",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "DAL",
+        "points": 0.0,
+        "projected_points": 5.94,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": -16002,
+        "player_name": "Bills D/ST",
+        "position": "D/ST",
+        "slot_position": "BE",
+        "pro_team": "BUF",
+        "points": 0.0,
+        "projected_points": 7.71,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": -16025,
+        "player_name": "49ers D/ST",
+        "position": "D/ST",
+        "slot_position": "BE",
+        "pro_team": "SF",
+        "points": 0.0,
+        "projected_points": 7.8,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 4432773,
+        "player_name": "Brian Thomas Jr.",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "JAX",
+        "points": 0.0,
+        "projected_points": 3.89,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": 3068267,
+        "player_name": "Austin Ekeler",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "WSH",
+        "points": 0.0,
+        "projected_points": 4.72,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 11,
+        "player_id": -16020,
+        "player_name": "Jets D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "NYJ",
+        "points": 0.0,
+        "projected_points": 6.88,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4047646,
+        "player_name": "A.J. Brown",
+        "position": "WR",
+        "slot_position": "IR",
+        "pro_team": "NE",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "INJURY_RESERVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4430737,
+        "player_name": "Kyren Williams",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "LAR",
+        "points": 0.0,
+        "projected_points": 9.31,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4431299,
+        "player_name": "Rome Odunze",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "CHI",
+        "points": 0.0,
+        "projected_points": 9.88,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 3915511,
+        "player_name": "Joe Burrow",
+        "position": "QB",
+        "slot_position": "QB",
+        "pro_team": "CIN",
+        "points": 0.0,
+        "projected_points": 21.04,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 3042519,
+        "player_name": "Aaron Jones Sr.",
+        "position": "RB",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "MIN",
+        "points": 0.0,
+        "projected_points": 9.43,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4431459,
+        "player_name": "Tyler Warren",
+        "position": "TE",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "IND",
+        "points": 0.0,
+        "projected_points": 7.64,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4036133,
+        "player_name": "T.J. Hockenson",
+        "position": "TE",
+        "slot_position": "TE",
+        "pro_team": "MIN",
+        "points": 0.0,
+        "projected_points": 9.26,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4689936,
+        "player_name": "Jake Bates",
+        "position": "K",
+        "slot_position": "K",
+        "pro_team": "DET",
+        "points": 0.0,
+        "projected_points": 8.96,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4870653,
+        "player_name": "KC Concepcion",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "CLE",
+        "points": 0.0,
+        "projected_points": 8.23,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 3116389,
+        "player_name": "Samaje Perine",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "CIN",
+        "points": 0.0,
+        "projected_points": 7.98,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4360438,
+        "player_name": "Brandon Aiyuk",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "None",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4695883,
+        "player_name": "Jalen Coker",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "CAR",
+        "points": 0.0,
+        "projected_points": 9.36,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4429096,
+        "player_name": "Blake Corum",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "LAR",
+        "points": 0.0,
+        "projected_points": 17.08,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4702555,
+        "player_name": "Jonah Coleman",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "DEN",
+        "points": 0.0,
+        "projected_points": 11.69,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4038441,
+        "player_name": "Justice Hill",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "BAL",
+        "points": 0.0,
+        "projected_points": 11.06,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": -16013,
+        "player_name": "Raiders D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "LV",
+        "points": 0.0,
+        "projected_points": 7.01,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "home",
+        "team_id": 1,
+        "player_id": 4361529,
+        "player_name": "Isiah Pacheco",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "DET",
+        "points": 0.0,
+        "projected_points": 1.72,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 4379399,
+        "player_name": "James Cook III",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "BUF",
+        "points": 0.0,
+        "projected_points": 16.43,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 4241389,
+        "player_name": "CeeDee Lamb",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "DAL",
+        "points": 0.0,
+        "projected_points": 16.53,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 4685512,
+        "player_name": "Jadarian Price",
+        "position": "RB",
+        "slot_position": "BE",
+        "pro_team": "SEA",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "INJURY_RESERVE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 4569173,
+        "player_name": "Rhamondre Stevenson",
+        "position": "RB",
+        "slot_position": "RB",
+        "pro_team": "NE",
+        "points": 0.0,
+        "projected_points": 13.75,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 3121023,
+        "player_name": "Dallas Goedert",
+        "position": "TE",
+        "slot_position": "BE",
+        "pro_team": "PHI",
+        "points": 0.0,
+        "projected_points": 4.79,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 4426385,
+        "player_name": "Zach Charbonnet",
+        "position": "RB",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "SEA",
+        "points": 0.0,
+        "projected_points": 15.24,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": -16034,
+        "player_name": "Texans D/ST",
+        "position": "D/ST",
+        "slot_position": "D/ST",
+        "pro_team": "HOU",
+        "points": 0.0,
+        "projected_points": 4.86,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 4429205,
+        "player_name": "Jordan Addison",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "MIN",
+        "points": 0.0,
+        "projected_points": 8.91,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": -16030,
+        "player_name": "Jaguars D/ST",
+        "position": "D/ST",
+        "slot_position": "BE",
+        "pro_team": "JAX",
+        "points": 0.0,
+        "projected_points": 7.46,
+        "injury_status": "NORMAL"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 4373678,
+        "player_name": "Khalil Shakir",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "BUF",
+        "points": 0.0,
+        "projected_points": 11.24,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 5082424,
+        "player_name": "Dominic Zvada",
+        "position": "K",
+        "slot_position": "K",
+        "pro_team": "NYG",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 3916433,
+        "player_name": "Jakobi Meyers",
+        "position": "WR",
+        "slot_position": "WR",
+        "pro_team": "JAX",
+        "points": 0.0,
+        "projected_points": 8.47,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 4576297,
+        "player_name": "AJ Barner",
+        "position": "TE",
+        "slot_position": "TE",
+        "pro_team": "SEA",
+        "points": 0.0,
+        "projected_points": 6.5,
+        "injury_status": "ACTIVE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 4871023,
+        "player_name": "Carnell Tate",
+        "position": "WR",
+        "slot_position": "BE",
+        "pro_team": "TEN",
+        "points": 0.0,
+        "projected_points": 12.34,
+        "injury_status": "QUESTIONABLE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 3916387,
+        "player_name": "Lamar Jackson",
+        "position": "QB",
+        "slot_position": "IR",
+        "pro_team": "BAL",
+        "points": 0.0,
+        "projected_points": 0.0,
+        "injury_status": "INJURY_RESERVE"
+      },
+      {
+        "side": "away",
+        "team_id": 2,
+        "player_id": 5083076,
+        "player_name": "Harold Fannin Jr.",
+        "position": "TE",
+        "slot_position": "RB/WR/TE",
+        "pro_team": "CLE",
+        "points": 0.0,
+        "projected_points": 9.57,
         "injury_status": "ACTIVE"
       },
       {
@@ -34957,7 +37020,7 @@
         "slot_position": "QB",
         "pro_team": "TB",
         "points": 0.0,
-        "projected_points": 16.46,
+        "projected_points": 14.27,
         "injury_status": "ACTIVE"
       }
     ]
